@@ -48,6 +48,7 @@ const {
   fullWidthSubmit = false,
 } = Astro.props;
 const f = (name: string) => `${id.toLowerCase()}-${name}`;
+const optionalText = ua ? "(необов'язково)" : '(optional)';
 const websiteTitle = website?.title ?? 'Enter your website, for example yourdispensary.com';
 const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 if (!accessKey && !(globalThis as any).__w3fWarned) (globalThis as any).__w3fWarned = true, console.warn('[ContactForm] PUBLIC_WEB3FORMS_KEY is not set: the form will show an error on submit.');
@@ -61,13 +62,13 @@ if (!accessKey && !(globalThis as any).__w3fWarned) (globalThis as any).__w3fWar
 
   {website && websiteFirst && (
     <div class="field">
-      <label for={f('website')}>{website.label} <span class="req">(required)</span></label>
+      <label for={f('website')}>{website.label} <span class="req">{ua?.required ?? '(required)'}</span></label>
       <input id={f('website')} name="website" type="text" inputmode="url" autocomplete="url" required maxlength="300" pattern="\S+\.\S+" title={websiteTitle} placeholder={website.placeholder} />
     </div>
   )}
   <div class:list={['field-pair', { 'field-row': compact }]}>
     <div class="field">
-      <label for={f('name')}>{nameLabel} <span class="req">{nameOptional ? (ua ? '(необов\'язково)' : '(optional)') : (ua?.required ?? '(required)')}</span></label>
+      <label for={f('name')}>{nameLabel} <span class="req">{nameOptional ? optionalText : (ua?.required ?? '(required)')}</span></label>
       <input id={f('name')} name="name" type="text" autocomplete="name" required={!nameOptional} maxlength="400" placeholder={ua?.namePlaceholder ?? 'Your name'} />
     </div>
     <div class="field">
@@ -77,13 +78,13 @@ if (!accessKey && !(globalThis as any).__w3fWarned) (globalThis as any).__w3fWar
   </div>
   {website && !websiteFirst && (
     <div class="field">
-      <label for={f('website')}>{website.label} <span class="req">(required)</span></label>
+      <label for={f('website')}>{website.label} <span class="req">{ua?.required ?? '(required)'}</span></label>
       <input id={f('website')} name="website" type="text" inputmode="url" autocomplete="url" required maxlength="300" pattern="\S+\.\S+" title={websiteTitle} placeholder={website.placeholder} />
     </div>
   )}
   {topic && (
     <fieldset class="field choices">
-      <legend>{topic.legend}{topic.required && <> <span class="req">(required)</span></>}</legend>
+      <legend>{topic.legend}{topic.required ? <> <span class="req">{ua?.required ?? '(required)'}</span></> : <> <span class="req">{optionalText}</span></>}</legend>
       <div class="choice-list">
         {topic.options.map((o) => <label class="choice"><input type="radio" name="help_with" value={o} required={topic.required} /><span>{o}</span></label>)}
       </div>
@@ -97,7 +98,7 @@ if (!accessKey && !(globalThis as any).__w3fWarned) (globalThis as any).__w3fWar
     </div>
   )}
   <div class="field">
-    <label for={f('message')}>{messageLabel}{messageOptional && <> <span class="req">(optional)</span></>}</label>
+    <label for={f('message')}>{messageLabel}{messageOptional && <> <span class="req">{optionalText}</span></>}</label>
     <textarea id={f('message')} name="message" rows="6" maxlength="2000" placeholder={messagePlaceholder}></textarea>
   </div>
 

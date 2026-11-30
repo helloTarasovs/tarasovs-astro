@@ -54,6 +54,7 @@ export const MAIN_NAV_UK: NavItem[] = [
     href: '/ua/#posluhy',
     children: [
       { label: 'Створення сайтів', href: '/ua/stvorennia-saitiv/' },
+      { label: 'Оптимізація Framer', href: '/ua/optymizatsiia-framer/' },
       { label: 'Дизайн сайтів', href: '/ua/dyzain-saitiv/' },
       { label: 'Інтернет-магазини', href: '/ua/internet-mahazyny/' },
       { label: 'AI-відеопродакшн', href: '/ua/ai-video-produktsiia/' },
