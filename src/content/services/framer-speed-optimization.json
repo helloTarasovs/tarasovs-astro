@@ -276,44 +276,31 @@
           ]
         },
         {
-          "type": "cards",
-          "columns": 2,
+          "type": "prose",
+          "html": "<p><strong>Framer websites we have built.</strong> A selection of Framer projects designed and developed by Yurii Tarasov, from multi-page service sites to a focused landing page.</p>"
+        },
+        {
+          "type": "projects",
           "items": [
-            {
-              "title": "Custom video component",
-              "html": "<p>Our published breakdown explains a scroll-controlled Framer video component, including media loading, seek handling and a static fallback for reduced motion. It shows how we approach custom behavior and the browser work behind it.</p>",
-              "meta": "Framer work",
-              "link": {
-                "label": "Read the component breakdown",
-                "href": "/how-scroll-scrubbed-video-works-in-framer/"
-              },
-              "img": {
-                "src": "/wp-content/uploads/2026/09/How-Scroll-Scrubbed-Video-Works-in-Framer.webp",
-                "alt": "Scroll-scrubbed video component in Framer",
-                "width": 1254,
-                "height": 1254
-              }
-            },
-            {
-              "title": "KOS Architecture",
-              "html": "<p>An image-led Framer website for an architecture and interior design studio, with responsive project pages and reusable components.</p>",
-              "meta": "Framer work",
-              "link": {
-                "label": "Explore the Framer project",
-                "href": "/project/kos-architecture-framer-website-development/"
-              },
-              "img": {
-                "src": "/wp-content/uploads/2026/06/kos-arch_project.webp",
-                "alt": "KOS Architecture Framer website, home page",
-                "width": 1571,
-                "height": 1045
-              }
-            }
+            "/project/qollective/",
+            "/project/elanostudio/",
+            "/project/amg-agency/",
+            "/project/kos-architecture-framer-website-development/"
           ]
         },
         {
           "type": "prose",
           "html": "<p><em>These examples show our Framer development work. They are not presented as speed optimization case studies.</em></p>"
+        },
+        {
+          "type": "callout",
+          "eyebrow": "Custom component",
+          "title": "How we approach custom behavior and the browser work behind it",
+          "text": "Our published breakdown explains a scroll-controlled Framer video component, including media loading, seek handling and a static fallback for reduced motion.",
+          "action": {
+            "label": "Read the component breakdown",
+            "href": "/how-scroll-scrubbed-video-works-in-framer/"
+          }
         }
       ]
     },
