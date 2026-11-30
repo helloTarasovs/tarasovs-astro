@@ -36,6 +36,8 @@ export const PAIRS: Record<Lang, string>[] = [
   { uk: '/ua/blog/ai-overviews-ai-mode-google-search-console/', en: '/track-ai-overviews-ai-mode-google-search-console/' },
   { uk: '/ua/blog/geo-seo-aeo/', en: '/geo-vs-seo-vs-aeo/' },
   { uk: '/ua/blog/llms-txt-posibnyk/', en: '/llms-txt-guide/' },
+  { uk: '/ua/blog/chy-dobryi-framer-dlia-seo/', en: '/is-framer-good-for-seo/' },
+  { uk: '/ua/blog/framer-chy-webflow-2026/', en: '/framer-vs-webflow-2026/' },
   { uk: '/ua/blog/yak-ranzhuvatysia-v-chatgpt-search/', en: '/how-to-rank-in-chatgpt-search/' },
   { uk: '/ua/blog/skilky-koshtuie-ai-video-produktsiia/', en: '/how-much-does-ai-video-production-cost/' },
   { uk: '/ua/blog/hero-video-dlia-saitu-pidhotovka/', en: '/website-hero-video-brief/' },
