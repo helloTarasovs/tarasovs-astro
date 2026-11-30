@@ -54,6 +54,7 @@ This makes Framer not just a beautiful solution - but also a strategic one.
 <h2>Ready to Try Framer?</h2>
 <p>If you’re a designer or entrepreneur in Europe looking to modernize your workflow, <strong>Framer is the tool you’ve been waiting for</strong>. Try it today and build your next site with creativity and confidence - no developer required.</p>
 <h3>Ready to design without limits?</h3><p>Start building with Framer today and see how far your creativity can go.<br>Try Framer with us. Lets go to&nbsp;<a href="/contact-us/">Сontact Us</a>&nbsp;</p>
+<p>Already have a Framer site that needs to be faster or work better on phones? See our <a href="/services/framer-speed-optimization/">Framer speed optimization service</a>.</p>
 <h2 id="related-reading">Related reading</h2>
 <ul>
 <li><a href="/framer-chatgpt-codex-workflow/">Building a Framer Website with ChatGPT + Codex: My Real 2026 Workflow</a></li>

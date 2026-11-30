@@ -79,6 +79,9 @@ const jsonld = [
       </section>
     )}
 
+    {d.categories.includes('framer') && (
+      <p class="framer-help container">Already have a Framer website that needs to be faster or work better on phones? See our <a href="/services/framer-speed-optimization/">Framer speed optimization service</a>.</p>
+    )}
     <p class="back container"><a class="button button--ghost" href="/case-studies/">All case studies</a> <a class="button" href="/contact-us/#CForm">Start a project</a></p>
   </article>
 </Base>
@@ -107,6 +110,8 @@ const jsonld = [
   .gallery { display: grid; gap: var(--space-5); margin-top: var(--space-8); }
   .gallery figure { margin: 0; }
   .gallery img { width: 100%; border-radius: var(--radius-md); border: 1px solid var(--color-border); background: var(--color-surface-2); }
+  .framer-help { margin-top: var(--space-8); color: var(--color-text-muted); }
+  .framer-help a { text-decoration: underline; }
   .back { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-8); }
   .post-body:has(.ta-post) { max-width: 960px; }
 

@@ -692,6 +692,7 @@ Do not publish.</pre><p>The tighter the project context becomes, the more import
 <li><strong>Expect to delete generated ideas.</strong> Fast exploration is only useful if weak output is cheap to reject.</li>
 <li><strong>Keep publishing separate from implementation.</strong> The agent can help build; the final publishing decision remains deliberate.</li>
 </ol>
+<p>If you already have an AI-assisted Framer site that needs a technical review, see our <a href="/services/framer-speed-optimization/">Framer speed optimization and fixes service</a>.</p>
 <h2 id="ta-time">How AI has changed where I spend my time</h2>
 <p>The biggest benefit is not that AI “does the work.” It reduces the time between an idea and something I can inspect.</p>
 <div class="ta-table-wrap">

@@ -188,6 +188,21 @@
           }
         }
       ]
+    },
+    {
+      "title": "Already have a Framer website?",
+      "blocks": [
+        {
+          "type": "callout",
+          "eyebrow": "Framer speed optimization",
+          "title": "Make your existing Framer site faster and easier to use",
+          "text": "Not ready for a redesign? We improve existing Framer websites: loading speed, mobile layouts, forms and components, with before-and-after checks.",
+          "action": {
+            "label": "Explore Framer speed optimization",
+            "href": "/services/framer-speed-optimization/"
+          }
+        }
+      ]
     }
   ],
   "faq": {

@@ -568,6 +568,7 @@ alts: [...document.images].map(i =&gt; i.alt)
 });</code></div>
 <p>For anyone working on <a href="/services/geo-ai-search-optimization/">AI search optimization</a>, steps 3 and 4 matter most. Duplicate descriptions and generic alt text do not just weaken rankings; they strip out the signals a retrieval layer uses to decide what a page is actually about. A catalogue where every item describes itself identically is a catalogue no AI platform can distinguish between.</p>
 <p>Webflow approached this from the other direction - its AEO tooling ships audits and LLM-visibility tracking alongside the connector, which we covered in <a href="/aeo-for-webflow-sites-step-by-step/">AEO for Webflow sites</a>. Framer's agent is the stronger builder. It is not yet opinionated about being found.</p>
+<p>If an AI-assisted Framer site is already live and still needs that second pass, our <a href="/services/framer-speed-optimization/">Framer speed optimization service</a> covers mobile layouts, forms, components and loading speed.</p>
 <h2 id="client-work">When to use this on client work</h2>
 <p><strong>Yes, for:</strong> internal prototypes and pitch concepts; first-pass structure where direction is already agreed; repetitive build work like populating CMS collections or applying a component across many pages; exploring layouts fast enough to throw two away.</p>
 <p><strong>Carefully, for:</strong> client production sites, with a full verification pass afterward; anything touching a live CMS, where branching protects you but permissions still need to be tight.</p>
