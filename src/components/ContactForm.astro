@@ -18,7 +18,9 @@ interface Props {
   // Optional extras (used by the Dutchie Pro page); without them the form is unchanged:
   nameLabel?: string;
   emailPlaceholder?: string;
-  website?: { label: string; placeholder: string }; // required "website" field
+  website?: { label: string; placeholder: string; title?: string }; // required "website" field (title: validation hint)
+  websiteFirst?: boolean; // the website field goes above name + email
+  nameOptional?: boolean; // name is not required, shows "(optional)"
   topic?: { legend: string; options: string[]; required?: boolean }; // radio group, field name "help_with"
   messageOptional?: boolean; // shows "(optional)" next to the message label
   compact?: boolean; // name + email side by side from 40em
@@ -40,10 +42,13 @@ const {
   website,
   topic,
   messageOptional = false,
+  websiteFirst = false,
+  nameOptional = false,
   compact = false,
   fullWidthSubmit = false,
 } = Astro.props;
 const f = (name: string) => `${id.toLowerCase()}-${name}`;
+const websiteTitle = website?.title ?? 'Enter your website, for example yourdispensary.com';
 const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 if (!accessKey && !(globalThis as any).__w3fWarned) (globalThis as any).__w3fWarned = true, console.warn('[ContactForm] PUBLIC_WEB3FORMS_KEY is not set: the form will show an error on submit.');
 ---
@@ -54,20 +59,26 @@ if (!accessKey && !(globalThis as any).__w3fWarned) (globalThis as any).__w3fWar
   <!-- Honeypot: humans never see it; Web3Forms drops submissions that fill it -->
   <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
+  {website && websiteFirst && (
+    <div class="field">
+      <label for={f('website')}>{website.label} <span class="req">(required)</span></label>
+      <input id={f('website')} name="website" type="text" inputmode="url" autocomplete="url" required maxlength="300" pattern="\S+\.\S+" title={websiteTitle} placeholder={website.placeholder} />
+    </div>
+  )}
   <div class:list={['field-pair', { 'field-row': compact }]}>
     <div class="field">
-      <label for={f('name')}>{nameLabel} <span class="req">{ua?.required ?? '(required)'}</span></label>
-      <input id={f('name')} name="name" type="text" autocomplete="name" required maxlength="400" placeholder={ua?.namePlaceholder ?? 'Your name'} />
+      <label for={f('name')}>{nameLabel} <span class="req">{nameOptional ? (ua ? '(необов\'язково)' : '(optional)') : (ua?.required ?? '(required)')}</span></label>
+      <input id={f('name')} name="name" type="text" autocomplete="name" required={!nameOptional} maxlength="400" placeholder={ua?.namePlaceholder ?? 'Your name'} />
     </div>
     <div class="field">
       <label for={f('email')}>{emailLabel} <span class="req">{ua?.required ?? '(required)'}</span></label>
       <input id={f('email')} name="email" type="email" autocomplete="email" required maxlength="400" placeholder={emailPlaceholder} />
     </div>
   </div>
-  {website && (
+  {website && !websiteFirst && (
     <div class="field">
       <label for={f('website')}>{website.label} <span class="req">(required)</span></label>
-      <input id={f('website')} name="website" type="text" inputmode="url" autocomplete="url" required maxlength="300" pattern="\S+\.\S+" title="Enter your website, for example yourdispensary.com" placeholder={website.placeholder} />
+      <input id={f('website')} name="website" type="text" inputmode="url" autocomplete="url" required maxlength="300" pattern="\S+\.\S+" title={websiteTitle} placeholder={website.placeholder} />
     </div>
   )}
   {topic && (

@@ -16,7 +16,10 @@ export const MAIN_NAV: NavItem[] = [
       {
         label: 'Website Development',
         href: '/services/website-development/',
-        children: [{ label: 'Framer Design & Development', href: '/services/framer-development/' }],
+        children: [
+          { label: 'Framer Design & Development', href: '/services/framer-development/' },
+          { label: 'Framer Speed Optimization', href: '/services/framer-speed-optimization/' },
+        ],
       },
       { label: 'E-Commerce Website Design', href: '/services/e-commerce/' },
       { label: 'AI Video Production', href: '/services/ai-video-production/' },

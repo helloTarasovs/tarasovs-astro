@@ -27,6 +27,12 @@
         });
         const data = await res.json().catch(() => ({}));
         if (!res.ok || !data.success) throw new Error(data.message || `HTTP ${res.status}`);
+        // Conversion for GA4 after Web3Forms confirmed the submission. Only categories, never form text.
+        // Forms with their own analytics (data-own-lead, e.g. the AI video inquiry) are skipped.
+        if (!form.hasAttribute('data-own-lead')) {
+          const helpWith = form.querySelector<HTMLInputElement>('input[name="help_with"]:checked')?.value;
+          (window as any).gtag?.('event', 'generate_lead', { form_id: form.id || 'contact_form', page_path: location.pathname, ...(helpWith ? { help_with: helpWith } : {}) });
+        }
         form.reset();
         show('success', form.dataset.success!);
         // lead magnets listen for this to stop offering the same thing again

@@ -2995,5 +2995,56 @@
         ]
       }
     ]
+  },
+  {
+    "url": "/services/framer-speed-optimization/",
+    "title": "Framer Speed Optimization Service",
+    "seo": {
+      "title": "Framer Speed Optimization Service | Tarasovs",
+      "description": "Framer speed optimization and website fixes for founders, designers and teams. Improve mobile layouts, loading, custom code and Core Web Vitals.",
+      "canonical": "/services/framer-speed-optimization/",
+      "robots": "index, follow",
+      "ogImage": "/wp-content/uploads/2026/06/kos-arch_project.webp"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/framer-speed-optimization/#service",
+        "name": "Framer Speed Optimization",
+        "alternateName": [
+          "Framer Website Optimization",
+          "Framer Page Speed Optimization"
+        ],
+        "url": "https://tarasovs.me/services/framer-speed-optimization/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/framer-speed-optimization/"
+        },
+        "description": "Speed optimization and technical fixes for existing Framer websites: loading, mobile layouts, custom React components, third-party scripts, layout stability and Core Web Vitals.",
+        "serviceType": "Website performance optimization",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "isRelatedTo": {
+          "@type": "Service",
+          "name": "Framer Development",
+          "url": "https://tarasovs.me/services/framer-development/"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "European Union"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -34,8 +34,8 @@ const crumbs = data.breadcrumb.length ? [...data.breadcrumb, { name: data.hero.c
 // otherwise the two drift apart when the trail changes.
 const withoutWpCrumbs = pageJsonld.filter((b: any) => b?.['@type'] !== 'BreadcrumbList');
 const jsonld = crumbs.length ? [...withoutWpCrumbs, breadcrumbSchema(crumbs)] : pageJsonld;
-// Centered variant: the section holding the form goes after the FAQ (as on the live page).
-const formIdx = center ? data.sections.findIndex((x) => x.blocks.some((b) => b.type === 'form')) : -1;
+// Centered variant (or formLast): the section holding the form goes after the FAQ.
+const formIdx = center || data.formLast ? data.sections.findIndex((x) => x.blocks.some((b) => b.type === 'form')) : -1;
 const bodySections = formIdx >= 0 ? data.sections.filter((_, i) => i !== formIdx) : data.sections;
 const formSection = formIdx >= 0 ? data.sections[formIdx] : null;
 type Item = { kind: 'section'; section: (typeof data.sections)[number] } | { kind: 'faq'; section?: undefined };

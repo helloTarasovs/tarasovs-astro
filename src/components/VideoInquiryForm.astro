@@ -35,7 +35,7 @@ import FormSubmit from './FormSubmit.astro';
 const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 const pageUrl = uk ? 'https://tarasovs.me/ua/ai-video-produktsiia/' : 'https://tarasovs.me/services/ai-video-production/';
 ---
-<form id="video-inquiry" class="vform" action="https://api.web3forms.com/submit" method="POST" data-contact-form data-video-form
+<form id="video-inquiry" class="vform" action="https://api.web3forms.com/submit" method="POST" data-contact-form data-own-lead data-video-form
   data-success={t.success} data-sending={t.sending}
   data-error={t.error}>
   <input type="hidden" name="access_key" value={accessKey} />

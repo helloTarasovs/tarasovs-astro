@@ -86,6 +86,7 @@ export interface ServicePageData {
   service?: { name: string }; // adds a Service node (used by /ua/ pages; EN pages carry theirs in pages.json)
   dateModified?: string; // ISO date, goes to the generated FAQPage schema
   variant?: 'center'; // centered dispensary-page look (panel hero, centered sections)
+  formLast?: boolean; // the section with the form goes after the FAQ (always true for variant 'center')
   headerCta?: string; // header button target on this page, e.g. '#contact' (default: the page's form section)
   leadSlide?: string | Record<string, unknown>; // slide-in LeadMagnet: an offer name from src/lib/lead-magnets.ts or its own props
   breadcrumb: { name: string; path: string }[]; // without the page itself; empty = no breadcrumb (home pages)

@@ -890,6 +890,7 @@ if (near &amp;&amp; !video) load()</code></pre><p>While the first request was st
   }
 }, [activeSource])</code></pre><p>The poster remains visible until the active source has current frame data. Metadata readiness and painted readiness stay separate, while a restored page is synchronized to its real scroll position instead of briefly starting from frame zero.</p>
 <div class="ta-callout"><strong>Why this belongs in the article</strong>It demonstrates the difference between understanding the visual technique and shipping a safe implementation. The scroll-to-time formula is the easy part; asynchronous lifecycle details are where production bugs appear.</div>
+<p>Need help with a slow Framer page or a demanding custom interaction? See our <a href="/services/framer-speed-optimization/">Framer website optimization service</a>.</p>
 <h2 id="encoding">Preparing the video: use a short keyframe interval</h2>
 <p>A conventional web video can prioritize forward playback and compression. A scroll-scrubbed video repeatedly seeks to arbitrary moments. The browser normally starts decoding from the nearest preceding keyframe, so a file with one keyframe at the beginning may need to decode almost the entire clip to display a later moment.</p>
 <div class="ta-callout"><strong>Recommended starting point</strong>Encode a keyframe approximately every 0.25-0.5 seconds. For a 24 fps clip, a six-frame GOP creates one every 0.25 seconds. Do not make every frame a keyframe by default: that can increase the file substantially without producing a meaningful improvement.</div>

@@ -1,0 +1,445 @@
+{
+  "url": "/services/framer-speed-optimization/",
+  "formLast": true,
+  "dateModified": "2026-11-30",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Framer speed optimization",
+    "title": "Framer Speed Optimization Service",
+    "crumb": "Framer Speed Optimization",
+    "lead": "<p><strong>A faster site. Better mobile layouts. Technical help when you need it.</strong></p><p>We improve existing Framer websites for founders who built their own site, designers who need technical support, and teams maintaining a growing business website. Get help with loading speed, mobile layouts, custom components, forms and essential technical setup.</p><p>Work directly with <a href=\"/about/\">Yurii Tarasov</a>, a <a href=\"https://www.framer.com/@yurii-tarasov/\">Framer Expert</a> with 15+ years in web design and development.</p><p>Start with your website or preview URL. We review your priorities and agree on the scope, price and timeline before implementation.</p>",
+    "chips": [
+      "Framer Expert",
+      "React & TypeScript",
+      "Mobile optimization",
+      "Clear technical handoff"
+    ],
+    "actions": [
+      {
+        "label": "Request a Framer review",
+        "href": "#performance-review"
+      },
+      {
+        "label": "Find the help you need",
+        "href": "#who-we-help"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "who-we-help",
+      "title": "Get the right help for your Framer website",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "For founders and business owners: finish and improve your site",
+              "html": "<p>You have built a website with a Framer template, AI tools or a mix of both. The main pages are there, but the mobile layout, loading speed or contact form still needs attention.</p><p>We review the existing build and help with the changes that matter most: responsive layouts, navigation, forms, media, custom components and essential SEO settings. You receive the agreed fixes and a practical explanation of how to maintain them.</p><p><strong>The outcome:</strong> a site that is easier to use, with the issues in scope resolved and a clear list of any remaining work.</p>",
+              "meta": "Founders",
+              "link": {
+                "label": "Get help with my Framer site",
+                "href": "#performance-review"
+              }
+            },
+            {
+              "title": "For designers and agencies: add a technical partner to your project",
+              "html": "<p>You own the design and client relationship. You need someone to investigate a slow page, fix a difficult component, refine responsive behavior or complete the technical checks before launch.</p><p>We can work on a defined list of fixes, review custom React components and overrides, and check the affected layouts and interactions. The handoff documents what changed, how it was tested and what your team should know. White-label collaboration can be agreed as part of the scope.</p><p><strong>The outcome:</strong> a reviewed technical implementation and a clear handoff that supports your design and delivery process.</p>",
+              "meta": "Designers & agencies",
+              "link": {
+                "label": "Discuss technical Framer support",
+                "href": "#performance-review"
+              }
+            },
+            {
+              "title": "For business teams: improve the site you already rely on",
+              "html": "<p>Your site has grown through new pages, CMS content, integrations and campaign updates. Loading, mobile behavior or shared components have become harder to keep consistent.</p><p>We investigate the affected pages and templates, identify shared causes and implement the agreed improvements. The review covers the forms, tracking and integrations touched by the work. Follow-up checks can be scoped around future launches or releases.</p><p><strong>The outcome:</strong> documented improvements to the agreed pages and templates, plus a repeatable checklist for future updates.</p>",
+              "meta": "Business teams",
+              "link": {
+                "label": "Review our Framer website",
+                "href": "#performance-review"
+              }
+            }
+          ]
+        }
+      ],
+      "intro": "<p>Our Framer speed optimization service identifies what slows your site down and addresses the issues within an agreed scope, with particular attention to the mobile experience.</p>"
+    },
+    {
+      "id": "signs",
+      "tone": "surface",
+      "title": "Signs your Framer site needs attention",
+      "intro": "<p>If one or more of these sounds familiar, a review will show whether it is a quick fix or a wider issue.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "PageSpeed Insights flags a slow Largest Contentful Paint on your main pages on mobile.",
+            "The hero image, video or entrance animation appears noticeably after the text.",
+            "Content jumps while the page loads, or buttons move as you try to tap them.",
+            "Scrolling or opening the menu feels heavy on a phone.",
+            "Sections overflow sideways or the spacing breaks on smaller screens.",
+            "A form, booking tool or chat widget loads slowly or fails to submit.",
+            "Search Console reports Core Web Vitals issues for a group of URLs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-we-optimize",
+      "title": "What our Framer website optimization service covers",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "First-screen loading",
+              "html": "<p>We check what delays the main content and how quickly visitors can reach the first useful action. The work may include hero media, entrance effects, fonts and competing requests.</p>",
+              "meta": "Loading"
+            },
+            {
+              "title": "Images and video",
+              "html": "<p>We review image settings, media dimensions, video files, posters and loading behavior. Framer already handles much of image delivery; we focus on asset choices and page settings that still need attention.</p>",
+              "meta": "Media"
+            },
+            {
+              "title": "Animations and visual effects",
+              "html": "<p>We inspect the interactions that affect loading, scrolling and responsiveness. Where an effect creates a bottleneck, we recommend a lighter implementation or an adjusted mobile treatment that keeps the intended visual direction.</p>",
+              "meta": "Motion"
+            },
+            {
+              "title": "Third-party scripts and embeds",
+              "html": "<p>We assess analytics, forms, chat, booking tools and embedded content. We identify unnecessary loading and consider deferring a tool or loading it only where it is needed, while preserving the functions your business relies on.</p>",
+              "meta": "Scripts"
+            },
+            {
+              "title": "Custom React components and overrides",
+              "html": "<p>We review the code your project controls and address component behavior that creates unnecessary work in the browser. This is particularly useful for sites with custom interactions, integrations or complex templates.</p>",
+              "meta": "Code"
+            },
+            {
+              "title": "Layout stability and mobile behavior",
+              "html": "<p>We investigate content shifts and test the affected layouts across agreed screen sizes. Improvements are checked alongside navigation, forms and key interactions so the site remains practical to use.</p>",
+              "meta": "Stability"
+            },
+            {
+              "title": "Responsive layout and functionality fixes",
+              "html": "<p>We fix issues such as horizontal overflow, inconsistent spacing, difficult mobile navigation, broken links and form behavior within the agreed pages. This can be scoped as a focused repair or included alongside performance work.</p>",
+              "meta": "Fixes"
+            },
+            {
+              "title": "Essential SEO and measurement setup",
+              "html": "<p>Where included in the scope, we check page titles, descriptions, heading structure, indexing settings and the agreed analytics setup. Search strategy, new content and a full redesign can be scoped separately through our <a href=\"/services/framer-development/\">Framer development service</a>.</p>",
+              "meta": "SEO"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>The implementation plan is specific to your project. It identifies the affected pages, the changes we can control and any dependency on a third-party service or Framer itself.</p>"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Request a Framer review",
+              "href": "#performance-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "tone": "surface",
+      "title": "See what improved, with evidence for each change",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<p>You receive a documented baseline and a comparison after implementation. We use repeated tests under comparable conditions and explain the results for each agreed page or template.</p><p>Where real-user data is available, we also review Core Web Vitals:</p>"
+        },
+        {
+          "type": "table",
+          "caption": "Core Web Vitals and Google's good thresholds",
+          "head": [
+            "Metric",
+            "What it tells us",
+            "Good threshold"
+          ],
+          "rows": [
+            [
+              "Largest Contentful Paint (LCP)",
+              "How quickly the main content loads",
+              "2.5 seconds or less"
+            ],
+            [
+              "Interaction to Next Paint (INP)",
+              "How quickly the page responds to interactions",
+              "200 milliseconds or less"
+            ],
+            [
+              "Cumulative Layout Shift (CLS)",
+              "How stable the layout remains",
+              "0.1 or less"
+            ]
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>These are Google's good thresholds, assessed at the 75th percentile of visits. The achievable improvements depend on the project, its integrations and the devices visitors use.</p><p>PageSpeed Insights and Lighthouse help diagnose issues and compare controlled tests. Real-user reports describe actual visits. We identify which type of evidence supports each result, including when the site has too little traffic for a field report.</p><p>Layout and functionality fixes are verified on the agreed screen sizes and user actions. For example, a form repair is checked through successful submission; a navigation fix is checked through the affected menu and links.</p>"
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "A clear process from review to handoff",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "num": "01",
+              "title": "Review your published site",
+              "html": "<p>Send the live or preview URL, the pages that matter most and the issues you want resolved. Include a performance report if you have one. We establish which areas need closer investigation.</p>"
+            },
+            {
+              "num": "02",
+              "title": "Agree on the work",
+              "html": "<p>You receive a scope covering priority issues, affected pages, access requirements, deliverables, price and timeline. The proposal identifies performance work, layout repairs, component fixes and setup tasks separately so you can assess what is included.</p>"
+            },
+            {
+              "num": "03",
+              "title": "Optimize and test",
+              "html": "<p>We work on the agreed changes in a duplicate project or the site's available staging workflow, then test performance and key functionality. We check menus, forms, responsive layouts and the interactions affected by the work.</p>"
+            },
+            {
+              "num": "04",
+              "title": "Review the results",
+              "html": "<p>You receive the comparison, a change log and practical guidance for future updates. We identify any remaining limitations and agree on publication of the reviewed changes.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deliverables",
+      "tone": "surface",
+      "title": "What you receive",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "A prioritized assessment of the issues within scope.",
+            "Implementation of the agreed fixes in your Framer project.",
+            "Mobile and desktop checks for the agreed pages or templates.",
+            "Before-and-after performance measurements where speed work is included, plus checks for the layout and functionality fixes.",
+            "A change log explaining what was adjusted and why.",
+            "A practical handoff covering the changed components, media, integrations and future page updates."
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>For CMS sites, the scope identifies the templates and representative pages to test. For a single landing page, the work can focus on the route from the first screen to the form or booking action.</p>"
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "title": "Work directly with a Framer page speed expert",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<p>Yurii Tarasov leads the work, combining Framer development, UI/UX, custom React and TypeScript components, and technical SEO. That gives you one person who can assess the design, investigate the implementation and explain the changes.</p>"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "View Yurii's official Framer profile",
+              "href": "https://www.framer.com/@yurii-tarasov/"
+            },
+            {
+              "label": "Meet Yurii",
+              "href": "/about/"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Custom video component",
+              "html": "<p>Our published breakdown explains a scroll-controlled Framer video component, including media loading, seek handling and a static fallback for reduced motion. It shows how we approach custom behavior and the browser work behind it.</p>",
+              "meta": "Framer work",
+              "link": {
+                "label": "Read the component breakdown",
+                "href": "/how-scroll-scrubbed-video-works-in-framer/"
+              },
+              "img": {
+                "src": "/wp-content/uploads/2026/09/How-Scroll-Scrubbed-Video-Works-in-Framer.webp",
+                "alt": "Scroll-scrubbed video component in Framer",
+                "width": 1254,
+                "height": 1254
+              }
+            },
+            {
+              "title": "KOS Architecture",
+              "html": "<p>An image-led Framer website for an architecture and interior design studio, with responsive project pages and reusable components.</p>",
+              "meta": "Framer work",
+              "link": {
+                "label": "Explore the Framer project",
+                "href": "/project/kos-architecture-framer-website-development/"
+              },
+              "img": {
+                "src": "/wp-content/uploads/2026/06/kos-arch_project.webp",
+                "alt": "KOS Architecture Framer website, home page",
+                "width": 1571,
+                "height": 1045
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p><em>These examples show our Framer development work. They are not presented as speed optimization case studies.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "tone": "surface",
+      "title": "Choose the scope that fits your next step",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Focused fixes",
+              "html": "<p>A defined set of issues on an existing page, form, layout or component. Useful when you know what needs attention.</p>",
+              "meta": "Small scope"
+            },
+            {
+              "title": "Website optimization",
+              "html": "<p>A review and implementation project covering the agreed performance issues, shared components and representative page types.</p>",
+              "meta": "Project"
+            },
+            {
+              "title": "Technical support for a launch or update",
+              "html": "<p>Help with a designer's client delivery or a team's planned release, including the agreed checks and handoff.</p>",
+              "meta": "Support"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>Pricing depends on the issues, custom code, integrations and number of page types involved. Share your URL and priorities so we can propose a defined scope and quote.</p><p>Planning a larger rebuild? Explore our <a href=\"/services/framer-development/\">Framer design and development service</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Further reading on Framer performance",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<ul><li><a href=\"/is-framer-good-for-seo/\">Is Framer good for SEO? A technical analysis</a></li><li><a href=\"/framer-vs-webflow-2026/\">Framer vs Webflow in 2026: performance, SEO and fit</a></li><li><a href=\"/how-scroll-scrubbed-video-works-in-framer/\">How scroll-scrubbed video works in Framer</a></li><li><a href=\"/connect-claude-to-framer/\">How to connect Claude to Framer, and what an AI build still needs</a></li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "performance-review",
+      "title": "Tell us what your Framer site needs next",
+      "intro": "<p>Send your website or preview URL and the issue you want resolved. Whether you built it yourself, are delivering a client project or maintain the site for your team, we will review the opportunity and recommend a practical next step.</p><p>Prefer email? Contact <a href=\"mailto:hello@tarasovs.me?subject=Framer%20website%20review\">hello@tarasovs.me</a> with your Framer URL and the subject &ldquo;Framer website review.&rdquo;</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Framer website review request",
+            "submitLabel": "Request my Framer review",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website or preview URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website or preview URL, for example yoursite.framer.website"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "I need help as",
+              "options": [
+                "Website owner",
+                "Designer or agency",
+                "In-house team"
+              ]
+            },
+            "messageLabel": "Main concern",
+            "messageOptional": true,
+            "messagePlaceholder": "What needs attention: speed, mobile layouts, forms or custom components? You can also paste a report URL.",
+            "successText": "Thanks. We have received your website URL and will respond by email.",
+            "fullWidthSubmit": false
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Why is my Framer website slow if Framer already optimizes it?",
+        "a": "<p>Framer provides optimized hosting and asset delivery. The finished experience also depends on the media, effects, components and external tools added to the project. We investigate the published site to identify which of those factors is causing the delay.</p>"
+      },
+      {
+        "q": "Can you improve my mobile PageSpeed score?",
+        "a": "<p>We use PageSpeed Insights to investigate mobile bottlenecks and compare changes. The result depends on what is slowing the site down and which elements can be changed. We assess that before proposing the work.</p>"
+      },
+      {
+        "q": "Do you guarantee a 90+ score?",
+        "a": "<p>We agree on targets after reviewing the website. A fixed score depends on the project and testing conditions, especially when essential third-party services are involved. Your proposal defines the work and how we will evaluate it.</p>"
+      },
+      {
+        "q": "Will optimization change my design or remove animations?",
+        "a": "<p>We aim to preserve your visual direction and essential interactions. If an animation or visual effect is a significant cause of the problem, we explain the options and get your agreement before changing it.</p>"
+      },
+      {
+        "q": "Can you optimize a Framer template or someone else's build?",
+        "a": "<p>Yes. We can review template-based websites, existing custom builds and sites with custom components. The scope depends on the project structure and the access available.</p>"
+      },
+      {
+        "q": "Can you fix a website built with AI?",
+        "a": "<p>Yes. We can review existing Framer pages and AI-generated components. We identify the actual issues, agree on the changes and test the affected behavior. The review may find a small repair, a component that needs reworking or parts of the site that already work well.</p>"
+      },
+      {
+        "q": "Can I hire you for mobile layout or form fixes only?",
+        "a": "<p>Yes. Send the affected URL and describe the problem. A focused scope can cover responsive layouts, navigation, forms or a specific component without requiring a broader optimization project.</p>"
+      },
+      {
+        "q": "Can you work with my designer or agency?",
+        "a": "<p>Yes. We can work from an agreed issue list, communicate with your design team and provide a documented technical handoff. Responsibilities, client communication and any white-label arrangement are agreed before work begins.</p>"
+      },
+      {
+        "q": "Does Framer speed optimization help SEO?",
+        "a": "<p>Good Core Web Vitals support page experience and are used by Google's ranking systems. Performance work can improve that part of your site's foundation. Search visibility also depends on relevance, content, crawlability and other signals. Read our <a href=\"/is-framer-good-for-seo/\">technical analysis of Framer SEO</a>.</p>"
+      },
+      {
+        "q": "How long does the work take, and what access do you need?",
+        "a": "<p>We confirm the timeline after reviewing your URL and requirements. Implementation usually requires project access through a Framer invitation. If an issue involves an external integration, we identify the additional access needed in the scope. Field reports may take longer to reflect improvements because they depend on new real-user data.</p>"
+      }
+    ]
+  },
+  "cta": null,
+  "formSubject": "Framer website review request"
+}

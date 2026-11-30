@@ -466,6 +466,7 @@ display: block;
 <p>One caveat: heavy use of animations can affect performance if not managed carefully. We've seen well-designed Framer sites drop to the mid-70s on mobile PageSpeed when animation load isn't managed. The fix is usually straightforward, but it requires attention.</p>
 <p><strong>Webflow</strong> also produces fast sites, but performance is more variable. Webflow exports or hosts sites with a meaningful amount of JavaScript, and CMS-driven pages can add render-blocking requests. Achieving consistently high Core Web Vitals requires more deliberate optimization.</p>
 <div class="ta-verdict"><strong>Verdict:</strong> For the fastest possible static pages with minimal overhead, Framer has a structural advantage. Complex CMS-heavy sites require active performance management on both platforms.</div>
+<p>For an existing Framer site that feels slow, explore our <a href="/services/framer-speed-optimization/">Framer speed optimization service</a> before deciding whether a rebuild is necessary.</p>
 <h2 id="seo">SEO Capabilities</h2>
 <p>Both platforms give you the tools for solid on-page SEO. The difference is in how much control you have and how deep that control goes.</p>
 </div><!-- /ta-body -->
