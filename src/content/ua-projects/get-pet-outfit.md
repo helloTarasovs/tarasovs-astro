@@ -3,13 +3,13 @@ title: "Get Pet Outfit"
 slug: "get-pet-outfit"
 pubDate: "2026-12-14"
 categories: ["shopify"]
-cover: {"src":"/wp-content/uploads/2026/12/get-pet-outfit-poster.webp","alt":"Презентаційний макет Shopify-магазину Get Pet Outfit на ноутбуці й телефоні з одягом для тварин і захисними чохлами для лап собаки","width":1448,"height":1086}
+cover: {"src":"/wp-content/uploads/2026/12/get-pet-outfit-winter-poster.webp","alt":"Зимовий постер Get Pet Outfit: макет Shopify-магазину на ноутбуці та французький бульдог у сірому светрі на засніженому подвір’ї","width":1448,"height":1086}
 seo:
   title: "Get Pet Outfit — дизайн і розробка магазину Shopify | Tarasovs"
   description: "Дизайн і розробка Shopify-магазину Get Pet Outfit: тепла візуальна айдентика, каталог одягу для тварин, галереї товарів і вибір розміру."
   canonical: "/ua/roboty/get-pet-outfit/"
   robots: "index, follow"
-  ogImage: "/wp-content/uploads/2026/12/get-pet-outfit-poster.webp"
+  ogImage: "/wp-content/uploads/2026/12/get-pet-outfit-winter-poster.webp"
 summary: "<p>Get Pet Outfit — інтернет-магазин одягу й аксесуарів для собак і котів. Ми спроєктували й розробили його вітрину на Shopify навколо зрозумілого шляху: знайти одяг, побачити його на тварині, вибрати розмір і перейти до покупки.</p><p>Дизайн поєднує теплі кольори, великі фотографії товарів і просту навігацію. Сезонні колекції створюють характер головної сторінки, а каталог і сторінки товарів дають потрібну для вибору інформацію.</p>"
 task: "Об’єднати одяг та практичні аксесуари для тварин у цілісному Shopify-магазині з упізнаваним оформленням і зрозумілими переходами до характеристик, розмірів та умов покупки."
 details:

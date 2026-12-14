@@ -3,13 +3,13 @@ title: "Get Pet Outfit"
 slug: "get-pet-outfit"
 pubDate: "2026-12-14"
 categories: ["shopify"]
-cover: {"src":"/wp-content/uploads/2026/12/get-pet-outfit-poster.webp","alt":"Get Pet Outfit Shopify store shown in desktop and mobile presentation mockups, featuring pet clothing and protective dog leg covers","width":1448,"height":1086}
+cover: {"src":"/wp-content/uploads/2026/12/get-pet-outfit-winter-poster.webp","alt":"Get Pet Outfit Shopify portfolio poster with a laptop storefront mockup and a French bulldog in a grey sweater in a snowy setting","width":1448,"height":1086}
 seo:
   title: "Get Pet Outfit: Shopify Store Development | Tarasovs"
   description: "Shopify store design and development for Get Pet Outfit, with a warm visual identity, a pet apparel catalog, product galleries and size selection."
   canonical: "/project/get-pet-outfit/"
   robots: "index, follow"
-  ogImage: "/wp-content/uploads/2026/12/get-pet-outfit-poster.webp"
+  ogImage: "/wp-content/uploads/2026/12/get-pet-outfit-winter-poster.webp"
 summary: "<p>Get Pet Outfit is an online store selling clothing and accessories\nfor dogs and cats. We designed and developed its Shopify storefront\naround a simple shopping journey: discover an outfit, see how it looks\non a pet, choose a size and continue to purchase.</p><p>The design combines warm colors, large product imagery and\nstraightforward navigation. Seasonal collections give the homepage its\npersonality, while the catalog and product pages provide the practical\ndetails shoppers need.</p>"
 task: "Bring pet clothing and practical accessories into a consistent Shopify store, with a recognisable visual style and clear routes to product information, sizing and store policies."
 details: [{"label":"Client","value":"Get Pet Outfit"},{"label":"Our role","value":"Storefront design, Shopify development, catalogue and product page presentation"},{"label":"Platform","value":"Shopify"},{"label":"Industry","value":"Pet apparel and accessories"},{"label":"Market","value":"United States"},{"label":"Website language","value":"English"},{"label":"Website","value":"<a href=\"https://getpetoutfit.com/\" target=\"_blank\" rel=\"noopener\">getpetoutfit.com</a>"}]
