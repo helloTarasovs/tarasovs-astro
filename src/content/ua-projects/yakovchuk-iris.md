@@ -3,17 +3,13 @@ title: "Яковчук Ірис"
 slug: "yakovchuk-iris"
 pubDate: "2026-12-14"
 categories: ["wordpress"]
-cover:
-  src: "/wp-content/uploads/2026/12/yakovchuk-iris-cover.webp"
-  alt: "Головна сторінка «Яковчук Ірис» зі знайомством із розсадником і фотографією рожевих ірисів"
-  width: 1200
-  height: 900
+cover: {"src":"/wp-content/uploads/2026/12/yakovchuk-iris-poster.webp","alt":"Сайт «Яковчук Ірис» на WordPress і WooCommerce на комп’ютері та телефоні на тлі рожевих ірисів","width":1448,"height":1086}
 seo:
   title: "Яковчук Ірис — сайт на WordPress і WooCommerce | Tarasovs"
   description: "Дизайн і розробка сайту розсадника «Яковчук Ірис» на WordPress і WooCommerce: каталог із фільтрами, сторінки сортів і сезонне приймання замовлень."
   canonical: "/ua/roboty/yakovchuk-iris/"
   robots: "index, follow"
-  ogImage: "/wp-content/uploads/2026/12/yakovchuk-iris-cover.webp"
+  ogImage: "/wp-content/uploads/2026/12/yakovchuk-iris-poster.webp"
 summary: "<p>«Яковчук Ірис» — сімейний розсадник у Ворожбі, заснований у 1998 році. Власники вирощують борідкові іриси й лілейники та пропонують сорти власної селекції. Ми спроєктували й розробили україномовний сайт, який поєднує історію розсадника, каталог рослин та інформацію про сезонні замовлення.</p><p>Сайт працює на WordPress і WooCommerce з власною блоковою темою. Великі фотографії квітів доповнюють характеристики сортів і зрозумілу навігацію каталогом. Розробку завершено, сайт працює; приймання замовлень відкривається в січні 2027 року.</p>"
 task: "Спроєктувати й розробити україномовний сайт розсадника: головну, каталог, сторінки сортів та інформаційні розділи. Допомогти відвідувачам орієнтуватися в спеціалізованій колекції й розуміти сезонний порядок замовлення. Реалізувати сайт на власній блоковій темі WordPress."
 details:
@@ -32,6 +28,10 @@ details:
   - label: "Сайт"
     value: '<a href="https://yakovchuk-iris.in.ua/" rel="noopener" target="_blank">yakovchuk-iris.in.ua</a>'
 gallery:
+  - src: "/wp-content/uploads/2026/12/yakovchuk-iris-poster.webp"
+    alt: "Сайт «Яковчук Ірис» на WordPress і WooCommerce на комп’ютері та телефоні на тлі рожевих ірисів"
+    width: 1448
+    height: 1086
   - src: "/wp-content/uploads/2026/12/yakovchuk-iris-home.webp"
     alt: "Головна «Яковчук Ірис»: знайомство з розсадником, фотографія ірисів і кнопки переходу до каталогу та PDF"
     width: 1437
