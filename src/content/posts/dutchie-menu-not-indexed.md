@@ -19,11 +19,32 @@ jsonld:
   - {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Google index a Dutchie iframe menu?","acceptedAnswer":{"@type":"Answer","text":"Yes, embedded menus can have indexing support. Check the exact URLs your integration produces and inspect their status. The result can differ from one store or configuration to another."}},{"@type":"Question","name":"Does “URL is available to Google” mean the page is indexed?","acceptedAnswer":{"@type":"Answer","text":"No. That is a live-test result about the current page. Use the indexed inspection record to check inclusion, then Performance data to see whether the page earns search impressions."}},{"@type":"Question","name":"Will Product schema solve a missing menu page?","acceptedAnswer":{"@type":"Answer","text":"It does not replace URL discovery or crawl access. Also, Google's Product rich-result guidelines exclude recreational drugs. Keep technical validation, indexing and eligibility for a particular search feature separate."}}]}
 ---
 
-<img src="/wp-content/uploads/2026/12/dutchie-menu-indexing-url-inspection.webp" alt="Dispensary product menu beside a URL inspection panel, with a blue magnifying glass highlighting /menu/flower/." width="1254" height="1254" loading="eager" fetchpriority="high" decoding="async" />
-
 <p class="resource-byline">By Yurii Tarasov · 8 min read</p>
 
-<p><strong>Quick answer:</strong> If your Dutchie menu is not showing on Google, inspect a specific menu or product URL in Search Console before changing platforms. Identify how the menu is delivered, then check discovery, crawl access, rendering, indexing directives and canonical selection. An embedded menu can have search visibility; the configuration and the evidence from your own URLs determine the next step.</p>
+<section class="resource-answer" aria-label="Quick answer">
+<div class="resource-answer-label">Quick Answer</div>
+<p>If your Dutchie menu is not showing on Google, inspect a specific menu or product URL in Search Console before changing platforms. Identify how the menu is delivered, then check discovery, crawl access, rendering, indexing directives and canonical selection. An embedded menu can have search visibility; the configuration and the evidence from your own URLs determine the next step.</p>
+</section>
+
+<nav class="resource-toc" aria-label="Table of contents">
+<div class="resource-toc-label">In this article</div>
+<ol>
+<li><a href="#1-identify-the-menu-configuration-you-actually-have">Identify the menu configuration you actually have</a></li>
+<li><a href="#2-separate-not-indexed-from-not-ranking">Separate “not indexed” from “not ranking”</a></li>
+<li><a href="#3-check-what-happens-when-the-url-opens-directly">Check what happens when the URL opens directly</a></li>
+<li><a href="#4-review-the-content-google-can-render">Review the content Google can render</a></li>
+<li><a href="#5-check-robots-and-canonical-signals-together">Check robots and canonical signals together</a></li>
+<li><a href="#6-verify-seo-settings-and-the-correct-sitemap-route">Verify SEO settings and the correct sitemap route</a></li>
+<li><a href="#7-make-useful-catalog-pages-discoverable-from-the-website">Make useful catalog pages discoverable from the website</a></li>
+<li><a href="#8-turn-the-findings-into-a-fix-list">Turn the findings into a fix list</a></li>
+<li><a href="#when-should-you-consider-a-different-dutchie-setup">When should you consider a different Dutchie setup?</a></li>
+<li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+<li><a href="#request-a-dutchie-menu-indexing-audit">Request a Dutchie menu indexing audit</a></li>
+<li><a href="#download-audit-template">Download the audit template</a></li>
+</ol>
+</nav>
+
+<img src="/wp-content/uploads/2026/12/dutchie-menu-indexing-url-inspection.webp" alt="Dispensary product menu beside a URL inspection panel, with a blue magnifying glass highlighting /menu/flower/." width="1254" height="1254" loading="eager" fetchpriority="high" decoding="async" />
 <p>Your menu opens on a phone. Customers can choose a product and place an order. But Google seems to show only your homepage, or sends shoppers to a marketplace instead of your store.</p>
 <p>That gap can come from several places. A product might have no discoverable URL, an age gate might prevent its content from loading, or Google might have selected a different canonical. A page can also be indexed and simply rank poorly for the searches you tested.</p>
 <p>This checklist helps separate those problems so you can scope the right <a href="/dutchie-menu-seo/">Dutchie menu SEO work</a>.</p>

@@ -5,6 +5,11 @@ pubDate: "2026-12-14"
 excerpt: "Audit your dispensary's Google Maps visibility with a repeatable local grid, profile checks, competitor comparisons and location-level performance tracking."
 categories: ["seo"]
 tags: ["seo","local-seo"]
+cover:
+  src: "/wp-content/uploads/2026/12/dispensary-google-maps-audit.webp"
+  alt: "Dispensary storefront with a blue location pin above a neighborhood map marked with audit locations."
+  width: 1254
+  height: 1254
 seo:
   title: "Dispensary Google Maps SEO: A Practical Audit"
   description: "Audit your dispensary's Google Maps visibility with a repeatable local grid, profile checks, competitor comparisons and location-level performance tracking."
@@ -16,7 +21,30 @@ jsonld:
 
 <p class="resource-byline">By Yurii Tarasov · 8 min read</p>
 
-<p><strong>Quick answer:</strong> To improve a dispensary's Google Maps visibility, first establish where it appears for relevant searches across its real customer area. Check the accuracy and eligibility of the Business Profile, review the connected location page, compare nearby competitors and measure the same locations again after documented changes. A ranking from one phone at the storefront is an incomplete baseline.</p>
+<section class="resource-answer" aria-label="Quick answer">
+<div class="resource-answer-label">Quick Answer</div>
+<p>To improve a dispensary's Google Maps visibility, first establish where it appears for relevant searches across its real customer area. Check the accuracy and eligibility of the Business Profile, review the connected location page, compare nearby competitors and measure the same locations again after documented changes. A ranking from one phone at the storefront is an incomplete baseline.</p>
+</section>
+
+<nav class="resource-toc" aria-label="Table of contents">
+<div class="resource-toc-label">In this article</div>
+<ol>
+<li><a href="#1-define-the-searches-and-customer-area">Define the searches and customer area</a></li>
+<li><a href="#2-build-a-repeatable-local-ranking-grid">Build a repeatable local ranking grid</a></li>
+<li><a href="#3-summarize-coverage-without-hiding-missing-results">Summarize coverage without hiding missing results</a></li>
+<li><a href="#4-check-eligibility-and-profile-accuracy">Check eligibility and profile accuracy</a></li>
+<li><a href="#5-review-the-page-connected-to-the-profile">Review the page connected to the profile</a></li>
+<li><a href="#6-compare-the-businesses-that-appear-at-the-same-points">Compare the businesses that appear at the same points</a></li>
+<li><a href="#7-create-a-sustainable-review-and-content-process">Create a sustainable review and content process</a></li>
+<li><a href="#8-prioritize-fixes-by-customer-impact-and-evidence">Prioritize fixes by customer impact and evidence</a></li>
+<li><a href="#9-track-customer-actions-alongside-rankings">Track customer actions alongside rankings</a></li>
+<li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+<li><a href="#get-a-google-maps-visibility-audit">Get a Google Maps visibility audit</a></li>
+<li><a href="#download-audit-template">Download the audit template</a></li>
+</ol>
+</nav>
+
+<img src="/wp-content/uploads/2026/12/dispensary-google-maps-audit.webp" alt="Dispensary storefront with a blue location pin above a neighborhood map marked with audit locations." width="1254" height="1254" loading="eager" fetchpriority="high" decoding="async" />
 <p>Your dispensary can appear prominently when you search from inside the shop and disappear when a customer searches several blocks away. Both observations may be accurate.</p>
 <p>Google's <a href="https://support.google.com/business/answer/7091?hl=en">local ranking guidance</a> identifies relevance, distance and prominence as the main factors. That makes location part of the measurement, not background information you can ignore.</p>
 <p>For a useful audit, replace “we rank third” with a more precise statement: this store appeared in this position, for this query, from this point, on this date and search surface.</p>

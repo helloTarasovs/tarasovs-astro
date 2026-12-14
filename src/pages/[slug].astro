@@ -4,6 +4,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ShareButtons from '../components/ShareButtons.astro';
+import '../styles/article-resources.css';
 import { articleSchema, breadcrumbSchema, withFallbackArticle } from '../lib/schema';
 
 export async function getStaticPaths() {

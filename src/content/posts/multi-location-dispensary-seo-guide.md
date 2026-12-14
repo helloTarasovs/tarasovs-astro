@@ -5,6 +5,11 @@ pubDate: "2026-12-14"
 excerpt: "Plan SEO for multiple dispensary locations with useful store pages, location-specific menus, careful canonical decisions and reporting for each shop."
 categories: ["seo"]
 tags: ["seo","local-seo"]
+cover:
+  src: "/wp-content/uploads/2026/12/multi-location-dispensary-seo-guide.webp"
+  alt: "Illustrated dispensary storefronts labeled Chelsea and Park Slope, connected by a blue route across a map."
+  width: 1254
+  height: 1254
 seo:
   title: "Multi-Location Dispensary SEO: Pages, Menus & Tracking"
   description: "Plan SEO for multiple dispensary locations with useful store pages, location-specific menus, careful canonical decisions and reporting for each shop."
@@ -16,7 +21,30 @@ jsonld:
 
 <p class="resource-byline">By Yurii Tarasov · 9 min read</p>
 
-<p><strong>Quick answer:</strong> Multi-location dispensary SEO needs a clear connection between each physical store, its website page, its current menu and its reporting. Give each location a useful destination, preserve the correct store when customers follow catalog links, and decide which similar URLs should be indexed based on their actual purpose. Measure performance separately for every shop.</p>
+<section class="resource-answer" aria-label="Quick answer">
+<div class="resource-answer-label">Quick Answer</div>
+<p>Multi-location dispensary SEO needs a clear connection between each physical store, its website page, its current menu and its reporting. Give each location a useful destination, preserve the correct store when customers follow catalog links, and decide which similar URLs should be indexed based on their actual purpose. Measure performance separately for every shop.</p>
+</section>
+
+<nav class="resource-toc" aria-label="Table of contents">
+<div class="resource-toc-label">In this article</div>
+<ol>
+<li><a href="#1-give-each-page-a-distinct-job">Give each page a distinct job</a></li>
+<li><a href="#2-design-a-url-map-before-changing-the-live-site">Design a URL map before changing the live site</a></li>
+<li><a href="#3-make-every-store-page-useful-on-its-own">Make every store page useful on its own</a></li>
+<li><a href="#4-connect-each-business-profile-to-the-correct-location">Connect each Business Profile to the correct location</a></li>
+<li><a href="#5-test-the-menu-journey-without-a-saved-store-preference">Test the menu journey without a saved store preference</a></li>
+<li><a href="#6-decide-how-to-handle-similar-categories-and-products">Decide how to handle similar categories and products</a></li>
+<li><a href="#7-keep-page-data-and-internal-links-aligned">Keep page data and internal links aligned</a></li>
+<li><a href="#8-build-reporting-around-stable-location-identifiers">Build reporting around stable location identifiers</a></li>
+<li><a href="#9-give-each-store-a-launch-and-maintenance-record">Give each store a launch and maintenance record</a></li>
+<li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+<li><a href="#request-a-multi-location-seo-architecture-review">Request a multi-location SEO architecture review</a></li>
+<li><a href="#download-audit-template">Download the audit template</a></li>
+</ol>
+</nav>
+
+<img src="/wp-content/uploads/2026/12/multi-location-dispensary-seo-guide.webp" alt="Illustrated dispensary storefronts labeled Chelsea and Park Slope, connected by a blue route across a map." width="1254" height="1254" loading="eager" fetchpriority="high" decoding="async" />
 <p>A second store can create search problems that a one-store website never exposed. Both Business Profiles link to the homepage. The menu remembers the last location a customer selected. The same product appears at several addresses, while reporting blends all visits into one total.</p>
 <p>The operator sees a brand website. A first-time customer needs something more specific: a store they can reach, stock they can order and accurate instructions for that location.</p>
 <p>Build the structure around that journey. It is also a practical foundation for <a href="/dispensary-seo-new-york/">dispensary SEO across New York State</a>.</p>
