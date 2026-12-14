@@ -20,6 +20,7 @@ export const PAIRS: Record<Lang, string>[] = [
   { uk: '/ua/kontakty/', en: '/contact-us/' },
   { uk: '/ua/roboty/', en: '/case-studies/' },
   { uk: '/ua/roboty/yakovchuk-iris/', en: '/project/yakovchuk-iris/' },
+  { uk: '/ua/roboty/get-pet-outfit/', en: '/project/get-pet-outfit/' },
   { uk: '/ua/polityka-konfidentsiinosti/', en: '/privacy-cookie-policy-tarasovs-digital-agency/' },
   // Translated blog posts (src/content/ua-posts/<name>.md)
   { uk: '/ua/blog/', en: '/category/insights/' },

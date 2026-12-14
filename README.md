@@ -61,7 +61,8 @@ public/            static assets, _redirects, _headers
 
 ## Running locally
 
-Requires Node 22.12 or newer.
+Requires Node 22.23.4 or newer.
+The tested version is pinned in `.nvmrc`; with nvm, run `nvm install` and `nvm use` before installing dependencies.
 
 ```sh
 npm install

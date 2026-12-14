@@ -8,6 +8,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   webflow: 'Webflow',
   'seo-and-ai-visibility': 'SEO and AI Visibility',
   wordpress: 'WordPress',
+  shopify: 'Shopify',
 };
 
 export const categoryLabel = (slug: string, lang: Lang = 'en') =>
