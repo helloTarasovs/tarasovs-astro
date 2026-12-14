@@ -1,4 +1,13 @@
 /* Audit guides share the Quick Answer and contents treatment used by existing posts. */
+.resource-byline { color: var(--color-text-muted); font-size: var(--text-sm); }
+.resource-table-scroll {
+  overflow-x: auto;
+  margin-block: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.resource-table-scroll table { display: table; width: 100%; min-width: 420px; margin: 0; }
+.resource-table-scroll th { background: var(--color-surface-2); }
 .post:has(.resource-answer) > .post-header,
 .post:has(.resource-answer) > .post-body,
 .post:has(.resource-answer) > .post-footer {
