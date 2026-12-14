@@ -23,6 +23,7 @@ export const PAIRS: Record<Lang, string>[] = [
   { uk: '/ua/polityka-konfidentsiinosti/', en: '/privacy-cookie-policy-tarasovs-digital-agency/' },
   // Translated blog posts (src/content/ua-posts/<name>.md)
   { uk: '/ua/blog/', en: '/category/insights/' },
+  { uk: '/ua/blog/woocommerce-performance-case-study/', en: '/woocommerce-performance-case-study/' },
   { uk: '/ua/blog/shcho-take-geo/', en: '/what-is-geo-generative-engine-optimization/' },
   { uk: '/ua/blog/geo-slovnyk/', en: '/geo-glossary/' },
   { uk: '/ua/blog/ai-vidpovidi-pro-brendovi-zapyty/', en: '/ai-overviews-branded-searches/' },
