@@ -5,6 +5,11 @@ pubDate: "2026-12-14"
 excerpt: "Diagnose missing Dutchie menu pages with a practical checklist for Search Console, SEO settings, sitemaps, canonicals, age gates and crawlability."
 categories: ["seo"]
 tags: ["seo","dutchie"]
+cover:
+  src: "/wp-content/uploads/2026/12/dutchie-menu-indexing-url-inspection.webp"
+  alt: "Dispensary product menu beside a URL inspection panel, with a blue magnifying glass highlighting /menu/flower/."
+  width: 1254
+  height: 1254
 seo:
   title: "Dutchie Menu Not Showing on Google? Indexing Checklist"
   description: "Diagnose missing Dutchie menu pages with a practical checklist for Search Console, SEO settings, sitemaps, canonicals, age gates and crawlability."
@@ -13,6 +18,8 @@ seo:
 jsonld:
   - {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Google index a Dutchie iframe menu?","acceptedAnswer":{"@type":"Answer","text":"Yes, embedded menus can have indexing support. Check the exact URLs your integration produces and inspect their status. The result can differ from one store or configuration to another."}},{"@type":"Question","name":"Does “URL is available to Google” mean the page is indexed?","acceptedAnswer":{"@type":"Answer","text":"No. That is a live-test result about the current page. Use the indexed inspection record to check inclusion, then Performance data to see whether the page earns search impressions."}},{"@type":"Question","name":"Will Product schema solve a missing menu page?","acceptedAnswer":{"@type":"Answer","text":"It does not replace URL discovery or crawl access. Also, Google's Product rich-result guidelines exclude recreational drugs. Keep technical validation, indexing and eligibility for a particular search feature separate."}}]}
 ---
+
+<img src="/wp-content/uploads/2026/12/dutchie-menu-indexing-url-inspection.webp" alt="Dispensary product menu beside a URL inspection panel, with a blue magnifying glass highlighting /menu/flower/." width="1254" height="1254" loading="eager" fetchpriority="high" decoding="async" />
 
 <p class="resource-byline">By Yurii Tarasov · 8 min read</p>
 
