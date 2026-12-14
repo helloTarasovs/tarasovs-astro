@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import ProjectPage from '../../../layouts/ProjectPage.astro';
+
+export async function getStaticPaths() {
+  return (await getCollection('uaProjects')).map((project) => ({ params: { slug: project.data.slug }, props: { project } }));
+}
+const { project } = Astro.props;
+---
+<ProjectPage project={project} lang="uk" />

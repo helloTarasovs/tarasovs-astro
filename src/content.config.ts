@@ -47,19 +47,21 @@ const uaPosts = defineCollection({
   schema: z.object({ ...base, excerpt: z.string().optional(), enSlug: z.string() }),
 });
 
+// Shared schema keeps translated case studies compatible with the same layout.
+const projectSchema = z.object({
+  ...base,
+  summary: z.string().optional(),
+  task: z.string().optional(),
+  details: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+  gallery: z.array(z.object({ src: z.string(), alt: z.string().default(''), width: z.number().optional(), height: z.number().optional() })).default([]),
+});
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
-  // summary / task / details / gallery come from the Ohio portfolio fields on the live pages
-  // (the WordPress REST export left most project bodies empty).
-  schema: z.object({
-    ...base,
-    summary: z.string().optional(),
-    task: z.string().optional(),
-    details: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
-    gallery: z
-      .array(z.object({ src: z.string(), alt: z.string().default(''), width: z.number().optional(), height: z.number().optional() }))
-      .default([]),
-  }),
+  schema: projectSchema,
+});
+const uaProjects = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/ua-projects' }),
+  schema: projectSchema,
 });
 
 // One JSON file per dispensary (data from /wp-json/tdv/v1/dispensaries/{slug})
@@ -85,4 +87,4 @@ const profiles = defineCollection({
     .passthrough(),
 });
 
-export const collections = { posts, uaPosts, projects, profiles };
+export const collections = { posts, uaPosts, projects, uaProjects, profiles };
