@@ -19,6 +19,7 @@ const cover = z
     alt: z.string().default(''),
     width: z.number().optional(),
     height: z.number().optional(),
+    fit: z.enum(['cover', 'contain']).optional(),
   })
   .optional();
 

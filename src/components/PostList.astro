@@ -25,7 +25,7 @@ const pageUrl = (n: number) => (n === 1 ? '/category/insights/' : `/category/ins
 const json = allPosts
   ? JSON.stringify(allPosts.map((p) => ({
       href: `${base}${p.data.slug}/`,
-      img: p.data.cover ? { src: p.data.cover.src, alt: p.data.cover.alt, w: p.data.cover.width, h: p.data.cover.height } : null,
+      img: p.data.cover ? { src: p.data.cover.src, alt: p.data.cover.alt, w: p.data.cover.width, h: p.data.cover.height, fit: p.data.cover.fit } : null,
       title: p.data.title,
       iso: p.data.pubDate.toISOString(),
       date: fmt(p.data.pubDate),
@@ -47,7 +47,7 @@ const json = allPosts
     <li class:list={['post-card', { reveal: i >= 6 && !filterable }]} data-tags={postTags(p.data, 99).join('|')}>
       <a href={`${base}${p.data.slug}/`}>
         {p.data.cover
-          ? <img src={p.data.cover.src} alt={p.data.cover.alt} width={p.data.cover.width} height={p.data.cover.height} loading="lazy" decoding="async" />
+          ? <img src={p.data.cover.src} alt={p.data.cover.alt} width={p.data.cover.width} height={p.data.cover.height} style={p.data.cover.fit ? { objectFit: p.data.cover.fit } : undefined} loading="lazy" decoding="async" />
           : <img src="/og-default.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async" />}
         <h2>{p.data.title}</h2>
       </a>
@@ -110,6 +110,7 @@ const json = allPosts
       c.querySelector('a').href = p.href;
       const img = c.querySelector('img');
       if (p.img) { img.src = p.img.src; img.alt = p.img.alt || ''; if (p.img.w) img.width = p.img.w; if (p.img.h) img.height = p.img.h; }
+      img.style.objectFit = p.img?.fit || 'cover';
       c.querySelector('h2').textContent = p.title;
       const t = c.querySelector('time'); t.dateTime = p.iso; t.textContent = p.date;
       const ex = c.querySelector('p'); if (p.excerpt) ex.textContent = p.excerpt; else ex.remove();

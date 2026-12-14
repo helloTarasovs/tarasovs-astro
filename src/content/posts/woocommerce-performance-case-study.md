@@ -5,7 +5,7 @@ pubDate: "2026-12-14"
 excerpt: "A real WooCommerce performance case study: 94 mobile and 99 desktop in PageSpeed Insights, with responsive images, selective assets and theme-level changes."
 categories: ["wordpress", "seo"]
 tags: ["wordpress", "woocommerce", "performance"]
-cover: {"src":"/wp-content/uploads/2026/12/woocommerce-pagespeed-results.webp","alt":"PageSpeed Insights homepage reports for Yakovchuk Iris: mobile Performance 94 and desktop Performance 99","width":1800,"height":1440}
+cover: {"src":"/wp-content/uploads/2026/12/woocommerce-pagespeed-results.webp","alt":"PageSpeed Insights homepage reports for Yakovchuk Iris: mobile Performance 94 and desktop Performance 99","width":1800,"height":1440,"fit":"contain"}
 seo:
   title: "WooCommerce Performance Case Study: 94 Mobile, 99 Desktop"
   description: "A real WooCommerce performance case study: 94 mobile and 99 desktop in PageSpeed Insights, with responsive images, selective assets and theme-level changes."
