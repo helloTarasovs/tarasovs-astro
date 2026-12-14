@@ -1,0 +1,3 @@
+﻿store_id,store_name,store_page_url,menu_url,sample_category_url,sample_product_url,gbp_profile_url,gbp_website_url,utm_campaign,primary_phone,hours_verified_on,canonical_rule_reviewed,indexing_sample_checked_on,ga4_location_identifier,ordering_location_identifier,direct_landing_test,owner,next_action
+chelsea_example,Illustrative store: Chelsea,,,,,,,gbp_chelsea,,,,,,,,,
+park_slope_example,Illustrative store: Park Slope,,,,,,,gbp_park_slope,,,,,,,,,

@@ -1,0 +1,4 @@
+﻿checked_at,store_id,url,page_role,configuration,http_status,redirect_target,index_status,last_crawl,declared_canonical,google_selected_canonical,robots_crawl_allowed,indexing_allowed,rendered_content_ok,sitemap_found,issue,next_action,owner,recheck_date
+,example_store,,menu,,,,,,,,,,,,,,,
+,example_store,,category,,,,,,,,,,,,,,,
+,example_store,,product,,,,,,,,,,,,,,,

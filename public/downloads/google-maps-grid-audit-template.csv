@@ -1,0 +1,10 @@
+﻿checked_at,store_id,point_id,latitude,longitude,query,surface,language,device_setting,search_depth,rank_if_found,not_found_within_depth,competitor_1,competitor_2,competitor_3,tracker,notes
+,example_store,point_01,,,,,,,,,,,,,,
+,example_store,point_02,,,,,,,,,,,,,,
+,example_store,point_03,,,,,,,,,,,,,,
+,example_store,point_04,,,,,,,,,,,,,,
+,example_store,point_05,,,,,,,,,,,,,,
+,example_store,point_06,,,,,,,,,,,,,,
+,example_store,point_07,,,,,,,,,,,,,,
+,example_store,point_08,,,,,,,,,,,,,,
+,example_store,point_09,,,,,,,,,,,,,,
