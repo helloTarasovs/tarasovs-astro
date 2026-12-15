@@ -5,7 +5,7 @@ export const SITE = {
   defaultOgImage: '/images/og-logo.png', // 1200x630 social sharing image
   locale: 'en_US',
   twitterCard: 'summary_large_image',
-  facebookAppId: '290322358917270',
+  facebookAppId: '2568233820322601',
 };
 
 // Every CTA button on /ua/ pages: the Ukrainian contact form (src/pages/ua/kontakty.astro).
