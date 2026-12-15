@@ -75,7 +75,10 @@ Quality checks after each build:
 ```sh
 node scripts/check-images.mjs   # every referenced image exists, must print "0 missing"
 node scripts/check-urls.mjs     # built pages match the URL map
+node scripts/check-site.mjs     # generated links, anchors, IDs, assets and article schemas
 ```
+
+The `css-what` override selects the security-fixed 8.1 release while SVGO and Cheerio still request older versions. It is tested with the pinned Node version, both selector consumers and the production build; review it when those upstream dependencies update.
 
 ## Workflow
 

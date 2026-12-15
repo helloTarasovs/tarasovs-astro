@@ -45,10 +45,28 @@ const items: Item[] = [
   ...(hasFaq ? [{ kind: 'faq' } as Item] : []),
   ...(formSection ? [{ kind: 'section', section: formSection } as Item] : []),
 ];
-const slugify = (s: string) => s.replace(/<[^>]+>/g, '').toLowerCase().replace(/&[a-z#0-9]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+const slugify = (s: string) => s.replace(/<[^>]+>/g, '').toLowerCase().replace(/&[a-z#0-9]+;/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').slice(0, 60);
+// Reserve the layout's IDs and explicit anchors before deriving IDs from headings. This keeps
+// existing links stable even when another heading has the same slug, including Ukrainian headings.
+const usedIds = new Set<string>([
+  ...(hasFaq ? ['faq', 'faq-title'] : []),
+  ...(data.cta ? ['cta-title'] : []),
+]);
+const sectionIds = new Map<(typeof data.sections)[number], string>();
+const assignId = (section: (typeof data.sections)[number], base: string) => {
+  let id = base;
+  for (let suffix = 2; usedIds.has(id) || (section.title && usedIds.has(`${id}-title`)); suffix++) id = `${base}-${suffix}`;
+  usedIds.add(id);
+  if (section.title) usedIds.add(`${id}-title`);
+  sectionIds.set(section, id);
+};
+data.sections.filter((section) => section.id?.trim()).forEach((section) => assignId(section, section.id!.trim()));
+data.sections.forEach((section, index) => {
+  if (!sectionIds.has(section)) assignId(section, slugify(section.title ?? '') || `section-${index + 1}`);
+});
 // Header "Get Started" jumps to this page's own form when it has one (data.headerCta overrides it).
 const formSec = data.sections.find((x) => x.blocks.some((b) => b.type === 'form'));
-const headerCta = data.headerCta ?? (formSec ? `#${formSec.id ?? slugify(formSec.title ?? '')}` : undefined);
+const headerCta = data.headerCta ?? (formSec ? `#${sectionIds.get(formSec)}` : undefined);
 ---
 <Base title={page.seo.title} description={page.seo.description} canonical={page.seo.canonical} robots={page.seo.robots} ogImage={page.seo.ogImage} jsonld={jsonld} headerCta={headerCta}>
   <article class:list={['service', { 'service--center': center }]}>
@@ -144,7 +162,7 @@ const headerCta = data.headerCta ?? (formSec ? `#${formSec.id ?? slugify(formSec
       const sec = it.section!;
       // First section after the hero can sit on the first screen: never animated
       const reveal = i > 0;
-      const id = sec.id ?? (sec.title ? slugify(sec.title) : undefined);
+      const id = sectionIds.get(sec)!;
       return (
         <section class:list={['section', sec.tone && `tone-${sec.tone}`]} id={id} aria-labelledby={sec.title ? `${id}-title` : undefined}>
           <div class="container">

@@ -37,13 +37,39 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
   };
 }
 
-// Keep entry JSON-LD; add Article only if the entry has no Article/BlogPosting of its own.
+// Keep the entry's main Article, filling only missing fields; add one if none is present.
 export function withFallbackArticle(jsonld: any[], fallback: object) {
-  const hasArticle = jsonld.some((b) => {
-    const t = typeof b === 'object' && b ? b['@type'] : '';
-    return t === 'Article' || t === 'BlogPosting' || (Array.isArray(t) && t.includes('Article'));
-  });
-  return hasArticle ? jsonld : [fallback, ...jsonld];
+  const defaults = fallback as Record<string, unknown>;
+  const { '@context': _context, ...graphDefaults } = defaults;
+  let foundArticle = false;
+  const enrichArticle = (block: any, inGraph = false): any => {
+    if (typeof block === 'string') {
+      try {
+        const parsed = JSON.parse(block);
+        const enriched = enrichArticle(parsed, inGraph);
+        return enriched === parsed ? block : JSON.stringify(enriched);
+      } catch { return block; }
+    }
+    if (Array.isArray(block)) {
+      const enriched = block.map((node) => enrichArticle(node, inGraph));
+      return enriched.some((node, i) => node !== block[i]) ? enriched : block;
+    }
+    if (!block || typeof block !== 'object') return block;
+    let enriched = block;
+    if (block['@graph'] !== undefined) {
+      const graph = enrichArticle(block['@graph'], true);
+      if (graph !== block['@graph']) enriched = { ...block, '@graph': graph };
+    }
+    const types = Array.isArray(block['@type']) ? block['@type'] : [block['@type']];
+    const isArticle = types.some((type: unknown) => type === 'Article' || type === 'BlogPosting');
+    if (isArticle && (!block['@id'] || block['@id'] === defaults['@id'])) {
+      foundArticle = true;
+      return { ...(inGraph ? graphDefaults : defaults), ...enriched };
+    }
+    return enriched;
+  };
+  const enriched = jsonld.map((block) => enrichArticle(block));
+  return foundArticle ? enriched : [fallback, ...enriched];
 }
 
 // Site-wide WebSite + Organization (same data as the Yoast graph on the WordPress site).

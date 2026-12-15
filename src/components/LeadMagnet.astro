@@ -238,7 +238,13 @@ const slide = variant === 'slide';
 
   // Any successful submit of an offer (inline or slide) means: never offer it again.
   document.querySelectorAll<HTMLElement>('[data-lead-magnet]').forEach((box) => {
-    box.addEventListener('form:success', () => write(`${box.dataset.key}:done`, '1'));
+    box.addEventListener('form:success', () => {
+      write(`${box.dataset.key}:done`, '1');
+      document.querySelectorAll<HTMLElement>('[data-lead-magnet="slide"]').forEach((slide) => {
+        // Keep this form's success message visible; dismiss other copies of the offer.
+        if (slide !== box && slide.dataset.key === box.dataset.key) slide.hidden = true;
+      });
+    });
   });
 
   document.querySelectorAll<HTMLElement>('[data-lead-magnet="slide"]').forEach((box) => {

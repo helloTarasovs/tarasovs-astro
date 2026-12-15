@@ -275,17 +275,25 @@ const inSection = (item: NavItem): boolean =>
 
 <script>
   const header = document.querySelector<HTMLElement>('[data-site-header]')!;
+  const nav = header.querySelector<HTMLElement>('.site-nav')!;
   const menuBtn = header.querySelector<HTMLButtonElement>('[data-menu-toggle]')!;
   const subToggles = [...header.querySelectorAll<HTMLButtonElement>('[data-sub-toggle]')];
   const themeBtn = header.querySelector<HTMLButtonElement>('[data-theme-toggle]')!;
   const root = document.documentElement;
   const desktop = matchMedia('(min-width: 64em)');
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
+  const menuIsOpen = () => !desktop.matches && menuBtn.getAttribute('aria-expanded') === 'true';
 
   const setMenu = (open: boolean) => {
+    open = open && !desktop.matches;
     menuBtn.setAttribute('aria-expanded', String(open));
     header.toggleAttribute('data-open', open);
     root.classList.toggle('nav-open', open);
+    if (open) nav.querySelector<HTMLElement>('a[href]')?.focus();
+    else subToggles.forEach((btn) => {
+      btn.setAttribute('aria-expanded', 'false');
+      btn.closest('.has-sub')?.classList.remove('is-closed');
+    });
   };
   const setSub = (btn: HTMLButtonElement, open: boolean) => {
     btn.setAttribute('aria-expanded', String(open));
@@ -309,22 +317,42 @@ const inSection = (item: NavItem): boolean =>
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape') return;
-    const openSub = subToggles.find((b) => b.getAttribute('aria-expanded') === 'true' || b.closest('.has-sub')?.matches(':hover, :focus-within'));
-    if (openSub && (desktop.matches || openSub.getAttribute('aria-expanded') === 'true')) {
-      setSub(openSub, false);
-      openSub.focus();
+    if (e.key === 'Tab' && menuIsOpen()) {
+      // The panel covers the page, so keep keyboard focus on its visible links and header controls.
+      const controls = [...header.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')]
+        .filter((el) => el.tabIndex >= 0 && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden');
+      const first = controls[0], last = controls[controls.length - 1];
+      const index = controls.indexOf(document.activeElement as HTMLElement);
+      if (first && last && (e.shiftKey ? index <= 0 : index < 0 || index === controls.length - 1)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+      }
       return;
     }
-    if (menuBtn.getAttribute('aria-expanded') === 'true') {
+    if (e.key !== 'Escape') return;
+    if (menuIsOpen()) {
+      e.preventDefault();
       setMenu(false);
       menuBtn.focus();
+      return;
+    }
+    if (!desktop.matches) return;
+    const openSub = subToggles.find((b) => b.getAttribute('aria-expanded') === 'true' || b.closest('.has-sub')?.matches(':hover, :focus-within'));
+    if (openSub) {
+      setSub(openSub, false);
+      openSub.focus();
     }
   });
   document.addEventListener('click', (e) => {
     if (!header.contains(e.target as Node)) subToggles.forEach((b) => b.setAttribute('aria-expanded', 'false'));
   });
-  desktop.addEventListener('change', () => setMenu(false));
+  desktop.addEventListener('change', () => {
+    const active = document.activeElement;
+    setMenu(false);
+    // Resizing must not leave focus on a control that the new layout hides.
+    if (!desktop.matches && nav.contains(active)) menuBtn.focus();
+    else if (desktop.matches && active === menuBtn) nav.querySelector<HTMLElement>('a[href]')?.focus();
+  });
 
   // Theme: <head> script already set data-theme before paint; this keeps the toggle in sync.
   const applyTheme = (theme: string) => {

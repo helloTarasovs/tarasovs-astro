@@ -36,7 +36,7 @@ const t = CONSENT_UI[langFromPath(Astro.url.pathname)];
     // A Global Privacy Control signal counts as a refusal. Clarity (session recordings) always waits for "Accept".
     var optOutRegion = document.documentElement.getAttribute('data-consent') === 'optout';
     var gpc = navigator.globalPrivacyControl === true;
-    var analyticsDefault = choice === 'granted' || (choice === null && optOutRegion && !gpc);
+    var analyticsDefault = !gpc && (choice === 'granted' || (choice === null && optOutRegion));
 
     // GA4 always loads on the production host, in Google Consent Mode: ads storage stays denied; analytics storage
     // is granted after "Accept", or by default in opt-out regions (see analyticsDefault above).
@@ -62,7 +62,7 @@ const t = CONSENT_UI[langFromPath(Astro.url.pathname)];
 
     // Clarity sets cookies and records sessions, so it only loads after Accept.
     function loadClarity() {
-      if (clarityLoaded || !isProduction) return;
+      if (clarityLoaded || !isProduction || gpc) return;
       clarityLoaded = true;
       window.clarity = window.clarity || function () {
         (window.clarity.q = window.clarity.q || []).push(arguments);
@@ -93,7 +93,7 @@ const t = CONSENT_UI[langFromPath(Astro.url.pathname)];
       choice = button.getAttribute('data-analytics-choice');
       try { localStorage.setItem(storageKey, choice); } catch (e) {}
       banner.hidden = true;
-      if (choice === 'granted') {
+      if (choice === 'granted' && !gpc) {
         if (googleLoaded) window.gtag('consent', 'update', { analytics_storage: 'granted' });
         loadClarity();
       } else {
