@@ -2,7 +2,7 @@
 export const SITE = {
   name: 'Tarasovs Digital Agency',
   url: 'https://tarasovs.me',
-  defaultOgImage: '/og-default.jpg', // add a 1200x630 image to public/
+  defaultOgImage: '/images/og-logo.png', // 1200x630 social sharing image
   locale: 'en_US',
   twitterCard: 'summary_large_image',
 };
