@@ -1,6 +1,7 @@
 ---
 // Renders a list of typed content blocks (see lib/service-page.ts).
 import type { Block } from '../../lib/service-page';
+import type { Lang } from '../../lib/i18n';
 import Cards from './Cards.astro';
 import CaseStudies from './CaseStudies.astro';
 import LeadMagnet from '../LeadMagnet.astro';
@@ -14,8 +15,8 @@ import Checklist from './Checklist.astro';
 import Projects from './Projects.astro';
 import ContactForm from '../ContactForm.astro';
 
-interface Props { blocks: Block[]; formSubject?: string; reveal?: boolean } // reveal: fade in items (below the first screen only)
-const { blocks, formSubject, reveal = false } = Astro.props;
+interface Props { blocks: Block[]; lang?: Lang; formSubject?: string; reveal?: boolean } // reveal: fade in items (below the first screen only)
+const { blocks, lang, formSubject, reveal = false } = Astro.props;
 ---
 {blocks.map((b) => (
   <div class:list={['block', `block-${b.type}`]}>
@@ -29,7 +30,7 @@ const { blocks, formSubject, reveal = false } = Astro.props;
     {b.type === 'pricing' && <Pricing plans={b.plans} reveal={reveal} />}
     {b.type === 'table' && <Table caption={b.caption} head={b.head} rows={b.rows} highlight={b.highlight} stack={b.stack} reveal={reveal} />}
     {b.type === 'checklist' && <Checklist items={b.items} reveal={reveal} />}
-    {b.type === 'projects' && <Projects items={b.items} reveal={reveal} />}
+    {b.type === 'projects' && <Projects items={b.items} lang={lang} reveal={reveal} />}
     {b.type === 'tags' && <ul class="tags">{b.items.map((t) => <li>{t}</li>)}</ul>}
     {b.type === 'image' && (
       <img class:list={['image', { reveal }]} src={b.src} srcset={b.srcset} sizes={b.srcset ? '(min-width: 1270px) 1206px, 92vw' : undefined} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />

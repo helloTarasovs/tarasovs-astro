@@ -2,8 +2,9 @@
 // Case-study cards from the projects collection (by /project/<slug>/ URL).
 import { getCollection } from 'astro:content';
 import ProjectCard from '../ProjectCard.astro';
-interface Props { items: string[]; reveal?: boolean }
-const { items, reveal = false } = Astro.props;
+import type { Lang } from '../../lib/i18n';
+interface Props { items: string[]; lang?: Lang; reveal?: boolean }
+const { items, lang, reveal = false } = Astro.props;
 const all = await getCollection('projects');
 const projects = items.map((href) => {
   const slug = href.replace(/^\/project\//, '').replace(/\/$/, '');
@@ -13,7 +14,7 @@ const projects = items.map((href) => {
 });
 ---
 <ul class="projects">
-  {projects.map((p) => <li class:list={{ reveal }}><ProjectCard project={p} /></li>)}
+  {projects.map((p) => <li class:list={{ reveal }}><ProjectCard project={p} lang={lang} translatedExcerptOnly /></li>)}
 </ul>
 
 <style>

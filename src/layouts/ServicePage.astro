@@ -180,7 +180,7 @@ const headerCta = data.headerCta ?? (formSec ? `#${sectionIds.get(formSec)}` : u
                   {sec.intro && <div class="section-intro" set:html={sec.intro} />}
                 </div>
               )}
-              <Blocks blocks={sec.blocks} formSubject={data.formSubject} reveal={reveal} />
+              <Blocks blocks={sec.blocks} lang={data.lang} formSubject={data.formSubject} reveal={reveal} />
             </div>
           </div>
         </section>

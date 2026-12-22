@@ -10,14 +10,17 @@ interface Props {
   headingLevel?: 'h2' | 'h3';
   variant?: 'default' | 'overlay'; // overlay: title + categories over the image (home grid)
   lang?: Lang;
+  translatedExcerptOnly?: boolean; // /ua/ service pages: no English summary under an untranslated project
 }
-const { project, priority = false, headingLevel = 'h3', variant = 'default', lang = 'en' } = Astro.props;
+const { project, priority = false, headingLevel = 'h3', variant = 'default', lang = 'en', translatedExcerptOnly = false } = Astro.props;
 const label = (slug: string) => categoryLabel(slug, lang);
 const translated = lang === 'uk' && PAIRS.some((pair) => pair.en === `/project/${project.data.slug}/`)
   ? await getEntry('uaProjects', project.id) : undefined;
 const d = translated?.data ?? project.data;
 const enPath = `/project/${project.data.slug}/`;
 const href = lang === 'uk' ? (PAIRS.find((pair) => pair.en === enPath)?.uk ?? enPath) : enPath;
+const hreflang = lang === 'uk' && href === enPath ? 'en' : undefined;
+const showExcerpt = !(translatedExcerptOnly && lang === 'uk' && !translated);
 const Heading = headingLevel;
 const v = d.cover ? coverSrcset(d.cover.src, d.cover.width) : undefined;
 // Same excerpt the WordPress archive shows under each card: summary text, first 24 words, "…" when trimmed.
@@ -44,14 +47,14 @@ const excerpt = words.length > 24 ? `${words.slice(0, 24).join(' ')}…` : words
   </div>
   {variant === 'overlay' ? (
     <div class="overlay">
-      <Heading class="title"><a href={href}>{d.title}</a></Heading>
+      <Heading class="title"><a href={href} hreflang={hreflang}>{d.title}</a></Heading>
       {d.categories.length > 0 && <p class="cats">{d.categories.map(label).join(', ')}</p>}
     </div>
   ) : (
     <>
-      <Heading class="title"><a href={href}>{d.title}</a></Heading>
+      <Heading class="title"><a href={href} hreflang={hreflang}>{d.title}</a></Heading>
       {d.categories.length > 0 && <p class="cats">{d.categories.map(label).join(' · ')}</p>}
-      {excerpt && <p class="excerpt">{excerpt}</p>}
+      {showExcerpt && excerpt && <p class="excerpt">{excerpt}</p>}
     </>
   )}
 </article>

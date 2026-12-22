@@ -69,6 +69,15 @@ export const MAIN_NAV_UK: NavItem[] = [
       { label: 'AI-відеопродакшн', href: '/ua/ai-video-produktsiia/' },
       { label: 'Просування сайтів', href: '/ua/prosuvannia-saitiv/' },
       { label: 'AI-видимість', href: '/ua/ai-vydymist/' },
+      {
+        label: 'Редизайн сайтів на Lovable',
+        href: '/ua/redyzain-lovable/',
+        children: [
+          { label: 'Аудит сайту на Lovable', href: '/ua/audyt-lovable/' },
+          { label: 'SEO для Lovable', href: '/ua/seo-dlia-lovable/' },
+          { label: 'З Lovable на Framer', href: '/ua/lovable-na-framer/' },
+        ],
+      },
     ],
   },
   { label: 'Роботи', href: '/ua/roboty/' },

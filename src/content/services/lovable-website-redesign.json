@@ -215,7 +215,7 @@
         },
         {
           "type": "prose",
-          "html": "<p><strong>What you receive:</strong> a written summary with prioritized findings, examples from your own pages, and a recommendation to improve, partly rebuild or migrate. If you want us to do the work, we add a proposed scope, price and timeline. The full scope, limits and starting price are on our <a href=\"/services/lovable-website-audit/\">Lovable website audit</a> page.</p>"
+          "html": "<p><strong>What you receive:</strong> a written summary with prioritized findings, examples from your own pages, and a recommendation to improve, partly rebuild or migrate. If you want us to do the work, we add a proposed scope, price and timeline. The full scope and limits are on our <a href=\"/services/lovable-website-audit/\">Lovable website audit</a> page.</p>"
         },
         {
           "type": "actions",
