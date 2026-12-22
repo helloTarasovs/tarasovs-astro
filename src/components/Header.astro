@@ -37,12 +37,20 @@ const inSection = (item: NavItem): boolean =>
                 <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M0 7.33l2.83-2.83 9.17 9.34 9.17-9.34L24 7.33 12 19.5z" /></svg>
               </button>
             </div>
-            <ul id="sub-services" class:list={['sub-menu', { 'sub-menu--short': item.children.length <= 4 }]}>
-              {item.children.map((child) => (
-                <li class:list={['sub-item', { 'has-children': child.children }]}>
-                  <a class="sub-link" href={child.href} aria-current={isCurrent(child.href) ? 'page' : undefined}>{child.label}</a>
+            <ul id="sub-services" class="sub-menu">
+              {item.children.map((child, i) => (
+                <li class="sub-item">
+                  <div class="sub-row">
+                    <a class="sub-link" href={child.href} aria-current={isCurrent(child.href) ? 'page' : undefined}>{child.label}</a>
+                    {child.children && (
+                      <button class="group-toggle" type="button" aria-expanded={String(inSection(child))} aria-controls={`sub-group-${i}`} data-group-toggle>
+                        <span class="visually-hidden">{child.label} {t.submenu}</span>
+                        <svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M0 7.33l2.83-2.83 9.17 9.34 9.17-9.34L24 7.33 12 19.5z" /></svg>
+                      </button>
+                    )}
+                  </div>
                   {child.children && (
-                    <ul class="sub-sub-menu">
+                    <ul id={`sub-group-${i}`} class="sub-sub-menu">
                       {child.children.map((g) => (
                         <li><a class="sub-link sub-link--child" href={g.href} aria-current={isCurrent(g.href) ? 'page' : undefined}>{g.label}</a></li>
                       ))}
@@ -180,7 +188,8 @@ const inSection = (item: NavItem): boolean =>
   .nav-link:hover, .sub-link:hover, .nav-link[aria-current='page'], .sub-link[aria-current='page'] { color: var(--color-link); }
   .nav-link.is-active { color: var(--color-link); }
   .nav-row { display: flex; align-items: center; }
-  .sub-toggle {
+  .sub-menu, .sub-sub-menu { list-style: none; padding: 0; }
+  .sub-toggle, .group-toggle {
     display: inline-grid;
     place-items: center;
     width: 32px;
@@ -190,9 +199,19 @@ const inSection = (item: NavItem): boolean =>
     background: transparent;
     color: var(--color-heading);
   }
-  .sub-toggle svg { transition: transform var(--dur) var(--ease); }
-  .sub-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
-  .sub-menu, .sub-sub-menu { list-style: none; padding: 0; }
+  .sub-toggle svg, .group-toggle svg { transition: transform var(--dur) var(--ease); }
+  .sub-toggle[aria-expanded='true'] svg, .group-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+  .group-toggle { flex: none; }
+  .group-toggle:hover { background: var(--color-surface-2); }
+  .sub-row { display: flex; align-items: center; gap: var(--space-2); }
+  .sub-row .sub-link { flex: 1; }
+  /* Third level stays closed until its arrow is pressed; without JavaScript it is always open */
+  .sub-sub-menu { display: none; padding-left: var(--space-3); border-left: 1px solid var(--color-border); margin-bottom: var(--space-2); }
+  .sub-row:has(.group-toggle[aria-expanded='true']) + .sub-sub-menu { display: block; }
+  @media (scripting: none) {
+    .sub-sub-menu { display: block; }
+    .group-toggle { display: none; }
+  }
   .sub-link { display: block; padding: var(--space-2) 0; line-height: 1.35; }
   .sub-link--child { font-size: var(--text-sm); color: var(--color-text-muted); }
 
@@ -211,11 +230,10 @@ const inSection = (item: NavItem): boolean =>
     .site-header[data-open] .site-nav { display: block; }
     .nav-item { border-bottom: 1px solid var(--color-border); }
     .nav-link { display: flex; align-items: center; flex: 1; min-height: 52px; font-size: var(--text-lg); }
-    .sub-toggle { width: 44px; height: 44px; }
+    .sub-toggle, .group-toggle { width: 44px; height: 44px; }
     .sub-menu { display: none; padding: 0 0 var(--space-4) var(--space-4); }
     .nav-row:has(.sub-toggle[aria-expanded='true']) + .sub-menu { display: block; }
     .sub-link { padding-block: var(--space-3); }
-    .sub-sub-menu { padding-left: var(--space-4); }
     .nav-cta { width: 100%; margin-top: var(--space-6); }
   }
 
@@ -233,11 +251,11 @@ const inSection = (item: NavItem): boolean =>
       position: absolute;
       top: 100%;
       left: 0;
-      width: max-content;
-      max-width: min(620px, 90vw);
-      columns: 2;
-      column-gap: var(--space-6);
-      padding: var(--space-4) var(--space-5);
+      width: 320px;
+      max-height: calc(100dvh - var(--header-h) - var(--space-4));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: var(--space-3) var(--space-4);
       background: var(--color-surface);
       border: 1px solid var(--color-border);
       border-radius: var(--radius-md);
@@ -256,7 +274,8 @@ const inSection = (item: NavItem): boolean =>
       transition-delay: 0s;
     }
     .has-sub.is-closed .sub-menu { opacity: 0; visibility: hidden; }
-    .sub-menu--short { columns: 1; } /* UA menu: three services, one column */
+    .sub-link { font-size: var(--text-sm); padding-block: 0.45rem; }
+    .sub-link--child { padding-block: 0.35rem; }
     .nav-link, .nav-cta { white-space: nowrap; }
   }
   /* Narrow desktop (1024–1199px): the EN / UA switcher takes ~100px, so tighten spacing instead of wrapping labels */
@@ -265,11 +284,6 @@ const inSection = (item: NavItem): boolean =>
     .nav-link { padding-inline: var(--space-2); }
     .lang-switch { margin-right: 0; }
     .lang-link { min-width: 36px; padding-inline: var(--space-1); }
-    .sub-item { break-inside: avoid; min-width: 240px; }
-    .sub-link { font-size: var(--text-sm); padding-block: 0.45rem; }
-    .sub-item.has-children > .sub-link { font-weight: 600; }
-    .sub-sub-menu { padding-left: var(--space-3); border-left: 1px solid var(--color-border); margin-bottom: var(--space-2); }
-    .sub-link--child { font-size: var(--text-xs); padding-block: 0.35rem; }
   }
 </style>
 
@@ -278,6 +292,7 @@ const inSection = (item: NavItem): boolean =>
   const nav = header.querySelector<HTMLElement>('.site-nav')!;
   const menuBtn = header.querySelector<HTMLButtonElement>('[data-menu-toggle]')!;
   const subToggles = [...header.querySelectorAll<HTMLButtonElement>('[data-sub-toggle]')];
+  const groupToggles = [...header.querySelectorAll<HTMLButtonElement>('[data-group-toggle]')];
   const themeBtn = header.querySelector<HTMLButtonElement>('[data-theme-toggle]')!;
   const root = document.documentElement;
   const desktop = matchMedia('(min-width: 64em)');
@@ -315,6 +330,12 @@ const inSection = (item: NavItem): boolean =>
       }
     });
   });
+
+  // Third-level lists inside Services: one open at a time
+  groupToggles.forEach((btn) => btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    groupToggles.forEach((b) => b.setAttribute('aria-expanded', String(b === btn && open)));
+  }));
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Tab' && menuIsOpen()) {
