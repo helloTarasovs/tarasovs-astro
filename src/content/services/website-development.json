@@ -139,7 +139,7 @@
       },
       {
         "q": "What is included in every website development project?",
-        "a": "<p>Every development project includes clean semantic HTML, Core Web Vitals optimization, a mobile-first responsive build, GEO-ready content architecture, structured headings, schema markup, cross-browser testing, and developer handoff documentation.</p>"
+        "a": "<p>Every development project includes clean semantic HTML, Core Web Vitals optimization, a <a href=\"/services/responsive-web-design/\">mobile-first responsive build</a>, GEO-ready content architecture, structured headings, schema markup, cross-browser testing, and developer handoff documentation.</p>"
       },
       {
         "q": "Will my website be optimized for SEO and AI search?",

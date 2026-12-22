@@ -319,7 +319,7 @@ border: none !important; outline: none !important;
 <span class="ta-tool__price">$0-$100/mo</span>
 </div>
 <p>Sits on the design/dev border more than any other tool here: prompt in, working React and Tailwind components out, deployable straight to Vercel. Billing is token-based rather than a flat per-generation credit, so cost depends on prompt complexity and which model you use.</p>
-<p class="ta-tool__take">This is a tool for teams that want to skip the design file entirely and go straight to code. If your workflow still needs a Figma handoff step, it's the wrong tool.</p>
+<p class="ta-tool__take">This is a tool for teams that want to skip the design file entirely and go straight to code. If your workflow still needs a Figma handoff step, it's the wrong tool. If you already have a site from an AI builder such as Lovable, a <a href="/services/lovable-website-redesign/">Lovable website redesign</a> can give it a custom look.</p>
 </div>
 <div class="ta-tool">
 <div class="ta-tool__head">

@@ -744,6 +744,8 @@ Moving off WordPress makes sense when the site is mostly content that changes th
 
 If you are not sure which group you are in, start with the measurements. Run PageSpeed on mobile for your top pages, open Cloudflare's or your host's error and cache statistics, and export your indexed URLs from Search Console. Those three data points will tell you whether a rebuild pays off before you write any code.
 
+If your site fits the first group, see how our <a href="/services/wordpress-to-astro-migration/">WordPress to Astro migration service</a> works.
+
 <section class="ta-faq" id="ta-faq">
 <h2>WordPress to Astro migration FAQ</h2>
 <div class="ta-faq-list">

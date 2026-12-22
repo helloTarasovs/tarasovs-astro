@@ -715,6 +715,7 @@ Do not publish.</pre><p>The tighter the project context becomes, the more import
 <p>I want AI to accelerate exploration, prototyping, implementation and repetitive technical work. I do not want it deciding which visual idea deserves to exist.</p>
 <h2 id="ta-final">Final thoughts</h2>
 <p>The interesting question is no longer whether AI can generate a website. It can. The more useful question is where AI belongs inside a professional web design and Framer development workflow.</p>
+<p>If your first version was built in Lovable, you can <a href="/services/lovable-to-framer/">move it from Lovable to Framer</a>.</p>
 <blockquote>ChatGPT accelerates exploration. Codex accelerates implementation. Framer remains the production system. Human judgment decides what deserves to ship.</blockquote>
 <p>That is much more useful to me than one-click website generation. I plan to update this case study when the portfolio is finished with final screenshots, implementation details and a clearer breakdown of which interactions stayed native in Framer and which ones justified custom React.</p>
 </div>

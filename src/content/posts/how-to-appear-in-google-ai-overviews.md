@@ -252,6 +252,7 @@ font-size: 15px; padding: 13px 30px; border-radius: 10px; text-decoration: none;
 <div class="ta-note">
 <p><strong>Bottom line:</strong> keep your SEO foundation - you still need to be crawlable and in the index - but stop assuming a good ranking earns the citation. The citation is earned by structure, trust, and answering the exact sub-question.</p>
 </div>
+<p>If your site was made with an AI builder, start with <a href="/services/lovable-seo/">SEO for Lovable websites</a>.</p>
 <h2 id="factors">The Factors That Actually Drive Citation</h2>
 <p>Recent 2026 studies converge on a consistent set of signals behind AI Overview citations. These are the levers worth your time.</p>
 <div class="ta-table-wrap">

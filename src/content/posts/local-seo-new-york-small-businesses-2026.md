@@ -798,7 +798,7 @@ border: 1px solid var(--border);
 <div class="faq-list">
 <div class="faq-item">
 <p class="faq-question">Does my physical address in New York affect my local rankings?</p>
-<p class="faq-answer">Yes, significantly. Google maps the geographic center of the searches you want to appear for against your business location. A business physically located in Midtown Manhattan will rank better for Midtown searches than for searches in Staten Island, regardless of how well-optimized everything else is.</p>
+<p class="faq-answer">Yes, significantly. Google maps the geographic center of the searches you want to appear for against your business location. A business physically located in Midtown Manhattan will rank better for Midtown searches than for searches in <a href="/expert-web-design-seo-services-in-staten-island/">Staten Island</a>, regardless of how well-optimized everything else is.</p>
 </div>
 <div class="faq-item">
 <p class="faq-question">Can I rank in multiple NYC boroughs without a physical location in each?</p>

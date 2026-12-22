@@ -32,7 +32,7 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "<p>GEO (Generative Engine Optimization) це робота над тим, щоб AI-системи знаходили ваш сайт, розуміли, чим ви займаєтесь, і могли на нього посилатися у відповідях. Це не заміна SEO, а продовження: основа та сама, але акценти інші.</p>"
+          "html": "<p><a href=\"/ua/blog/shcho-take-geo/\">GEO (Generative Engine Optimization)</a> це робота над тим, щоб AI-системи знаходили ваш сайт, розуміли, чим ви займаєтесь, і могли на нього посилатися у відповідях. Це <a href=\"/ua/blog/geo-seo-aeo/\">не заміна SEO</a>, а продовження: основа та сама, але акценти інші.</p>"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "items": [
             {
               "title": "Аудит видимості",
-              "html": "<p>Перевіряємо, що відповідають ChatGPT, Perplexity, Google AI Overviews і Copilot на запити вашого ринку.</p>"
+              "html": "<p>Перевіряємо, <a href=\"/ua/blog/yak-potrapyty-v-tsytaty-chatgpt/\">що відповідають ChatGPT</a>, Perplexity, Google AI Overviews і Copilot на запити вашого ринку.</p>"
             },
             {
               "title": "Структура контенту",
@@ -80,7 +80,7 @@
             },
             {
               "title": "Щомісячний звіт",
-              "html": "<p>Як часто й у якому контексті з'являється ваш бізнес (Share of Model).</p>"
+              "html": "<p>Як часто й у якому контексті з'являється ваш бізнес (<a href=\"/ua/blog/share-of-model/\">Share of Model</a>).</p>"
             }
           ]
         }
