@@ -20,7 +20,7 @@ const center = data.variant === 'center';
 const t = UI[data.lang ?? 'en'];
 const leadSlide = typeof data.leadSlide === 'string' ? LEAD_SLIDES[data.leadSlide as LeadOfferName] : data.leadSlide;
 // /ua/ pages carry their own SEO fields; EN pages take them from the WordPress export.
-const page = data.seo ? { seo: { ...data.seo, canonical: data.url, robots: undefined, ogImage: undefined }, jsonld: [] as unknown[] } : wpPage(data.url);
+const page = data.seo ? { seo: { ...data.seo, canonical: data.url, robots: undefined, ogImage: data.seo.ogImage }, jsonld: [] as unknown[] } : wpPage(data.url);
 // FAQPage comes from the visible FAQ (single source); any FAQPage in the WordPress export is dropped.
 const faqLd = faqSchema(data);
 const pageJsonld = dedupeJsonld(page.jsonld).filter((b: any) => !(faqLd && b?.['@type'] === 'FAQPage'));

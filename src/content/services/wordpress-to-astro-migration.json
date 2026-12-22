@@ -1,0 +1,426 @@
+{
+  "url": "/services/wordpress-to-astro-migration/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "WordPress to Astro Migration Services",
+    "crumb": "WordPress to Astro Migration",
+    "lead": "<p><strong>Keep your content and URLs. Leave the page builder weight behind.</strong> We rebuild WordPress websites in Astro, a framework that sends visitors ready-made HTML and adds JavaScript only where a page needs it.</p><p>We have moved our own website and two client websites this way, and we published the measurements for ours. If WordPress is still the better home for your site, we will tell you.</p>",
+    "actions": [
+      {
+        "label": "Get a Migration Estimate",
+        "href": "#migration-estimate"
+      },
+      {
+        "label": "See the Results",
+        "href": "#results"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/wordpress-to-astro-migration-service.webp",
+      "srcset": "/wp-content/uploads/2026/12/wordpress-to-astro-migration-service-800w.webp 800w, /wp-content/uploads/2026/12/wordpress-to-astro-migration-service-1200w.webp 1200w, /wp-content/uploads/2026/12/wordpress-to-astro-migration-service.webp 1672w",
+      "alt": "A list of blog posts in a website dashboard next to the same post as a Markdown file in an Astro project",
+      "width": 1672,
+      "height": 941,
+      "caption": "Illustration: a post moves from the dashboard to a file with its SEO data. It is not a WordPress screenshot or a client project.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "results",
+      "title": "What changed when we moved our own site",
+      "intro": "<p>On October 1, 2026 we moved tarasovs.me from WordPress and Elementor to Astro on Cloudflare. We tested the same four pages on mobile before and after the switch.</p>",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "99-100",
+              "label": "mobile Lighthouse performance, up from 57-66"
+            },
+            {
+              "value": "87-91%",
+              "label": "less page weight on mobile"
+            },
+            {
+              "value": "1.4-2.0 s",
+              "label": "mobile LCP, down from 8.3-17.6 s"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Mobile results before and after the move from WordPress to Astro",
+          "head": [
+            "Page",
+            "Performance",
+            "LCP",
+            "Page weight"
+          ],
+          "rows": [
+            [
+              "Home",
+              "57 → 99",
+              "17.6 s → 2.0 s",
+              "3,130 KB → 350 KB"
+            ],
+            [
+              "GEO service page",
+              "60 → 100",
+              "9.0 s → 1.4 s",
+              "1,122 KB → 111 KB"
+            ],
+            [
+              "Blog post",
+              "66 → 100",
+              "8.3 s → 1.4 s",
+              "1,192 KB → 110 KB"
+            ],
+            [
+              "Framer service page",
+              "65 → 100",
+              "9.2 s → 1.4 s",
+              "1,325 KB → 169 KB"
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p><em>One PageSpeed Insights run per page. These are lab results for our site. They do not predict your score or prove a change in rankings.</em> The causes, URL checks and limits are in the <a href=\"/wordpress-to-astro-migration-pagespeed/\">full WordPress to Astro case study</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "client-projects",
+      "title": "Client websites we moved to Astro",
+      "intro": "<p>One is a product catalog in three languages, the other a compact company site. Both ran on WordPress.</p>",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/12/tdm-invest-astro-website.webp",
+          "srcset": "/wp-content/uploads/2026/12/tdm-invest-astro-website-800w.webp 800w, /wp-content/uploads/2026/12/tdm-invest-astro-website.webp 1440w",
+          "alt": "TDM Invest home page in Ukrainian: a headline about stainless steel fasteners, catalog search and a photo of bolts and nuts",
+          "width": 1440,
+          "height": 900,
+          "caption": "The TDM Invest website on Astro, December 2026."
+        },
+        {
+          "type": "prose",
+          "html": "<h3>TDM Invest: from WooCommerce to an Astro catalog</h3><p>TDM Invest supplies stainless steel fasteners in Ukraine. Its old website ran on WordPress, WooCommerce and Elementor. The new site has a searchable product catalog, articles and pages in Ukrainian, Russian and English, 269 addresses in its sitemap in total. Product pages list standards, materials and sizes, and buyers request a price instead of paying online.</p><p>That is what makes it a good fit: a catalog without online checkout does not need WooCommerce behind every page. Visit <a href=\"https://tdmi.biz/en/\">tdmi.biz</a>.</p>"
+        },
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/12/cascade-textile-astro-website.webp",
+          "srcset": "/wp-content/uploads/2026/12/cascade-textile-astro-website-800w.webp 800w, /wp-content/uploads/2026/12/cascade-textile-astro-website.webp 1440w",
+          "alt": "Cascade Textile home page in Ukrainian: the headline about yarn and wool top production over a photo of blue and lilac yarn cones",
+          "width": 1440,
+          "height": 900,
+          "caption": "The Cascade Textile website on Astro, December 2026."
+        },
+        {
+          "type": "prose",
+          "html": "<h3>Cascade Textile: a company site without the admin panel</h3><p>Cascade Textile sells knitting yarn and produces wool tops in Ukraine. Its website ran on WordPress 4.9, a long outdated version. The Astro site presents the company, products, services and contacts in Ukrainian and English.</p><p>A site this size rarely changes, so it does not need a public login page, a database and plugins that somebody has to keep updated. Visit <a href=\"https://cascadetextile.com.ua/en/\">cascadetextile.com.ua</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "is-astro-right",
+      "title": "Is Astro the right move for your site?",
+      "intro": "<p>The decision depends on how your team edits the site and what the site has to do. A low speed score alone is not enough.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "When to move from WordPress to Astro and when to stay",
+          "head": [
+            "Question",
+            "Astro fits when",
+            "Stay on WordPress when"
+          ],
+          "rows": [
+            [
+              "What is the site for?",
+              "It is mostly content: services, articles, landing pages, or a catalog with price requests.",
+              "It depends on online checkout, memberships, courses or customer accounts."
+            ],
+            [
+              "Who edits it?",
+              "A small team updates it, or you are ready for a headless CMS.",
+              "Several non-technical editors build pages in the admin every day."
+            ],
+            [
+              "Where does the weight come from?",
+              "The theme, page builder and plugins load code on every page.",
+              "A few large images or one heavy plugin. Fixing those costs less."
+            ],
+            [
+              "Who will maintain it?",
+              "You have a developer or a technical partner.",
+              "You rely on installing plugins yourself."
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p>Staying on WordPress can be a good answer. Targeted optimization took a WooCommerce shop we built to 94 on mobile: see the <a href=\"/woocommerce-performance-case-study/\">WooCommerce performance case study</a>.</p><p>Is your site on another platform? See <a href=\"/services/framer-to-astro-migration/\">Framer to Astro</a> and <a href=\"/services/webflow-to-astro-migration/\">Webflow to Astro</a> migration.</p>"
+        }
+      ]
+    },
+    {
+      "id": "what-we-migrate",
+      "title": "What we migrate",
+      "intro": "<p>Astro does not run WordPress themes or plugins. We rebuild the templates and transfer the content behind them.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Content",
+              "html": "<p>Posts, pages, categories, authors and custom post types, exported from WordPress and checked after import.</p>"
+            },
+            {
+              "title": "Design",
+              "html": "<p>Your current look rebuilt as clean components, or a redesign planned as part of the move.</p>"
+            },
+            {
+              "title": "SEO data",
+              "html": "<p>Titles, descriptions, canonicals and structured data, exported from your SEO plugin where the data is available.</p>"
+            },
+            {
+              "title": "Media",
+              "html": "<p>Only the files your pages use. On our own site that was 167 of 4,419 files in the uploads folder.</p>"
+            },
+            {
+              "title": "URLs and redirects",
+              "html": "<p>Existing addresses stay the same where possible. Rules from redirect plugins move too.</p>"
+            },
+            {
+              "title": "Hosting and deployment",
+              "html": "<p>Setup on a static or edge host such as Cloudflare, with a test address and automatic builds.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "How your team will edit the site",
+      "intro": "<p>This is the question to settle first. There are three common setups.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Files in Git",
+              "html": "<p>Content lives in Markdown files, and each change is versioned. It suits small technical teams. This is how we run our own site.</p>"
+            },
+            {
+              "title": "WordPress as a headless CMS",
+              "html": "<p>Editors keep the WordPress dashboard, and Astro builds the public site from its data. <a href=\"https://docs.astro.build/en/guides/cms/wordpress/\">Astro documents this setup</a>. WordPress still needs hosting and updates.</p>"
+            },
+            {
+              "title": "Another headless CMS",
+              "html": "<p>Editors get a new interface shaped around your content types. This adds setup work and possibly a subscription.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plugins",
+      "title": "What happens to plugins and forms",
+      "intro": "<p>Every plugin gets a decision before the build: replace it, rebuild it or drop it.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "How common WordPress features are handled in Astro",
+          "head": [
+            "WordPress feature",
+            "Typical replacement in Astro"
+          ],
+          "rows": [
+            [
+              "Contact forms",
+              "A form service or a small server function, with spam protection"
+            ],
+            [
+              "SEO plugin",
+              "Metadata, sitemap and structured data built into the templates"
+            ],
+            [
+              "Page builder",
+              "Components written for your design"
+            ],
+            [
+              "Caching and image plugins",
+              "Usually not needed: pages are built in advance and images are prepared before launch"
+            ],
+            [
+              "Site search",
+              "A static search index or an external search service"
+            ],
+            [
+              "Comments",
+              "An external service, or removal if they are not used"
+            ],
+            [
+              "Shop, bookings, accounts",
+              "A dedicated service, or a reason to stay on WordPress"
+            ]
+          ],
+          "stack": true
+        }
+      ]
+    },
+    {
+      "id": "seo-checklist",
+      "title": "SEO migration checklist",
+      "intro": "<p>We treat existing URLs as the main constraint. Every page needs a decision before launch.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "<strong>URL inventory:</strong> sitemap, Search Console and analytics compared with each other",
+            "<strong>URL map:</strong> keep, redirect or remove, decided for each address",
+            "<strong>Redirects:</strong> one step to the final page, with old plugin rules included",
+            "<strong>Metadata:</strong> titles, descriptions, headings and canonicals compared with the old site",
+            "<strong>Staging:</strong> test address closed to search engines, live domain open",
+            "<strong>Launch check:</strong> status codes and canonicals for every URL in the sitemap",
+            "<strong>Monitoring:</strong> indexing, 404 errors, clicks and queries compared with the baseline"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>Rankings can move after any migration, and nobody can guarantee positions. If search growth is the main goal, see our <a href=\"/services/seo-services/\">SEO services</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "How the migration works",
+      "blocks": [
+        {
+          "type": "steps",
+          "columns": 3,
+          "items": [
+            {
+              "num": "01",
+              "title": "Audit",
+              "html": "<p>We measure speed and review URLs, plugins, content types and the way your team edits.</p>"
+            },
+            {
+              "num": "02",
+              "title": "Plan",
+              "html": "<p>You approve the editing setup, URL map, scope, price and schedule.</p>"
+            },
+            {
+              "num": "03",
+              "title": "Build",
+              "html": "<p>We create templates and components, then import the content.</p>"
+            },
+            {
+              "num": "04",
+              "title": "Test",
+              "html": "<p>We compare the new site with the old one: pages, forms, metadata, redirects and speed.</p>"
+            },
+            {
+              "num": "05",
+              "title": "Launch",
+              "html": "<p>We switch the domain and keep the WordPress site available as a fallback.</p>"
+            },
+            {
+              "num": "06",
+              "title": "Handover",
+              "html": "<p>We show your team how to edit and publish, and monitor search data after launch.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migration-estimate",
+      "title": "Get an estimate for your Astro migration",
+      "intro": "<p>Send your website address and tell us who edits it and which plugins you cannot lose. We will reply by email with questions or a suggested next step.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "WordPress to Astro migration estimate",
+            "submitLabel": "Get a Migration Estimate",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website address, for example yourwebsite.com"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "Who edits the site?",
+              "options": [
+                "A small technical team",
+                "Non-technical editors",
+                "Rarely edited"
+              ]
+            },
+            "messageLabel": "What should the migration solve?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: slow mobile pages, plugin updates, server errors",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "WordPress to Astro migration FAQ",
+    "items": [
+      {
+        "q": "Will I lose my Google rankings?",
+        "a": "<p>Rankings can fluctuate after any migration, and we cannot guarantee positions. We reduce the risk by keeping URLs, redirecting the ones that change, carrying over metadata and checking Search Console after launch.</p>"
+      },
+      {
+        "q": "Will Astro make my site faster?",
+        "a": "<p>Astro sends very little JavaScript by default, which removes a common source of delay. Your result still depends on images, fonts, analytics and other third-party scripts. We measure your key pages before and after.</p>"
+      },
+      {
+        "q": "Can I keep editing in WordPress?",
+        "a": "<p>Yes. WordPress can stay as a headless CMS while Astro builds the public site. Page builder layouts do not carry over, so editors work with structured fields and text. A new build is usually needed before changes appear.</p>"
+      },
+      {
+        "q": "Can you migrate a WooCommerce shop to Astro?",
+        "a": "<p>It depends on checkout. A catalog where buyers request a price can move, as TDM Invest did. For a standard shop we usually advise against it. Cart, checkout, payments and accounts would need separate services. Optimizing WooCommerce often costs less. See our <a href=\"/services/e-commerce/\">e-commerce services</a>.</p>"
+      },
+      {
+        "q": "Can you keep my current design?",
+        "a": "<p>Yes. We rebuild the look with new code instead of copying the theme. Heavy effects may be simplified when they slow the page, and we agree on that first.</p>"
+      },
+      {
+        "q": "How long does the migration take?",
+        "a": "<p>It depends on the number of templates, plugins and languages, and on content quality. Our own site took two days to plan and five to build, but we know it well and approved everything ourselves. Your estimate includes a schedule.</p>"
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "<p>Migration starts from $1,500 for a website of up to 7 pages that keeps its current design and has a simple contact form. A blog, more templates, plugins, extra languages or a redesign increase the estimate. You approve the price before work starts.</p>"
+      },
+      {
+        "q": "Does an Astro site need maintenance?",
+        "a": "<p>Yes, but less of it is urgent. A static site has no public login page, PHP or database to patch. Dependencies, forms and connected services still need updates and testing.</p>"
+      }
+    ]
+  },
+  "cta": null,
+  "formSubject": "WordPress to Astro migration estimate"
+}

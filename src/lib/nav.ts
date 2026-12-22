@@ -19,6 +19,9 @@ export const MAIN_NAV: NavItem[] = [
         children: [
           { label: 'Framer Design & Development', href: '/services/framer-development/' },
           { label: 'Framer Speed Optimization', href: '/services/framer-speed-optimization/' },
+          { label: 'WordPress to Astro Migration', href: '/services/wordpress-to-astro-migration/' },
+          { label: 'Framer to Astro Migration', href: '/services/framer-to-astro-migration/' },
+          { label: 'Webflow to Astro Migration', href: '/services/webflow-to-astro-migration/' },
         ],
       },
       {
@@ -62,7 +65,15 @@ export const MAIN_NAV_UK: NavItem[] = [
     label: 'Послуги',
     href: '/ua/#posluhy',
     children: [
-      { label: 'Створення сайтів', href: '/ua/stvorennia-saitiv/' },
+      {
+        label: 'Створення сайтів',
+        href: '/ua/stvorennia-saitiv/',
+        children: [
+          { label: 'З WordPress на Astro', href: '/ua/wordpress-na-astro/' },
+          { label: 'З Framer на Astro', href: '/ua/framer-na-astro/' },
+          { label: 'З Webflow на Astro', href: '/ua/webflow-na-astro/' },
+        ],
+      },
       { label: 'Оптимізація Framer', href: '/ua/optymizatsiia-framer/' },
       { label: 'Дизайн сайтів', href: '/ua/dyzain-saitiv/' },
       { label: 'Інтернет-магазини', href: '/ua/internet-mahazyny/' },

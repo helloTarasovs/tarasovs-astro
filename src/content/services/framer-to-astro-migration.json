@@ -1,0 +1,348 @@
+{
+  "url": "/services/framer-to-astro-migration/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "Framer to Astro Migration Services",
+    "crumb": "Framer to Astro Migration",
+    "lead": "<p><strong>Keep the design your visitors know. Own the code behind it.</strong> We rebuild Framer websites in Astro, so your site lives in your own repository and runs on the hosting you choose.</p><p>We also build and optimize Framer websites. If yours should stay where it is, we will say so.</p>",
+    "actions": [
+      {
+        "label": "Get a Migration Estimate",
+        "href": "#migration-estimate"
+      },
+      {
+        "label": "Check If You Should Move",
+        "href": "#is-astro-right"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/framer-to-astro-migration.webp",
+      "srcset": "/wp-content/uploads/2026/12/framer-to-astro-migration-800w.webp 800w, /wp-content/uploads/2026/12/framer-to-astro-migration-1200w.webp 1200w, /wp-content/uploads/2026/12/framer-to-astro-migration.webp 1672w",
+      "alt": "A page section selected on a design canvas next to the same section as an Astro component",
+      "width": 1672,
+      "height": 941,
+      "caption": "Illustration: a section from the canvas becomes an Astro component. It is not a Framer screenshot or a client project.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "is-astro-right",
+      "title": "Should you leave Framer?",
+      "intro": "<p>For many marketing sites, Framer is still the easier home. Moving pays off when you have outgrown what a hosted visual editor is meant to do.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "When to move from Framer to Astro and when to stay",
+          "head": [
+            "Question",
+            "Astro fits when",
+            "Stay on Framer when"
+          ],
+          "rows": [
+            [
+              "Who changes the pages?",
+              "Developers, or editors who mostly update text and articles.",
+              "Designers and marketers who build new layouts on the canvas."
+            ],
+            [
+              "Do you need the source code?",
+              "Yes. You want it in Git, with reviews and your own hosting.",
+              "No. Managed hosting and publishing suit you."
+            ],
+            [
+              "What does the site connect to?",
+              "Your product, internal data or a documentation set kept in files.",
+              "A form, analytics and a small CMS."
+            ],
+            [
+              "What is the real problem?",
+              "The platform itself limits what you need to build.",
+              "Heavy images, effects or scripts. These can often be fixed in place."
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p>If speed is the only complaint, start with <a href=\"/services/framer-speed-optimization/\">Framer speed optimization</a>. It usually involves less work than a rebuild.</p>"
+        }
+      ]
+    },
+    {
+      "id": "what-transfers",
+      "title": "What you can take out of Framer",
+      "intro": "<p>There is no button that turns a Framer project into an Astro project. Some parts export, and the rest has to be rebuilt.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What can be exported from Framer and what we rebuild",
+          "head": [
+            "Part of the site",
+            "How it moves"
+          ],
+          "rows": [
+            [
+              "Pages and layouts",
+              "Rebuilt as Astro components, using your live site and Framer project as the reference"
+            ],
+            [
+              "CMS collections",
+              "Exported to CSV or JSON with a plugin, then cleaned up and checked entry by entry"
+            ],
+            [
+              "Images and video",
+              "Collected in their original quality where available, then resized for the web"
+            ],
+            [
+              "Code components",
+              "Reviewed one by one. React components can often be adapted, but parts tied to Framer need new code"
+            ],
+            [
+              "Forms",
+              "Rebuilt with a form service or a small server function, then tested with real submissions"
+            ],
+            [
+              "Redirects",
+              "Exported and moved to the new host"
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p>Framer's own help center describes export in two ways. One article says <a href=\"https://www.framer.com/help/articles/can-i-export-my-website-to-html-and-self-host-it/\">published sites cannot be exported as HTML for self-hosting</a>. Another says <a href=\"https://www.framer.com/help/articles/porting-your-data-from-framer/\">you can download the published files</a>. Even with those files, you would have generated output and not a project your team can comfortably maintain. That is why we rebuild.</p>"
+        }
+      ]
+    },
+    {
+      "id": "animations",
+      "title": "What happens to animations and effects",
+      "intro": "<p>Motion is often the reason a site was built in Framer. We list every effect and agree on its future before the build.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Hover, fade and scroll effects",
+              "html": "<p>Most can be recreated in CSS or with a few lines of script.</p>"
+            },
+            {
+              "title": "Interactive components",
+              "html": "<p>Sliders, calculators and similar parts become separate interactive components. Astro loads JavaScript for them and leaves the rest of the page as plain HTML.</p>"
+            },
+            {
+              "title": "Heavy or decorative motion",
+              "html": "<p>We suggest simplifying effects that slow down phones or distract from the content. You make the final decision.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "How you will edit without the Framer canvas",
+      "intro": "<p>This is the biggest change for your team. After the move, nobody drags sections around a canvas.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Files in Git",
+              "html": "<p>Text lives in Markdown files with a full change history. It suits technical teams, and it is how we run our own site.</p>"
+            },
+            {
+              "title": "A headless CMS",
+              "html": "<p>Editors fill in clear fields for articles, team members or case studies. New page layouts still need a developer.</p>"
+            },
+            {
+              "title": "A split setup",
+              "html": "<p>The main site moves to Astro, while campaign pages stay in Framer on a subdomain. Marketing keeps its freedom, but you maintain two systems.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seo-checklist",
+      "title": "SEO checklist for leaving Framer",
+      "intro": "<p>Your addresses and search data should survive the change of platform. We check them page by page.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "<strong>URL inventory:</strong> static pages, CMS pages and language versions collected in one list",
+            "<strong>URL map:</strong> each address kept, redirected or removed on purpose",
+            "<strong>Metadata:</strong> titles, descriptions, canonicals and social images compared with the old site",
+            "<strong>Headings and links:</strong> page structure and internal links checked in the new HTML",
+            "<strong>Structured data:</strong> existing markup moved and validated",
+            "<strong>Domain switch:</strong> DNS records planned, with email records left untouched",
+            "<strong>After launch:</strong> indexing, 404 errors and queries monitored in Search Console"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>Rankings can move after any migration, and nobody can guarantee positions.</p>"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "title": "Our experience with both platforms",
+      "intro": "<p>The numbers below come from moving our own site from WordPress to Astro. We have not published a Framer to Astro case yet, so please do not read them as a forecast for a Framer site.</p>",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "99-100",
+              "label": "mobile Lighthouse performance on our Astro site, up from 57-66 on WordPress"
+            },
+            {
+              "value": "87-91%",
+              "label": "less page weight on mobile"
+            },
+            {
+              "value": "1.4-2.0 s",
+              "label": "mobile LCP, down from 8.3-17.6 s"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>These are lab results for four of our pages, one test each. The method and limits are in the <a href=\"/wordpress-to-astro-migration-pagespeed/\">Astro migration case study</a>. The projects below show our Framer work. They are Framer websites, not migrations to Astro.</p>"
+        },
+        {
+          "type": "projects",
+          "items": [
+            "/project/kos-architecture-framer-website-development/",
+            "/project/elanostudio/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "How the migration works",
+      "blocks": [
+        {
+          "type": "steps",
+          "columns": 3,
+          "items": [
+            {
+              "num": "01",
+              "title": "Review",
+              "html": "<p>We study your pages, collections, effects and integrations, and tell you whether a move makes sense.</p>"
+            },
+            {
+              "num": "02",
+              "title": "Plan",
+              "html": "<p>You approve the editing setup, list of effects, URL map, price and schedule.</p>"
+            },
+            {
+              "num": "03",
+              "title": "Rebuild",
+              "html": "<p>We turn your design into Astro components and import the content.</p>"
+            },
+            {
+              "num": "04",
+              "title": "Compare",
+              "html": "<p>We check the old and new sites side by side on phone and desktop.</p>"
+            },
+            {
+              "num": "05",
+              "title": "Launch",
+              "html": "<p>We switch the domain. Your Framer project stays available as a fallback while your plan is active.</p>"
+            },
+            {
+              "num": "06",
+              "title": "Handover",
+              "html": "<p>You receive the repository, access to hosting and a walkthrough of editing.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migration-estimate",
+      "title": "Get an estimate for your Framer migration",
+      "intro": "<p>Send your website address and tell us why you are thinking about leaving Framer. We will reply by email with questions or a suggested next step.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Framer to Astro migration estimate",
+            "submitLabel": "Get a Migration Estimate",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website address, for example yourwebsite.com"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "Why are you considering a move?",
+              "options": [
+                "We need the source code",
+                "The site has outgrown Framer",
+                "Speed",
+                "Not sure yet"
+              ]
+            },
+            "messageLabel": "What should the migration solve?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: many CMS pages, custom components, own hosting",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Framer to Astro migration FAQ",
+    "items": [
+      {
+        "q": "Can you convert a Framer site to Astro automatically?",
+        "a": "<p>Not in a way we would hand over to a client. Conversion tools exist, but they work from generated page output. We rebuild the pages as readable components and use the exports for content.</p>"
+      },
+      {
+        "q": "Will the new site look the same?",
+        "a": "<p>It can look very close. Browser rendering, fonts and complex effects may cause small differences. We compare key pages side by side and agree on anything we simplify.</p>"
+      },
+      {
+        "q": "Will Astro be faster than Framer?",
+        "a": "<p>It may be, but we cannot promise that before measuring. Astro sends little JavaScript by default. Images, fonts and third-party scripts still matter, and a well-built Framer site can already be fast.</p>"
+      },
+      {
+        "q": "Can I keep using Framer for landing pages?",
+        "a": "<p>Yes. A common option is to keep them on a subdomain. You would pay for and maintain both setups.</p>"
+      },
+      {
+        "q": "Will I lose my Google rankings?",
+        "a": "<p>Rankings can fluctuate after any migration, and we cannot guarantee positions. Keeping URLs, redirecting changed ones and moving metadata reduces the risk.</p>"
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "<p>Migration starts from $1,500 for a website of up to 7 pages that keeps its current design and has a simple contact form. CMS collections, complex effects, extra languages or a redesign increase the estimate. You approve the price before work starts.</p>"
+      },
+      {
+        "q": "What if I use WordPress or Webflow?",
+        "a": "<p>We have separate services for those platforms: <a href=\"/services/wordpress-to-astro-migration/\">WordPress to Astro migration</a> and <a href=\"/services/webflow-to-astro-migration/\">Webflow to Astro migration</a>.</p>"
+      }
+    ]
+  },
+  "cta": null,
+  "formSubject": "Framer to Astro migration estimate"
+}

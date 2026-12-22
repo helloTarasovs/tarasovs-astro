@@ -32,7 +32,7 @@
             },
             {
               "title": "Astro and Next.js",
-              "html": "<p>For businesses that want full control of code, hosting and rendering. Astro suits fast, content-led websites, and Next.js suits sites with more application logic. We moved our own website to Astro: read the <a href=\"/wordpress-to-astro-migration-pagespeed/\">WordPress to Astro migration case study</a>.</p>"
+              "html": "<p>For businesses that want full control of code, hosting and rendering. Astro suits fast, content-led websites, and Next.js suits sites with more application logic. We moved our own website to Astro: read the <a href=\"/wordpress-to-astro-migration-pagespeed/\">WordPress to Astro migration case study</a>. Planning a move? We migrate sites <a href=\"/services/wordpress-to-astro-migration/\">from WordPress to Astro</a>, <a href=\"/services/framer-to-astro-migration/\">from Framer to Astro</a> and <a href=\"/services/webflow-to-astro-migration/\">from Webflow to Astro</a>.</p>"
             }
           ],
           "columns": 2

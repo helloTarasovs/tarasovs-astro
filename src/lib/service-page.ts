@@ -90,7 +90,7 @@ export interface Section {
 export interface ServicePageData {
   url: string;
   lang?: 'uk'; // /ua/ pages: SEO comes from `seo` below, not from _wp-export/pages.json
-  seo?: { title: string; description: string };
+  seo?: { title: string; description: string; ogImage?: string };
   service?: { name: string }; // adds a Service node (used by /ua/ pages; EN pages carry theirs in pages.json)
   dateModified?: string; // ISO date, goes to the generated FAQPage schema
   variant?: 'center'; // centered dispensary-page look (panel hero, centered sections)

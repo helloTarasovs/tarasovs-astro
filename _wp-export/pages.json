@@ -3276,5 +3276,140 @@
         ]
       }
     ]
+  },
+  {
+    "url": "/services/wordpress-to-astro-migration/",
+    "title": "WordPress to Astro Migration Services",
+    "seo": {
+      "title": "WordPress to Astro Migration Services | Tarasovs",
+      "description": "Move your WordPress website to Astro with a plan for content, URLs, redirects and SEO data. See real before-and-after results from our own migration.",
+      "canonical": "/services/wordpress-to-astro-migration/",
+      "robots": "index, follow",
+      "ogImage": "/wp-content/uploads/2026/12/wordpress-to-astro-migration-service.webp"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/wordpress-to-astro-migration/#service",
+        "name": "WordPress to Astro Migration",
+        "alternateName": [
+          "WordPress to Astro Migration Services"
+        ],
+        "url": "https://tarasovs.me/services/wordpress-to-astro-migration/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/wordpress-to-astro-migration/"
+        },
+        "description": "Migration of WordPress websites to Astro, including content export, template rebuild, redirects, SEO data, editing setup and launch.",
+        "serviceType": "Website migration",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/services/framer-to-astro-migration/",
+    "title": "Framer to Astro Migration Services",
+    "seo": {
+      "title": "Framer to Astro Migration Services | Tarasovs",
+      "description": "Move your Framer website to Astro and own the code. We rebuild the design, CMS content, effects and SEO data, and tell you when staying on Framer is better.",
+      "canonical": "/services/framer-to-astro-migration/",
+      "robots": "index, follow",
+      "ogImage": "/wp-content/uploads/2026/12/framer-to-astro-migration.webp"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/framer-to-astro-migration/#service",
+        "name": "Framer to Astro Migration",
+        "alternateName": [
+          "Framer to Astro Migration Services"
+        ],
+        "url": "https://tarasovs.me/services/framer-to-astro-migration/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/framer-to-astro-migration/"
+        },
+        "description": "Migration of Framer websites to Astro, including component rebuild, CMS export, effects, redirects, SEO data and launch.",
+        "serviceType": "Website migration",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/services/webflow-to-astro-migration/",
+    "title": "Webflow to Astro Migration Services",
+    "seo": {
+      "title": "Webflow to Astro Migration Services | Tarasovs",
+      "description": "Move your Webflow website to Astro, including what code export leaves out: CMS content, forms, search, languages and redirects. Get a migration estimate.",
+      "canonical": "/services/webflow-to-astro-migration/",
+      "robots": "index, follow",
+      "ogImage": "/wp-content/uploads/2026/12/webflow-to-astro-migration.webp"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/webflow-to-astro-migration/#service",
+        "name": "Webflow to Astro Migration",
+        "alternateName": [
+          "Webflow to Astro Migration Services"
+        ],
+        "url": "https://tarasovs.me/services/webflow-to-astro-migration/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/webflow-to-astro-migration/"
+        },
+        "description": "Migration of Webflow websites to Astro, including CMS collections, forms, search, languages, redirects, SEO data and launch.",
+        "serviceType": "Website migration",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -69,6 +69,30 @@
               }
             },
             {
+              "title": "WordPress to Astro Migration",
+              "html": "<p>We rebuild content-led WordPress sites in Astro and move the content, URLs, redirects and SEO data. You choose how your team edits: files, headless WordPress or another CMS.<br><br><strong>Best for:</strong> businesses with a content website slowed down by a page builder and plugins.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/wordpress-to-astro-migration/"
+              }
+            },
+            {
+              "title": "Framer to Astro Migration",
+              "html": "<p>We rebuild your Framer design as Astro components, move the CMS content and agree on every effect before the build. The code ends up in your repository.<br><br><strong>Best for:</strong> teams that need source code, their own hosting or closer links with a product.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/framer-to-astro-migration/"
+              }
+            },
+            {
+              "title": "Webflow to Astro Migration",
+              "html": "<p>We move the pages and everything the Webflow code export leaves out: CMS collections, forms, search, languages and redirects.<br><br><strong>Best for:</strong> developer-led teams that want Git, reusable components and a choice of CMS.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/webflow-to-astro-migration/"
+              }
+            },
+            {
               "title": "Lovable Website Redesign",
               "html": "<p>Redesign, technical SEO, integration fixes and migration for websites built with Lovable. We improve the site where it is, or move it to Framer, Webflow, Astro or Next.js when that suits the business better.<br><br><strong>Best for:</strong> founders and small teams whose Lovable website works but does not yet look or perform like an established business.</p>",
               "link": {

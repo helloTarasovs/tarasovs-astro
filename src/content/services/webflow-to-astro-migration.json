@@ -1,0 +1,345 @@
+{
+  "url": "/services/webflow-to-astro-migration/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "Webflow to Astro Migration Services",
+    "crumb": "Webflow to Astro Migration",
+    "lead": "<p><strong>Webflow exports your pages, but not the whole website.</strong> We handle what the export leaves out: CMS content, forms, search, redirects and languages, all rebuilt around Astro.</p><p>You get a site in your own repository, on hosting you control, with a plan for how your team will edit it.</p>",
+    "actions": [
+      {
+        "label": "Get a Migration Estimate",
+        "href": "#migration-estimate"
+      },
+      {
+        "label": "See What Exports",
+        "href": "#what-exports"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/webflow-to-astro-migration.webp",
+      "srcset": "/wp-content/uploads/2026/12/webflow-to-astro-migration-800w.webp 800w, /wp-content/uploads/2026/12/webflow-to-astro-migration-1200w.webp 1200w, /wp-content/uploads/2026/12/webflow-to-astro-migration.webp 1672w",
+      "alt": "A CMS collection of furniture projects next to the content structure of an Astro project",
+      "width": 1672,
+      "height": 941,
+      "caption": "Illustration: a CMS collection becomes a defined content type in Astro. It is not a Webflow screenshot or a client project.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "what-exports",
+      "title": "What Webflow exports and what it leaves behind",
+      "intro": "<p>Webflow lets you download HTML, CSS and JavaScript on paid Workspace plans. The export works as a reference for the design. It is not a finished replacement for the site.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What the Webflow export includes and how we handle each part",
+          "head": [
+            "Part of the site",
+            "What Webflow gives you",
+            "What we do"
+          ],
+          "rows": [
+            [
+              "Static pages",
+              "HTML, CSS, JavaScript and images",
+              "Rebuild them as shared Astro components without duplicated markup"
+            ],
+            [
+              "CMS content",
+              "Not in the code export. Collections export separately as CSV",
+              "Import entries, restore links between collections and check every template"
+            ],
+            [
+              "CMS images",
+              "Links to files hosted by Webflow",
+              "Download the files before the old site is closed"
+            ],
+            [
+              "Forms",
+              "Form handling does not work in exported code",
+              "Connect a form service or server function with spam protection"
+            ],
+            [
+              "Site search",
+              "Not included",
+              "Add a static search index if visitors use search"
+            ],
+            [
+              "Languages",
+              "Code export covers the primary locale only",
+              "Move each language and set up hreflang"
+            ],
+            [
+              "301 redirects",
+              "CSV export",
+              "Transfer the rules to the new host and test them"
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p>Sources: Webflow help on <a href=\"https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code\">exporting site code</a> and <a href=\"https://help.webflow.com/hc/en-us/articles/33961244391059-Manage-CMS-Collections\">managing CMS Collections</a>, checked in December 2026. Webflow can change these rules, so we check them again for your plan.</p>"
+        }
+      ]
+    },
+    {
+      "id": "is-astro-right",
+      "title": "When moving from Webflow makes sense",
+      "intro": "<p>Webflow is a capable platform. A move is worth its cost when you need something a hosted visual builder does not offer.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "When to move from Webflow to Astro and when to stay",
+          "head": [
+            "Your situation",
+            "Move to Astro",
+            "Stay on Webflow"
+          ],
+          "rows": [
+            [
+              "Development",
+              "Your developers want Git, code review and reusable components.",
+              "A designer or marketer runs the site without developers."
+            ],
+            [
+              "Content",
+              "Articles, documentation or data already live in files or another CMS.",
+              "Editors are comfortable with Webflow CMS and its visual editing."
+            ],
+            [
+              "Hosting",
+              "You need to choose the provider, deployment process or server features.",
+              "You prefer one vendor for editing, hosting and support."
+            ],
+            [
+              "Store",
+              "You use a separate commerce service or do not sell online.",
+              "You depend on Webflow Ecommerce for checkout."
+            ]
+          ],
+          "stack": true
+        }
+      ]
+    },
+    {
+      "id": "cms",
+      "title": "Moving Webflow CMS content",
+      "intro": "<p>The collections usually need the most attention. A CSV file keeps the text but loses some of the connections between entries.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Collections and fields",
+              "html": "<p>We turn each collection into a defined content type, so a missing date or image is caught before publishing.</p>"
+            },
+            {
+              "title": "References",
+              "html": "<p>Links between authors, categories and articles arrive as plain text. We reconnect them and check for broken ones.</p>"
+            },
+            {
+              "title": "Rich text",
+              "html": "<p>Headings, embeds, tables and links are cleaned of Webflow markup and compared with the original pages.</p>"
+            },
+            {
+              "title": "Files and images",
+              "html": "<p>CSV files contain web addresses, not the images themselves. We copy every file to the new site and update the links.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "Where your team will edit content",
+      "intro": "<p>Webflow combines design and content in one tool. In Astro they are separate, so choose the editing setup before the build.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Markdown files in Git",
+              "html": "<p>A good match for developer-led teams and documentation. There is no extra CMS to run.</p>"
+            },
+            {
+              "title": "A headless CMS",
+              "html": "<p>Editors get forms with clear fields and previews, depending on the CMS. Check its subscription cost before you decide.</p>"
+            },
+            {
+              "title": "Webflow as the content source",
+              "html": "<p>Webflow has a Data API for CMS content, so Astro can read it during a build. This suits a gradual move, but you keep paying for Webflow.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seo-checklist",
+      "title": "SEO checklist for a Webflow migration",
+      "intro": "<p>We record the state of the old site first. After launch, there is something reliable to compare with.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "<strong>Baseline:</strong> indexed pages, clicks and queries saved from Search Console",
+            "<strong>Addresses:</strong> collection paths such as /blog/ or /team/ kept where possible",
+            "<strong>Trailing slashes:</strong> one URL format chosen, with the other redirected",
+            "<strong>Redirects:</strong> existing Webflow rules and new ones tested together, without chains",
+            "<strong>CMS metadata:</strong> title and description patterns turned into real values for each page",
+            "<strong>Webflow subdomain:</strong> the old webflow.io address checked so that it does not compete with the live site",
+            "<strong>After launch:</strong> status codes, canonicals, sitemap and 404 errors checked"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>These steps lower the risk. They do not guarantee rankings. For ongoing growth, see our <a href=\"/services/seo-services/\">SEO services</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "title": "Astro websites we have built",
+      "intro": "<p>Both client sites and our own moved from WordPress. We have not published a Webflow to Astro case yet, but the work on URLs, content and redirects is similar.</p>",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/12/tdm-invest-astro-website.webp",
+          "srcset": "/wp-content/uploads/2026/12/tdm-invest-astro-website-800w.webp 800w, /wp-content/uploads/2026/12/tdm-invest-astro-website.webp 1440w",
+          "alt": "TDM Invest home page in Ukrainian: a headline about stainless steel fasteners, catalog search and a photo of bolts and nuts",
+          "width": 1440,
+          "height": 900,
+          "caption": "TDM Invest: a product catalog in three languages, moved from WordPress to Astro."
+        },
+        {
+          "type": "prose",
+          "html": "<p>See both client projects on the <a href=\"/services/wordpress-to-astro-migration/\">WordPress to Astro migration</a> page. The <a href=\"/wordpress-to-astro-migration-pagespeed/\">case study of our own site</a> has the speed measurements, URL checks and mistakes we fixed along the way.</p>"
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "How the migration works",
+      "blocks": [
+        {
+          "type": "steps",
+          "columns": 3,
+          "items": [
+            {
+              "num": "01",
+              "title": "Inventory",
+              "html": "<p>We list pages, collections, forms, integrations, languages and redirects.</p>"
+            },
+            {
+              "num": "02",
+              "title": "Plan",
+              "html": "<p>You approve the editing setup, content model, URL map, price and schedule.</p>"
+            },
+            {
+              "num": "03",
+              "title": "Build",
+              "html": "<p>We create the components, then connect the CMS or content files.</p>"
+            },
+            {
+              "num": "04",
+              "title": "Import",
+              "html": "<p>We move entries and files, reconnect references and check the result.</p>"
+            },
+            {
+              "num": "05",
+              "title": "Launch",
+              "html": "<p>We test the forms and redirects, then switch the domain.</p>"
+            },
+            {
+              "num": "06",
+              "title": "Close Webflow",
+              "html": "<p>You cancel the old plan only after files, content and form submissions are safely copied.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migration-estimate",
+      "title": "Get an estimate for your Webflow migration",
+      "intro": "<p>Send your website address and tell us which collections, forms and integrations matter most. We will reply by email with questions or a suggested next step.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Webflow to Astro migration estimate",
+            "submitLabel": "Get a Migration Estimate",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website address, for example yourwebsite.com"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "How large is your CMS?",
+              "options": [
+                "No CMS",
+                "Up to 100 entries",
+                "More than 100 entries",
+                "Not sure"
+              ]
+            },
+            "messageLabel": "What should the migration solve?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: code ownership, a new CMS, several languages",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Webflow to Astro migration FAQ",
+    "items": [
+      {
+        "q": "Can I export my Webflow site and host it elsewhere?",
+        "a": "<p>You can export the static code on a paid Workspace plan. CMS content, ecommerce, site search and working forms are not part of it. A small static page may be fine as an export. A site with a CMS needs a rebuild.</p>"
+      },
+      {
+        "q": "Can you reuse the exported Webflow code?",
+        "a": "<p>Partly. It is useful as a reference for spacing, styles and assets. We write new components because exported pages repeat the same markup and are harder to maintain.</p>"
+      },
+      {
+        "q": "What happens to Webflow interactions?",
+        "a": "<p>We recreate the ones that help visitors, using CSS or a small script. Complex timelines take more time, so we list and price them before the build.</p>"
+      },
+      {
+        "q": "Can you migrate Webflow Ecommerce?",
+        "a": "<p>Products can be exported, but cart, checkout and payments need another service. If online sales are central to your business, compare a dedicated store platform first. See our <a href=\"/services/e-commerce/\">e-commerce services</a>.</p>"
+      },
+      {
+        "q": "Will Astro make my site faster?",
+        "a": "<p>We cannot promise a result before measuring. Astro sends little JavaScript by default, but images, fonts and third-party tags also affect speed. We test key pages before and after.</p>"
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "<p>Migration starts from $1,500 for a website of up to 7 pages that keeps its current design and has a simple contact form. CMS collections, integrations, extra languages or a redesign increase the estimate. You approve the price before work starts.</p>"
+      },
+      {
+        "q": "Do you also migrate Framer websites?",
+        "a": "<p>Yes. Framer has different export options, so we describe that work separately: <a href=\"/services/framer-to-astro-migration/\">Framer to Astro migration</a>.</p>"
+      }
+    ]
+  },
+  "cta": null,
+  "formSubject": "Webflow to Astro migration estimate"
+}
