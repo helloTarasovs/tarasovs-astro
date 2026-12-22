@@ -53,6 +53,7 @@ export const PAIRS: Record<Lang, string>[] = [
   { uk: '/ua/blog/hero-video-dlia-saitu-pidhotovka/', en: '/website-hero-video-brief/' },
   { uk: '/ua/blog/ai-video-produktu-stabilnist-upakovky/', en: '/ai-product-video-consistency/' },
   { uk: '/ua/blog/yak-potrapyty-v-tsytaty-chatgpt/', en: '/how-to-get-your-business-cited-in-chatgpt-answers/' },
+  { uk: '/ua/blog/sait-na-lovable-perevirka-pered-zapuskom/', en: '/lovable-website-launch-checklist/' },
 ];
 
 export const langFromPath = (path: string): Lang => (path === '/ua/' || path.startsWith('/ua/') ? 'uk' : 'en');
