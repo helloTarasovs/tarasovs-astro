@@ -2302,7 +2302,7 @@
     "updatedDate": "2026-07-28T10:52:50Z",
     "seo": {
       "title": "Website Development Services – Tarasovs Digital Agency",
-      "description": "Tarasovs builds fast, SEO-ready websites on Framer, Webflow, and WordPress for businesses. Custom development, GEO-optimized from day one.",
+      "description": "Tarasovs builds fast, SEO-ready websites on Framer, Webflow, WordPress, Astro, and Next.js. Custom development, GEO-optimized from day one.",
       "canonical": "/services/website-development/",
       "robots": "index, follow",
       "ogImage": "/wp-content/uploads/2026/04/lp_img_47.webp"
@@ -3042,6 +3042,236 @@
           {
             "@type": "Place",
             "name": "European Union"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/services/lovable-website-redesign/",
+    "title": "Lovable Website Redesign and Optimization",
+    "seo": {
+      "title": "Lovable Website Redesign & SEO Services | Tarasovs",
+      "description": "Upgrade your Lovable website with professional design, technical SEO, faster performance and reliable functionality. Keep Lovable or migrate to another platform.",
+      "canonical": "/services/lovable-website-redesign/",
+      "robots": "index, follow",
+      "ogImage": "/wp-content/uploads/2026/06/kos-arch_project.webp"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/lovable-website-redesign/#service",
+        "name": "Lovable Website Redesign",
+        "alternateName": [
+          "Lovable Website Optimization"
+        ],
+        "url": "https://tarasovs.me/services/lovable-website-redesign/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/lovable-website-redesign/"
+        },
+        "description": "Redesign, technical SEO, performance, integration and migration services for existing websites built with Lovable.",
+        "serviceType": "Website redesign and optimization",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Lovable website services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Lovable Website Redesign"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Technical SEO and Performance Optimization"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Website Functionality and Integration Improvements"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Lovable Website Migration"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "url": "/services/lovable-seo/",
+    "title": "Lovable SEO Services",
+    "seo": {
+      "title": "Lovable SEO Services & Technical Optimization | Tarasovs",
+      "description": "Improve your Lovable website's search visibility with technical SEO, indexation diagnostics, structured data and performance optimization.",
+      "canonical": "/services/lovable-seo/",
+      "robots": "index, follow"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/lovable-seo/#service",
+        "name": "Lovable SEO Services",
+        "alternateName": [
+          "Lovable Technical SEO"
+        ],
+        "url": "https://tarasovs.me/services/lovable-seo/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/lovable-seo/"
+        },
+        "description": "Technical SEO, indexation diagnostics, content strategy and performance optimization for existing Lovable websites.",
+        "serviceType": "Search engine optimization",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "isRelatedTo": {
+          "@type": "Service",
+          "@id": "https://tarasovs.me/services/lovable-website-redesign/#service",
+          "name": "Lovable Website Redesign",
+          "url": "https://tarasovs.me/services/lovable-website-redesign/"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/services/lovable-to-framer/",
+    "title": "Lovable to Framer Website Migration",
+    "seo": {
+      "title": "Lovable to Framer Migration Services | Tarasovs",
+      "description": "Move your Lovable website to Framer with professional design, editable CMS, SEO migration planning and expert-led development.",
+      "canonical": "/services/lovable-to-framer/",
+      "robots": "index, follow",
+      "ogImage": "/wp-content/uploads/2026/05/Qollective-1-1.webp"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/lovable-to-framer/#service",
+        "name": "Lovable to Framer Migration",
+        "alternateName": [
+          "Lovable to Framer Website Migration"
+        ],
+        "url": "https://tarasovs.me/services/lovable-to-framer/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/lovable-to-framer/"
+        },
+        "description": "Design, rebuild and SEO migration of Lovable marketing websites to Framer, including CMS setup, forms and launch.",
+        "serviceType": "Website migration",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "isRelatedTo": {
+          "@type": "Service",
+          "@id": "https://tarasovs.me/services/lovable-website-redesign/#service",
+          "name": "Lovable Website Redesign",
+          "url": "https://tarasovs.me/services/lovable-website-redesign/"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "/services/lovable-website-audit/",
+    "title": "Professional Lovable Website Audit",
+    "seo": {
+      "title": "Lovable Website Audit: SEO, UX & Performance | Tarasovs",
+      "description": "Discover what is holding your Lovable website back with an independent review of design, UX, SEO, performance and technical architecture.",
+      "canonical": "/services/lovable-website-audit/",
+      "robots": "index, follow"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://tarasovs.me/services/lovable-website-audit/#service",
+        "name": "Lovable Website Audit",
+        "alternateName": [
+          "Lovable Website Review"
+        ],
+        "url": "https://tarasovs.me/services/lovable-website-audit/",
+        "mainEntityOfPage": {
+          "@id": "https://tarasovs.me/services/lovable-website-audit/"
+        },
+        "description": "Independent review of design, UX, technical SEO, accessibility basics, performance and integrations for Lovable websites, covering up to 10 pages and three user journeys.",
+        "serviceType": "Website audit",
+        "provider": {
+          "@id": "https://tarasovs.me/#organization"
+        },
+        "isRelatedTo": {
+          "@type": "Service",
+          "@id": "https://tarasovs.me/services/lovable-website-redesign/#service",
+          "name": "Lovable Website Redesign",
+          "url": "https://tarasovs.me/services/lovable-website-redesign/"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          },
+          {
+            "@type": "Place",
+            "name": "Europe"
           }
         ]
       }

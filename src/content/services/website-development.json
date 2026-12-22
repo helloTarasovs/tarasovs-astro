@@ -2,7 +2,7 @@
   "url": "/services/website-development/",
   "hero": {
     "title": "Custom Website Development – Built to Perform in Search and in AI",
-    "lead": "<p>We develop websites that load fast, rank well, and are structured for both Google and AI-powered search platforms. Whether your project needs Framer, Webflow, or WordPress – we choose the platform that fits your goals, not the one we're most comfortable selling.</p>",
+    "lead": "<p>We develop websites that load fast, rank well, and are structured for both Google and AI-powered search platforms. Whether your project needs Framer, Webflow, WordPress, Astro, or Next.js – we choose the platform that fits your goals, not the one we're most comfortable selling.</p>",
     "actions": [
       {
         "label": "Get a Quote",
@@ -29,9 +29,13 @@
             {
               "title": "WordPress",
               "html": "<p>For projects that require deep plugin ecosystems, custom post types, WooCommerce, or an established content infrastructure. We build on WordPress when it's the right tool – not by default. We build, optimize, and launch WordPress sites for GEO-optimized content structure.</p>"
+            },
+            {
+              "title": "Astro and Next.js",
+              "html": "<p>For businesses that want full control of code, hosting and rendering. Astro suits fast, content-led websites, and Next.js suits sites with more application logic. We moved our own website to Astro: read the <a href=\"/wordpress-to-astro-migration-pagespeed/\">WordPress to Astro migration case study</a>.</p>"
             }
           ],
-          "columns": 3
+          "columns": 2
         }
       ]
     },
@@ -104,6 +108,21 @@
           }
         }
       ]
+    },
+    {
+      "title": "Built your website with Lovable?",
+      "blocks": [
+        {
+          "type": "callout",
+          "eyebrow": "Lovable website redesign",
+          "title": "Turn your Lovable site into a professional business website",
+          "text": "We improve existing Lovable websites: design, technical SEO, forms and integrations. If another platform fits better, we plan the migration.",
+          "action": {
+            "label": "Explore Lovable website redesign",
+            "href": "/services/lovable-website-redesign/"
+          }
+        }
+      ]
     }
   ],
   "faq": {
@@ -112,11 +131,11 @@
     "items": [
       {
         "q": "Which website development platforms do you work with?",
-        "a": "<p>We develop websites in Framer, Webflow, and WordPress. We choose the platform based on your goals, content requirements, integrations, and how your team plans to manage the website.</p>"
+        "a": "<p>We develop websites in Framer, Webflow, WordPress, Astro, and Next.js. We choose the platform based on your goals, content requirements, integrations, and how your team plans to manage the website.</p>"
       },
       {
         "q": "How do you choose the right platform for a project?",
-        "a": "<p>Framer is often the best fit for high-performance marketing websites, portfolios, and startup launches. Webflow works well for scalable CMS websites and complex interactions, while WordPress is suitable for projects that require plugins, custom post types, WooCommerce, or an established content infrastructure.</p>"
+        "a": "<p>Framer is often the best fit for high-performance marketing websites, portfolios, and startup launches. Webflow works well for scalable CMS websites and complex interactions, while WordPress is suitable for projects that require plugins, custom post types, WooCommerce, or an established content infrastructure. Astro and Next.js are a good choice when you need full control of the code and hosting.</p>"
       },
       {
         "q": "What is included in every website development project?",

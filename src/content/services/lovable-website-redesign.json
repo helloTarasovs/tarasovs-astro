@@ -1,0 +1,394 @@
+{
+  "url": "/services/lovable-website-redesign/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "Lovable Website Redesign and Optimization",
+    "crumb": "Lovable Website Redesign",
+    "lead": "<p>You built your website with Lovable. We help turn it into a distinctive, high-performing business website with professional design, technical SEO and reliable functionality.</p><p>Tarasovs is an independent, founder-led design and engineering agency. We work on the Lovable site you have, or move it to another platform when there is a clear reason to.</p>",
+    "actions": [
+      {
+        "label": "Request a Website Review",
+        "href": "#request-review"
+      },
+      {
+        "label": "Explore Our Work",
+        "href": "#work"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/lovable-website-redesign-concept.webp",
+      "srcset": "/wp-content/uploads/2026/12/lovable-website-redesign-concept-800w.webp 800w, /wp-content/uploads/2026/12/lovable-website-redesign-concept-1200w.webp 1200w, /wp-content/uploads/2026/12/lovable-website-redesign-concept.webp 1672w",
+      "alt": "Two versions of an architecture studio website: a simple template layout on a laptop and a refined full-screen design on a large monitor",
+      "width": 1672,
+      "height": 941,
+      "caption": "Concept illustration: the same architecture website as a basic template and as a considered design. Valmont Architecture is a fictional brand, not a client.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "problems",
+      "title": "When a Lovable website stops being enough",
+      "intro": "<p>Lovable is a fast way to get a working site online. The gaps tend to show later, when the site has to win clients.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "The design looks generic",
+              "html": "<p>Familiar layouts, stock gradients and interchangeable icons make it hard to tell you from a competitor. Buyers comparing three suppliers have less reason to remember you.</p>"
+            },
+            {
+              "title": "The brand is hard to recognize",
+              "html": "<p>Type, color and imagery shift from page to page. The site feels less established than the business behind it, which matters most when your prices are not the lowest.</p>"
+            },
+            {
+              "title": "The mobile version feels unfinished",
+              "html": "<p>Headings wrap badly, spacing collapses and key buttons sit too low. Visitors from ads, search and social often meet this version first.</p>"
+            },
+            {
+              "title": "Search engines miss important pages",
+              "html": "<p>Pages may be absent from the index, share the same title or say too little about what you sell. Potential clients search for your service and find someone else.</p>"
+            },
+            {
+              "title": "Forms and integrations are unreliable",
+              "html": "<p>A form shows a success message, but the lead never reaches your inbox or CRM. Without testing and error alerts, you may not know what you lost.</p>"
+            },
+            {
+              "title": "Simple content edits take too much effort",
+              "html": "<p>If services, articles or case studies live in code, each update needs a prompt and a check that nothing else moved. Publishing slows down.</p>"
+            },
+            {
+              "title": "Pages load slowly",
+              "html": "<p>Oversized images, heavy animation and third-party scripts delay the first useful screen, particularly on phones and slower connections.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Lovable website redesign, SEO and development services",
+      "intro": "<p>Choose one service or combine them. Each project starts with an agreed scope and a list of deliverables.</p>",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/wp-content/uploads/2026/12/lovable-redesign-hospitality-concept.webp",
+          "srcset": "/wp-content/uploads/2026/12/lovable-redesign-hospitality-concept-800w.webp 800w, /wp-content/uploads/2026/12/lovable-redesign-hospitality-concept-1200w.webp 1200w, /wp-content/uploads/2026/12/lovable-redesign-hospitality-concept.webp 1672w",
+          "alt": "Hotel website concept in two versions: a plain layout on a tablet and a redesigned home page with a large villa photo on a monitor",
+          "width": 1672,
+          "height": 941,
+          "caption": "Concept illustration: a hotel home page before and after a design pass. The Crestvale is a fictional brand, not a client."
+        },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Lovable Website Redesign",
+              "html": "<p>We rework structure, messaging hierarchy and visual identity so the site looks like your company and leads visitors toward an inquiry. The result can be implemented in your current Lovable project.</p>",
+              "list": [
+                "Page structure and wireframes for key pages",
+                "Visual direction: type, color, imagery",
+                "Desktop, tablet and mobile designs",
+                "Reusable components and interface states"
+              ],
+              "link": {
+                "label": "See our website design services",
+                "href": "/services/website-design-services/"
+              }
+            },
+            {
+              "title": "Technical SEO &amp; Performance Optimization",
+              "html": "<p>We check what search engines actually receive, then fix the issues that affect discovery, understanding and speed. This can extend into wider <a href=\"/services/seo-services/\">SEO</a> and <a href=\"/services/geo-ai-search-optimization/\">AI search optimization</a>.</p>",
+              "list": [
+                "Rendering, indexing and canonical checks",
+                "Titles, headings and internal links",
+                "Structured data and XML sitemap",
+                "Image, font and script optimization"
+              ],
+              "link": {
+                "label": "See our Lovable SEO services",
+                "href": "/services/lovable-seo/"
+              }
+            },
+            {
+              "title": "Website Functionality &amp; Integration Improvements",
+              "html": "<p>We trace what happens after a visitor clicks, submits or books, then repair the weak points and test the full path.</p>",
+              "list": [
+                "Forms, email delivery and CRM connections",
+                "Booking, analytics and consent tools",
+                "Error handling and spam protection",
+                "External CMS setup where it helps your team"
+              ],
+              "link": {
+                "label": "See our website development services",
+                "href": "/services/website-development/"
+              }
+            },
+            {
+              "title": "Lovable Website Migration",
+              "html": "<p>When another platform suits the business better, we plan the move around your URLs, content and working features, not only the visual rebuild. Framer is a common choice, and we also offer standalone <a href=\"/services/framer-development/\">Framer development</a>.</p>",
+              "list": [
+                "URL map and redirect plan",
+                "Content, metadata and media transfer",
+                "Form, analytics and data migration plan",
+                "Launch checks and Search Console review"
+              ],
+              "link": {
+                "label": "See Lovable to Framer migration",
+                "href": "/services/lovable-to-framer/"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keep-or-migrate",
+      "title": "Should you keep Lovable or migrate?",
+      "intro": "<p>Many sites can improve where they are. Migration makes sense when the platform, not the current design or content, is what holds your team back.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "When to keep Lovable and when to move to Framer, Webflow, Astro or Next.js",
+          "head": [
+            "Option",
+            "A good fit when",
+            "What to plan for"
+          ],
+          "rows": [
+            [
+              "Improve the existing Lovable site",
+              "The site works, your team likes prompting changes, and the main problems are design, content or technical setup.",
+              "A design system and review routine, so later prompts do not undo the work."
+            ],
+            [
+              "Rebuild marketing pages in Framer",
+              "Marketers and designers want to edit pages visually and launch campaigns without touching code.",
+              "Pages are rebuilt, not imported. An app with logins or a database can stay on Lovable, for example on a subdomain."
+            ],
+            [
+              "Move to Webflow",
+              "You publish structured content often: articles, case studies, locations or team profiles.",
+              "CMS collections, editor roles and content transfer need planning before design starts."
+            ],
+            [
+              "Migrate to Astro or Next.js",
+              "You need full control of code, hosting and rendering. Astro suits content-led sites; Next.js suits sites with more application logic.",
+              "A developer or technical partner has to maintain it, and editors may need a separate CMS."
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p><strong>What Lovable already handles.</strong> According to <a href=\"https://docs.lovable.dev/features/seo\">Lovable's SEO documentation</a>, newer projects render pages on the server, while older React and Vite projects serve pre-rendered pages to verified crawlers. Lovable also offers an SEO review and a Google Search Console connection. We start with those features and check the published result before recommending a move.</p><p>Weighing up two visual builders? Read our <a href=\"/framer-vs-webflow-2026/\">comparison of Framer and Webflow</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "website-review",
+      "title": "Not sure what your site needs? Start with a review",
+      "intro": "<p>Before you pay for a redesign or a migration, find out what the site needs. We review the live site and tell you what to keep, what to fix and what can wait.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "<strong>Visual design and UX:</strong> clarity, hierarchy, trust and calls to action",
+            "<strong>Mobile responsiveness:</strong> layout, navigation and touch targets",
+            "<strong>Technical SEO and indexability:</strong> rendering, metadata, sitemap and status codes",
+            "<strong>Performance:</strong> loading, responsiveness and layout stability",
+            "<strong>Existing integrations:</strong> forms, analytics, booking and CRM",
+            "<strong>Migration and maintainability:</strong> code, content, data and platform risks"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p><strong>What you receive:</strong> a written summary with prioritized findings, examples from your own pages, and a recommendation to improve, partly rebuild or migrate. If you want us to do the work, we add a proposed scope, price and timeline. The full scope, limits and starting price are on our <a href=\"/services/lovable-website-audit/\">Lovable website audit</a> page.</p>"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Request a Website Review",
+              "href": "#request-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Design, SEO and migration work",
+      "intro": "<p>We do not have a published Lovable redesign case study yet, so we are not presenting these projects as one. They show the skills such a project needs: design in Framer, a Webflow concept, technical SEO and a migration that protected existing URLs.</p>",
+      "blocks": [
+        {
+          "type": "projects",
+          "items": [
+            "/project/qollective/",
+            "/project/moctura/",
+            "/project/verdi-cannabis/",
+            "/project/shoppingmodaitalia-com-seo-and-ai-visibility-optimization/"
+          ]
+        },
+        {
+          "type": "callout",
+          "eyebrow": "Technical example: our own website",
+          "title": "We moved tarasovs.me from WordPress to Astro",
+          "text": "In mobile Lighthouse tests on October 1, 2026, the home page performance score went from 57 to 99. The write-up covers the URL map, the redirects and the limits of those numbers.",
+          "action": {
+            "label": "Read the Astro migration case study",
+            "href": "/wordpress-to-astro-migration-pagespeed/"
+          }
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "View all case studies",
+              "href": "/case-studies/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "How a project runs",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Website and business requirements review",
+              "html": "<p>We look at the live site, its goals, its integrations and the pages that bring in clients.</p>"
+            },
+            {
+              "title": "Design and technical recommendations",
+              "html": "<p>You get a platform recommendation, priorities, scope, price and timeline to approve.</p>"
+            },
+            {
+              "title": "Redesign or optimization",
+              "html": "<p>We design and build in agreed stages, away from the live site, and you review real pages.</p>"
+            },
+            {
+              "title": "Testing, launch and handover",
+              "html": "<p>We test devices, forms, metadata and redirects, launch, then show your team how to run the site.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-tarasovs",
+      "title": "Why work with Tarasovs",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "The founder leads every project",
+              "html": "<p><a href=\"/about/\">Yurii Tarasov</a> is involved personally from review to launch and brings 15+ years of professional web design and development experience. You talk to the person making the design and technical decisions.</p>"
+            },
+            {
+              "title": "Design and engineering together",
+              "html": "<p>UI/UX design and front-end development are planned as one job. Yurii is a <a href=\"https://www.framer.com/@yurii-tarasov/\">Framer Expert</a> who also builds custom React and TypeScript components.</p>"
+            },
+            {
+              "title": "Search considered from the start",
+              "html": "<p>Technical SEO and generative engine optimization (GEO) shape structure, content and code before launch, when changes cost less.</p>"
+            },
+            {
+              "title": "Advice that is not tied to a platform",
+              "html": "<p>We work with several platforms and have no affiliation with Lovable. If your current setup is the right one, we will say so.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "request-review",
+      "title": "Tell us about your Lovable website",
+      "intro": "<p>Share your website URL and describe what you want to improve. We will reply by email with questions or a suggested next step.</p><p>Prefer email? Write to <a href=\"mailto:hello@tarasovs.me?subject=Lovable%20website%20review\">hello@tarasovs.me</a>.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Lovable website review request",
+            "submitLabel": "Request a Website Review",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website or preview URL, for example yoursite.lovable.app"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "What are you considering?",
+              "options": [
+                "Improving my Lovable site",
+                "Moving to another platform",
+                "Not sure yet"
+              ]
+            },
+            "messageLabel": "What do you want to improve?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: design, mobile layout, Google visibility, forms or content editing",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Lovable website redesign FAQ",
+    "items": [
+      {
+        "q": "Can you redesign my existing Lovable website?",
+        "a": "<p>Yes. We can redesign the site and implement it in your existing Lovable project. We need access to the project and, where it is connected, its GitHub repository. Pages and features that already work can stay.</p>"
+      },
+      {
+        "q": "Can you improve SEO without leaving Lovable?",
+        "a": "<p>Yes. Metadata, page structure, internal links, structured data, content and page speed can all be improved on Lovable. If your project uses the older React and Vite setup, we also check whether Lovable's upgrade to its newer server-rendered stack makes sense.</p>"
+      },
+      {
+        "q": "Can you migrate my Lovable website to Framer?",
+        "a": "<p>Yes. We rebuild the marketing pages in Framer, transfer content and metadata, and reconnect forms and analytics. Lovable code is not imported directly. Applications with user accounts or complex data usually need to stay on Lovable or move to a code-based platform.</p>"
+      },
+      {
+        "q": "Can you preserve existing forms and integrations?",
+        "a": "<p>Usually. We list every form, script and connected service before work begins, then keep, reconnect or replace each one. If the site uses Lovable's built-in backend, its data, files, sign-in settings and secrets need a separate migration plan.</p>"
+      },
+      {
+        "q": "How much does a Lovable website redesign cost?",
+        "a": "<p>Our business website design projects typically start from $3,000. The price depends on the number of pages, integrations, content and whether you change platforms. Smaller optimization work is quoted separately. You approve a written scope and price before we begin.</p>"
+      },
+      {
+        "q": "How long does the redesign take?",
+        "a": "<p>Most of our business websites take 6 to 10 weeks from kickoff to launch, and most Framer projects take 2 to 4 weeks from approved scope. Focused fixes can be shorter. Your timeline depends on page count, content readiness and feedback.</p>"
+      },
+      {
+        "q": "Should I keep Lovable or rebuild on another platform?",
+        "a": "<p>Keep Lovable if the site works and your team is comfortable updating it. Consider moving if you need visual editing, a larger CMS or full control of code and hosting. The review gives you a recommendation based on your site, not a default answer.</p>"
+      },
+      {
+        "q": "Will a website migration affect my Google rankings?",
+        "a": "<p>It can. Rankings may fluctuate after any migration, and nobody can guarantee positions. We reduce the risk by keeping URLs where possible, redirecting those that change, carrying over useful content and metadata, and checking Search Console after launch.</p>"
+      }
+    ]
+  },
+  "cta": null,
+  "formSubject": "Lovable website review request"
+}

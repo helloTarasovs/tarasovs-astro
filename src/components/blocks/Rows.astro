@@ -1,0 +1,35 @@
+---
+// Editorial list: title on the left, text (plus optional deliverables and link) on the right, hairlines between rows.
+// Titles are <h3> under the section <h2>.
+import type { Row } from '../../lib/service-page';
+interface Props { items: Row[]; reveal?: boolean }
+const { items, reveal = false } = Astro.props;
+---
+<ul class="rows">
+  {items.map((r) => (
+    <li class:list={['row', { reveal }]}>
+      <h3 set:html={r.title} />
+      <div class="row-main">
+        <div class="row-body" set:html={r.html} />
+        {r.list && r.list.length > 0 && <ul class="row-list">{r.list.map((x) => <li set:html={x} />)}</ul>}
+        {r.link && <p><a class="row-link" href={r.link.href}>{r.link.label}<span aria-hidden="true"> →</span></a></p>}
+      </div>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .rows { padding: 0; list-style: none; border-bottom: 1px solid var(--color-border); }
+  .row { display: grid; gap: var(--space-3); padding-block: var(--space-5); border-top: 1px solid var(--color-border); }
+  .row h3 { font-size: var(--text-h4); font-weight: 600; }
+  .row-main { display: grid; gap: var(--space-4); }
+  .row-body { color: var(--color-text-muted); }
+  .row-body :global(* + *) { margin-top: 0.75em; }
+  .row-list { display: grid; gap: var(--space-2) var(--space-6); padding: 0; list-style: none; font-size: var(--text-sm); }
+  .row-list li { position: relative; padding-left: 1.25em; }
+  .row-list li::before { content: ''; position: absolute; left: 0; top: 0.8em; width: 0.6em; height: 1px; background: var(--color-link); }
+  .row-link { display: inline-flex; align-items: center; min-height: 24px; gap: 0.35em; font-weight: 600; font-size: var(--text-sm); text-decoration: none; }
+  .row-link:hover { text-decoration: underline; }
+  @media (min-width: 40em) { .row-list { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 64em) { .row { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-7); padding-block: var(--space-6); } }
+</style>

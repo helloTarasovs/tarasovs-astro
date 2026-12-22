@@ -1,0 +1,344 @@
+{
+  "url": "/services/lovable-website-audit/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "Professional Lovable Website Audit",
+    "crumb": "Lovable Website Audit",
+    "lead": "<p><strong>Know what needs fixing before spending money on another rebuild.</strong> We review your Lovable website as designers, engineers and SEO specialists, and give you a clear order of work.</p><p>The standard audit covers up to 10 pages and three critical user journeys. The report is yours to use with any team.</p>",
+    "actions": [
+      {
+        "label": "Request a Website Audit",
+        "href": "#request-audit"
+      },
+      {
+        "label": "See a Sample Report",
+        "href": "#sample-report"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/lovable-website-audit-review.webp",
+      "srcset": "/wp-content/uploads/2026/12/lovable-website-audit-review-800w.webp 800w, /wp-content/uploads/2026/12/lovable-website-audit-review-1200w.webp 1200w, /wp-content/uploads/2026/12/lovable-website-audit-review.webp 1672w",
+      "alt": "Monitor showing a website beside a review checklist with one flagged item, and a printed page with areas marked in red",
+      "width": 1672,
+      "height": 941,
+      "caption": "Illustration: a page review with checked and flagged items. See the sample report below for real findings.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "who-needs-it",
+      "title": "Who needs a Lovable website audit",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Businesses with a live Lovable website",
+              "html": "<p>The site is online and brings some visits, but you cannot tell what limits inquiries.</p>"
+            },
+            {
+              "title": "Founders preparing for launch",
+              "html": "<p>You want an outside check before you send customers, investors or paid traffic to the site.</p>"
+            },
+            {
+              "title": "Teams considering a redesign or migration",
+              "html": "<p>You have heard conflicting advice and need evidence before you approve a larger budget.</p>"
+            },
+            {
+              "title": "Websites with weak speed or search visibility",
+              "html": "<p>You see the symptoms in PageSpeed Insights or Search Console and need the causes in order.</p>"
+            },
+            {
+              "title": "Businesses concerned about maintenance",
+              "html": "<p>Each prompt seems to affect something else, or only one person knows how the site works.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-we-review",
+      "title": "What we review",
+      "intro": "<p>Nine areas, one set of priorities. We look at how the problems affect each other, not only at separate scores.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Visual design and brand consistency",
+              "html": "<p>Hierarchy, typography, color, imagery, and whether the site looks like one company.</p>"
+            },
+            {
+              "title": "User experience",
+              "html": "<p>Navigation, page order, clarity of copy, and points where visitors have to guess.</p>"
+            },
+            {
+              "title": "Conversion paths",
+              "html": "<p>Three agreed journeys, such as home page to inquiry, tested from first screen to confirmation.</p>"
+            },
+            {
+              "title": "Mobile responsiveness",
+              "html": "<p>Layout, tap targets, menus, forms and readability on common screen sizes.</p>"
+            },
+            {
+              "title": "Technical SEO",
+              "html": "<p>Indexability, metadata, headings, canonicals, sitemap, structured data and rendered content.</p>"
+            },
+            {
+              "title": "Accessibility fundamentals",
+              "html": "<p>Contrast, keyboard use, labels, focus states and alternative text. This is not a formal conformance certificate.</p>"
+            },
+            {
+              "title": "Website performance",
+              "html": "<p>Core Web Vitals, media weight, fonts and third-party scripts on representative pages.</p>"
+            },
+            {
+              "title": "Maintainability",
+              "html": "<p>Visible signs of duplication and inconsistency. With project access, we also review components and code structure.</p>"
+            },
+            {
+              "title": "Existing integrations",
+              "html": "<p>Forms, analytics, booking and email tools: whether they load, submit and report errors.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-you-receive",
+      "title": "What you receive",
+      "intro": "<p>A written report that a business owner can read and a developer can act on.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "<strong>Prioritized findings:</strong> what to fix now, next and later",
+            "<strong>Evidence:</strong> screenshots, URLs and test results",
+            "<strong>Business impact:</strong> why each issue matters",
+            "<strong>Recommended fixes:</strong> specific steps, not general advice",
+            "<strong>A direction:</strong> keep, redesign or migrate, with reasons",
+            "<strong>Estimated scope:</strong> the likely size of the implementation work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methodology",
+      "title": "How we assess your website",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Automated checks find patterns",
+              "html": "<p>Tools such as Lighthouse and crawlers measure speed, missing tags, broken links and some accessibility errors. They are quick and repeatable, but they cannot judge whether an offer is clear or a design earns trust. A good score can sit on a page that does not sell.</p>"
+            },
+            {
+              "title": "Expert review explains them",
+              "html": "<p>Yurii Tarasov goes through the pages and journeys manually, on desktop and mobile. We confirm tool results, discard false alarms and connect each finding to what a visitor is trying to do.</p>"
+            },
+            {
+              "title": "Public review or internal assessment",
+              "html": "<p>The standard audit uses only what any visitor can see. A review of code, database settings or connected accounts needs your written approval and suitable access, and is scoped separately.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-report",
+      "title": "Sample audit report",
+      "intro": "<p>This is a shortened sample based on our own website, tarasovs.me, when it ran on WordPress. It is not a Lovable client project. The measurements are real, and a client report uses the same format.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Sample audit findings for the former WordPress version of tarasovs.me",
+          "head": [
+            "Finding",
+            "Priority",
+            "Evidence",
+            "Business impact",
+            "Recommended fix"
+          ],
+          "rows": [
+            [
+              "Main content appears late on phones",
+              "High",
+              "Home page LCP of 17.6 s in a mobile Lighthouse test, October 1, 2026",
+              "Visitors may leave before they see the offer",
+              "Remove render-blocking theme files and prioritize the main content"
+            ],
+            [
+              "Pages are too heavy",
+              "High",
+              "3,130 KB on the mobile home page, including images 1,920 px wide in small cards",
+              "Slower visits and wasted mobile data",
+              "Serve images at their display size"
+            ],
+            [
+              "Sitemap is incomplete",
+              "High",
+              "Three search-active articles were missing, and the portfolio sitemap returned a 404",
+              "Important pages are harder to discover",
+              "Generate one sitemap from the final page list"
+            ],
+            [
+              "Icon fonts load for a few icons",
+              "Medium",
+              "Three font files, about 390 KB in total",
+              "Extra delay on every page",
+              "Replace them with inline SVG icons"
+            ],
+            [
+              "Links have vague text",
+              "Low",
+              "Six links with unclear anchor text on a tested article",
+              "Less context for readers and search engines",
+              "Name the destination in each link"
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p><strong>What happened next:</strong> we rebuilt the site in Astro. The same home page test went from a performance score of 57 to 99 on mobile. The method and its limits are described in our <a href=\"/wordpress-to-astro-migration-pagespeed/\">Astro migration case study</a>. For your site, the right answer may be a much smaller fix.</p>"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What the audit covers",
+      "intro": "<p>The standard scope fits most business websites. You approve the scope, price and delivery date before we start.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Included in the standard audit",
+              "html": "<p>A public review of one marketing website.</p>",
+              "list": [
+                "Up to 10 pages, chosen with you",
+                "Three critical user journeys",
+                "Desktop and mobile review",
+                "One written report with priorities"
+              ]
+            },
+            {
+              "title": "Quoted separately",
+              "html": "<p>Larger or deeper reviews are possible, with a separate quote.</p>",
+              "list": [
+                "More than 10 pages or several languages",
+                "Web applications and signed-in areas",
+                "Code, database and backend review",
+                "Implementation of the fixes"
+              ]
+            },
+            {
+              "title": "Not included",
+              "html": "<p>The audit is not a penetration test, a security certification, a legal compliance opinion or a formal accessibility certificate. If we notice an obvious risk, we will tell you and suggest the right specialist.</p>"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Request a Website Audit",
+              "href": "#request-audit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after-the-audit",
+      "title": "What happens after the audit",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<p>You decide. Use the report with your own team, give it to another developer or work through the fixes in Lovable yourself. There is no obligation to hire us.</p><p>If you want us to do the work, we turn the relevant findings into a fixed scope. That could be <a href=\"/services/lovable-seo/\">SEO work on the current site</a>, a <a href=\"/services/lovable-website-redesign/\">Lovable website redesign</a> or a <a href=\"/services/lovable-to-framer/\">migration to Framer</a>. For new interface work, see our <a href=\"/services/ui-ux-design/\">UI/UX design services</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "request-audit",
+      "title": "Request your Lovable website audit",
+      "intro": "<p>Send your website URL and the three things visitors should be able to do there. We will confirm the pages, price and delivery date by email before anything starts.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Lovable website audit request",
+            "submitLabel": "Request a Website Audit",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website address, for example yoursite.lovable.app"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "What are you deciding?",
+              "options": [
+                "What to fix first",
+                "Redesign or migrate",
+                "Ready to launch?"
+              ]
+            },
+            "messageLabel": "Which journeys matter most?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: request a quote, book a call, start a trial",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Lovable website audit FAQ",
+    "items": [
+      {
+        "q": "What is included in a Lovable website audit?",
+        "a": "<p>The standard audit covers up to 10 pages and three user journeys across design, UX, mobile, conversion, technical SEO, accessibility basics, performance and visible integrations. You receive a written report with evidence, priorities and recommended fixes.</p>"
+      },
+      {
+        "q": "Do you need access to my Lovable account?",
+        "a": "<p>Not for the standard audit. We never need your password. If you want an internal review, you can invite us to the project with the lowest suitable role. Lovable offers view-only access on paid plans.</p>"
+      },
+      {
+        "q": "Can you audit a public website?",
+        "a": "<p>Yes. A published URL is enough to review design, journeys, mobile layout, search basics and performance. We cannot confirm hidden code quality, database rules or private settings from the outside, and the report says so.</p>"
+      },
+      {
+        "q": "How long does the audit take?",
+        "a": "<p>It depends on the number of pages and journeys, and on whether you need an internal review. We confirm a delivery date with the price before you commit.</p>"
+      },
+      {
+        "q": "Will you fix the issues you find?",
+        "a": "<p>We can, as a separate project. The audit price covers the assessment only. Findings are written so that your own developer or another agency can use them.</p>"
+      },
+      {
+        "q": "Does the audit include security testing?",
+        "a": "<p>No. It does not include penetration testing or security certification. Lovable has <a href=\"https://docs.lovable.dev/features/security\">built-in security checks</a>, but states that they cannot replace a full security review. Applications with personal or payment data should have one from a specialist.</p>"
+      },
+      {
+        "q": "Is a migration always necessary?",
+        "a": "<p>No. Many issues in design, content, SEO and speed can be fixed on Lovable. We recommend migration only when the evidence points to a platform limit that affects your business.</p>"
+      }
+    ]
+  },
+  "cta": null
+}

@@ -5,6 +5,7 @@ import Cards from './Cards.astro';
 import CaseStudies from './CaseStudies.astro';
 import LeadMagnet from '../LeadMagnet.astro';
 import { LEAD_INLINE, type LeadOfferName } from '../../lib/lead-magnets';
+import Rows from './Rows.astro';
 import Steps from './Steps.astro';
 import Stats from './Stats.astro';
 import Pricing from './Pricing.astro';
@@ -22,16 +23,18 @@ const { blocks, formSubject, reveal = false } = Astro.props;
     {b.type === 'cards' && <Cards items={b.items} columns={b.columns} reveal={reveal} />}
     {b.type === 'cases' && <CaseStudies items={b.items} reveal={reveal} />}
     {b.type === 'leadMagnet' && <LeadMagnet variant="inline" {...((b.offer ? LEAD_INLINE[b.offer as LeadOfferName] : b.props) as any)} />}
-    {b.type === 'steps' && <Steps items={b.items} reveal={reveal} />}
+    {b.type === 'rows' && <Rows items={b.items} reveal={reveal} />}
+    {b.type === 'steps' && <Steps items={b.items} columns={b.columns} reveal={reveal} />}
     {b.type === 'stats' && <Stats items={b.items} reveal={reveal} />}
     {b.type === 'pricing' && <Pricing plans={b.plans} reveal={reveal} />}
-    {b.type === 'table' && <Table caption={b.caption} head={b.head} rows={b.rows} highlight={b.highlight} reveal={reveal} />}
+    {b.type === 'table' && <Table caption={b.caption} head={b.head} rows={b.rows} highlight={b.highlight} stack={b.stack} reveal={reveal} />}
     {b.type === 'checklist' && <Checklist items={b.items} reveal={reveal} />}
     {b.type === 'projects' && <Projects items={b.items} reveal={reveal} />}
     {b.type === 'tags' && <ul class="tags">{b.items.map((t) => <li>{t}</li>)}</ul>}
     {b.type === 'image' && (
-      <img class:list={['image', { reveal }]} src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
+      <img class:list={['image', { reveal }]} src={b.src} srcset={b.srcset} sizes={b.srcset ? '(min-width: 1270px) 1206px, 92vw' : undefined} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
     )}
+    {b.type === 'image' && b.caption && <p class="image-caption">{b.caption}</p>}
     {b.type === 'actions' && (
       <p class="actions">
         {b.items.map((a, i) => <a class:list={['button', { 'button--ghost': i > 0 }]} href={a.href}>{a.label}</a>)}
@@ -60,6 +63,7 @@ const { blocks, formSubject, reveal = false } = Astro.props;
   .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
   .tags li { padding: 0.25rem 0.75rem; border-radius: var(--radius-pill); background: var(--color-surface-2); font-size: var(--text-xs); }
   .image { width: 100%; border-radius: var(--radius-lg); }
+  .image-caption { margin-top: var(--space-3); color: var(--color-text-muted); font-size: var(--text-xs); }
   .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
   .callout {
     padding: var(--space-6) var(--space-5);

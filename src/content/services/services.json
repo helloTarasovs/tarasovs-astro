@@ -46,7 +46,7 @@
             },
             {
               "title": "Website Development",
-              "html": "<p>We build on the platform that fits your goals – Framer, Webflow, or WordPress. Every site ships with clean semantic code, Core Web Vitals optimization, GEO-ready content structure, and schema markup included by default. No template shortcuts.</p><p class=\"best-for\"><strong>Best for:</strong> businesses that need a fast, technically sound website without the cost of fully custom development.</p>",
+              "html": "<p>We build on the platform that fits your goals – Framer, Webflow, WordPress, Astro, or Next.js. Every site ships with clean semantic code, Core Web Vitals optimization, GEO-ready content structure, and schema markup included by default. No template shortcuts.</p><p class=\"best-for\"><strong>Best for:</strong> businesses that need a fast, technically sound website without the cost of fully custom development.</p>",
               "link": {
                 "label": "Get started",
                 "href": "/services/website-development/"
@@ -66,6 +66,38 @@
               "link": {
                 "label": "Get started",
                 "href": "/services/framer-speed-optimization/"
+              }
+            },
+            {
+              "title": "Lovable Website Redesign",
+              "html": "<p>Redesign, technical SEO, integration fixes and migration for websites built with Lovable. We improve the site where it is, or move it to Framer, Webflow, Astro or Next.js when that suits the business better.<br><br><strong>Best for:</strong> founders and small teams whose Lovable website works but does not yet look or perform like an established business.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/lovable-website-redesign/"
+              }
+            },
+            {
+              "title": "Lovable Website Audit",
+              "html": "<p>An independent review of design, UX, SEO, performance and integrations, with prioritized findings and a recommended direction.<br><br><strong>Best for:</strong> owners who want evidence before they pay for a redesign or a migration.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/lovable-website-audit/"
+              }
+            },
+            {
+              "title": "Lovable SEO",
+              "html": "<p>Indexation diagnostics, technical fixes, structured data and search-focused content for websites that stay on Lovable.<br><br><strong>Best for:</strong> businesses whose Lovable website is live but hard to find on Google.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/lovable-seo/"
+              }
+            },
+            {
+              "title": "Lovable to Framer Migration",
+              "html": "<p>A designed rebuild of your marketing site in Framer, with an editable CMS, SEO migration planning and team handover.<br><br><strong>Best for:</strong> companies that have outgrown an AI-generated site and want to edit pages themselves.</p>",
+              "link": {
+                "label": "Get started",
+                "href": "/services/lovable-to-framer/"
               }
             },
             {
@@ -132,7 +164,7 @@
       },
       {
         "q": "Which platform do you build websites on?",
-        "a": "<p>We build on Framer, Webflow, and WordPress – and recommend the platform based on your project needs, not our preferences. Framer is our choice for design-heavy marketing sites and agency portfolios. Webflow suits content-heavy sites with complex CMS needs. WordPress is best for large-scale sites, blogs, and e-commerce with WooCommerce.</p>"
+        "a": "<p>We build on Framer, Webflow, WordPress, Astro, and Next.js – and recommend the platform based on your project needs, not our preferences. Framer is our choice for design-heavy marketing sites and agency portfolios. Webflow suits content-heavy sites with complex CMS needs. WordPress is best for large-scale sites, blogs, and e-commerce with WooCommerce. Astro and Next.js suit projects that need full control of the code and hosting.</p>"
       },
       {
         "q": "How do I get started with Tarasovs?",

@@ -1,0 +1,336 @@
+{
+  "url": "/services/lovable-seo/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "Lovable SEO Services",
+    "crumb": "Lovable SEO",
+    "lead": "<p><strong>Make your Lovable website easier to discover.</strong> We find out what stops your pages from being indexed, understood or chosen in search, then fix it in the site you already have.</p><p>The work is led by Yurii Tarasov and measured in Google Search Console: indexed pages, impressions, clicks and the queries behind them.</p>",
+    "actions": [
+      {
+        "label": "Request an SEO Review",
+        "href": "#seo-review"
+      },
+      {
+        "label": "See SEO results",
+        "href": "#results"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/lovable-seo-structure.webp",
+      "srcset": "/wp-content/uploads/2026/12/lovable-seo-structure-800w.webp 800w, /wp-content/uploads/2026/12/lovable-seo-structure-1200w.webp 1200w, /wp-content/uploads/2026/12/lovable-seo-structure.webp 1672w",
+      "alt": "Monitor showing a website next to its page hierarchy and semantic HTML, with a laptop showing a line chart",
+      "width": 1672,
+      "height": 941,
+      "caption": "Illustration: search work covers the visible page, its structure and its code. The chart is decorative and does not show client results.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "why-not-ranking",
+      "title": "Why your Lovable website may not be ranking",
+      "intro": "<p>Low visibility has several possible causes, and each needs a different fix. These are the ones we check first.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Google cannot index the site",
+              "html": "<p>Lovable's documentation says that only publicly published apps can appear in search. Projects with restricted access and branded workspace addresses never do. A leftover noindex tag has the same effect.</p>"
+            },
+            {
+              "title": "Pages compete or point to the wrong address",
+              "html": "<p>Canonical tags that all point to the home page tell Google to ignore the rest. Duplicate titles make separate services look like one page.</p>"
+            },
+            {
+              "title": "Crawlers and visitors see different content",
+              "html": "<p>Newer Lovable projects render pages on the server. Older React and Vite projects serve a pre-rendered version to verified crawlers. We compare what each one receives instead of assuming that rendering is the problem.</p>"
+            },
+            {
+              "title": "The site has too few useful pages",
+              "html": "<p>One long home page cannot answer every search. If each service, industry or location matters to buyers, it usually needs its own page with specific content.</p>"
+            },
+            {
+              "title": "Important pages are hard to reach",
+              "html": "<p>Pages that no menu, section or article links to are found late and look unimportant. Buttons that work only through scripts can hide the route completely.</p>"
+            },
+            {
+              "title": "Slow pages waste the visits you earn",
+              "html": "<p>Large hero media and unused scripts delay the main content. Google uses Core Web Vitals in ranking, although relevance still matters more.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical-seo",
+      "title": "Technical SEO for Lovable websites",
+      "intro": "<p>We start with evidence from your live site and Search Console, then make the changes that evidence supports.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Search Console diagnostics",
+              "html": "<p>We verify the property if needed, read the indexing reports and separate real problems from normal exclusions.</p>"
+            },
+            {
+              "title": "Crawlability and indexation",
+              "html": "<p>We test status codes, internal paths, noindex rules and unknown URLs. Older Lovable projects return a normal 200 response for pages that do not exist, so we check for false pages in the index.</p>"
+            },
+            {
+              "title": "Rendering verification",
+              "html": "<p>We compare the initial HTML, the rendered page and the version served to search crawlers, including titles, main copy and links.</p>"
+            },
+            {
+              "title": "Sitemap, robots.txt and canonicals",
+              "html": "<p>Lovable creates robots.txt with each new project but not always a sitemap. We make sure all three agree on the same final URLs.</p>"
+            },
+            {
+              "title": "Structured data",
+              "html": "<p>We add markup that matches visible content, such as Organization, Service, Article or Breadcrumb, and validate it.</p>"
+            },
+            {
+              "title": "Core Web Vitals",
+              "html": "<p>We combine PageSpeed Insights with Lovable's own visitor data, where traffic is sufficient, and fix images, fonts and scripts in order of effect.</p>"
+            },
+            {
+              "title": "Internal linking",
+              "html": "<p>We connect related services, articles and case studies with descriptive links, so visitors and crawlers can see what matters.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "content-strategy",
+      "title": "Content and search strategy",
+      "intro": "<p>Technical fixes make pages eligible to appear. Content decides which searches they deserve to appear for.</p>",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<p><strong>Keyword mapping.</strong> We group searches by intent and give each group one page, so your pages do not compete with each other. Volumes come from real tools and are shared with their source and date.</p><p><strong>Commercial landing pages.</strong> We plan pages for the services you sell, with scope, proof, answers to buying questions and one clear next step.</p><p><strong>Content gaps and competitors.</strong> We review the pages that already rank, note what they answer and where they are thin, then decide where your own experience adds something new.</p>"
+        }
+      ]
+    },
+    {
+      "id": "ai-search",
+      "title": "AI search optimization for Lovable websites",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<p>Assistants such as ChatGPT and Perplexity, and Google's AI features, can only use content they can reach and interpret. Clear headings, direct answers, named authors, current facts and support from other trusted sites all help. None of this guarantees a citation.</p><p>Lovable gives you a useful base here. Its documentation says that clients asking for Markdown receive a Markdown version of a page, and that an llms.txt file is not required. We concentrate on what the page says and who stands behind it. For a wider program, see our <a href=\"/services/geo-ai-search-optimization/\">AI search optimization service</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "optimize-or-migrate",
+      "title": "Optimize Lovable or migrate?",
+      "intro": "<p>Poor rankings alone are not a reason to change platforms. We first ask whether the obstacle can be removed where the site is.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Signs that a Lovable website should be optimized or migrated",
+          "head": [
+            "Question",
+            "Optimize on Lovable when",
+            "Consider migration when"
+          ],
+          "rows": [
+            [
+              "Can crawlers read the pages?",
+              "Content and links are present in the served HTML, or an upgrade to Lovable's newer stack solves it.",
+              "Tests show a rendering or routing limit that cannot be fixed in the project."
+            ],
+            [
+              "Can you control URLs?",
+              "Current addresses are sound and few need to change.",
+              "You need many page-level redirects or a new URL structure that the current setup does not support."
+            ],
+            [
+              "Who publishes content?",
+              "Updates are occasional and prompting works for your team.",
+              "Editors publish often and need a visual CMS with their own workflow."
+            ],
+            [
+              "Where is the gap?",
+              "Weak copy, titles, links or authority. A move would carry these problems along.",
+              "Technical control and publishing are the main limits, not the content."
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p>If editing and design are the real limits, compare the options in our <a href=\"/services/lovable-to-framer/\">Lovable to Framer migration service</a>. If the whole site feels generic, start with <a href=\"/services/lovable-website-redesign/\">Lovable website redesign</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "deliverables",
+      "title": "What you receive",
+      "intro": "<p>The scope is agreed before work begins. A typical project includes:</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "An indexation report with the affected URLs and causes",
+            "A prioritized fix list with effort and expected effect",
+            "Technical fixes implemented in your Lovable project",
+            "A keyword map with one main intent per page",
+            "Rewritten titles, descriptions and headings for agreed pages",
+            "Briefs or copy for new commercial pages",
+            "Structured data, sitemap and canonical corrections",
+            "A Search Console baseline and a follow-up comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "How Lovable SEO optimization works",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Diagnose",
+              "html": "<p>We review the live site, Search Console, analytics and your main competitors.</p>"
+            },
+            {
+              "title": "Prioritize",
+              "html": "<p>We rank findings by business value, effort and risk, and agree on the scope.</p>"
+            },
+            {
+              "title": "Implement",
+              "html": "<p>We make the fixes in Lovable or give your team precise instructions.</p>"
+            },
+            {
+              "title": "Validate",
+              "html": "<p>We recrawl the pages, test the markup and request indexing where useful.</p>"
+            },
+            {
+              "title": "Monitor",
+              "html": "<p>We compare results with the baseline and adjust the next priorities.</p>"
+            }
+          ],
+          "columns": 5
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "SEO results from our projects",
+      "intro": "<p>These projects were built on WordPress, not Lovable. They show how we diagnose indexation and performance problems and how we report results.</p><p><strong>Verdi Cannabis:</strong> the product menu sat in an iframe that Google could not index as separate pages. We moved it to indexable URLs and kept the existing structure.</p>",
+      "blocks": [
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "+64%",
+              "label": "organic clicks from Google"
+            },
+            {
+              "value": "4x",
+              "label": "Google Search impressions"
+            },
+            {
+              "value": "~900",
+              "label": "product pages indexed in Google"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p><em>Source: Google Search Console, third month after the February 2026 migration compared with the 90 days before it.</em> Read the <a href=\"/verdi-cannabis-dutchie-pro-case-study/\">full Verdi Cannabis SEO case study</a>.</p><p><strong>Yakovchuk Iris:</strong> after image and script optimization, the shop's home page scored 94 on mobile and 99 on desktop in PageSpeed Insights on December 13, 2026. These are single lab tests. See the <a href=\"/woocommerce-performance-case-study/\">WooCommerce performance case study</a>.</p>"
+        },
+        {
+          "type": "projects",
+          "items": [
+            "/project/verdi-cannabis/",
+            "/project/yakovchuk-iris/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seo-review",
+      "title": "Request an SEO review of your Lovable website",
+      "intro": "<p>Send your URL and tell us which searches or pages matter most. We will reply by email with the next step and any questions about access to Search Console.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Lovable SEO review request",
+            "submitLabel": "Request an SEO Review",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website address, for example yoursite.lovable.app"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "What is the main problem?",
+              "options": [
+                "Not indexed",
+                "Low rankings",
+                "Not sure"
+              ]
+            },
+            "messageLabel": "What should people find you for?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: your main services, target cities or a page that is missing from Google",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Lovable SEO FAQ",
+    "items": [
+      {
+        "q": "Is Lovable good for SEO?",
+        "a": "<p>It can be. Lovable supports page metadata, renders newer projects on the server and includes <a href=\"https://docs.lovable.dev/features/seo\">an SEO review with Search Console integration</a>. The result still depends on your content, structure and setup, which need a deliberate plan.</p>"
+      },
+      {
+        "q": "Can Lovable websites rank on Google?",
+        "a": "<p>Yes, if the site is public, indexable and useful for the search. The platform does not guarantee or prevent rankings. Competition, content quality, links and your site's history all play a part.</p>"
+      },
+      {
+        "q": "Why is my Lovable website not indexed?",
+        "a": "<p>Common causes are restricted access, a workspace address, a noindex tag, incorrect canonicals, no links to the page or thin content. The site may also be new: Lovable notes that new pages can take days, and sometimes longer. Search Console usually shows which case applies.</p>"
+      },
+      {
+        "q": "Can you optimize Lovable without migrating?",
+        "a": "<p>Yes, that is our default. Metadata, content, internal links, structured data, images and scripts can be improved in your current project. We suggest a move only when testing shows a limit that affects your goals.</p>"
+      },
+      {
+        "q": "How do you improve Lovable website performance?",
+        "a": "<p>We measure key pages first, then resize and compress media, prioritize the main image, reduce font files, remove unused scripts and simplify heavy effects. We test forms and navigation again after each group of changes.</p>"
+      },
+      {
+        "q": "Can you optimize a Lovable website for AI search?",
+        "a": "<p>Yes. We improve crawl access, page structure, factual clarity and evidence of expertise, and we can track how assistants mention your brand. No agency can promise that a particular assistant will cite you.</p>"
+      },
+      {
+        "q": "How much does Lovable SEO cost?",
+        "a": "<p>One-time technical work is quoted after we see the site. Our ongoing <a href=\"/services/seo-services/\">SEO services</a> start at $1,200 per month, billed yearly. If you want a diagnosis first, start with a <a href=\"/services/lovable-website-audit/\">Lovable website audit</a>.</p>"
+      }
+    ]
+  },
+  "cta": null
+}

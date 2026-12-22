@@ -118,6 +118,12 @@ const headerCta = data.headerCta ?? (formSec ? `#${sectionIds.get(formSec)}` : u
             </p>
           )}
         </div>
+        {data.hero.figure && (
+          <figure class:list={['hero-figure', { 'is-natural': data.hero.figure.natural }]}>
+            <img src={data.hero.figure.src} srcset={data.hero.figure.srcset} sizes={data.hero.figure.srcset ? '(min-width: 1270px) 1206px, 92vw' : undefined} alt={data.hero.figure.alt} width={data.hero.figure.width} height={data.hero.figure.height} fetchpriority="high" decoding="async" />
+            <figcaption set:html={data.hero.figure.caption} />
+          </figure>
+        )}
         {center && data.hero.chips && data.hero.chips.length > 0 && (
           <div class="hero-marquee"><Marquee words={data.hero.chips} variant="plain" speed={40} /></div>
         )}
@@ -220,6 +226,12 @@ const headerCta = data.headerCta ?? (formSec ? `#${sectionIds.get(formSec)}` : u
   .hero-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-5); padding: 0; list-style: none; }
   .hero-chips li { padding: 0.3rem 0.8rem; border: 1px solid var(--color-border); border-radius: var(--radius-pill); font-size: var(--text-xs); color: var(--color-text-muted); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+
+  .hero-figure { margin: var(--space-7) 0 0; }
+  .hero-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: var(--radius-lg); }
+  .hero-figure.is-natural img { aspect-ratio: auto; }
+  .hero-figure figcaption { margin-top: var(--space-3); color: var(--color-text-muted); font-size: var(--text-xs); }
+  @media (min-width: 48em) { .hero-figure img { aspect-ratio: 2 / 1; } }
 
   /* Social-proof row under the hero buttons: one row with a divider on desktop, stacked on phones */
   .hero-proof { display: flex; flex-direction: column; max-width: 22rem; margin: var(--space-6) auto 0; padding: 0; list-style: none; text-align: left; }

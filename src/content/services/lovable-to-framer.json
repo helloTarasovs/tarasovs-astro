@@ -1,0 +1,321 @@
+{
+  "url": "/services/lovable-to-framer/",
+  "formLast": true,
+  "dateModified": "2026-12-22",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/services/"
+    }
+  ],
+  "hero": {
+    "title": "Lovable to Framer Website Migration",
+    "crumb": "Lovable to Framer",
+    "lead": "<p><strong>Turn your Lovable prototype into a professional Framer website.</strong> Lovable helped you test the idea. We rebuild the marketing site in Framer with a considered design, an editable CMS and a plan for your existing search traffic.</p><p>The work is led by Yurii Tarasov, a <a href=\"https://www.framer.com/@yurii-tarasov/\">Framer Expert</a> with 15+ years in web design and development.</p>",
+    "actions": [
+      {
+        "label": "Get a Migration Estimate",
+        "href": "#migration-estimate"
+      },
+      {
+        "label": "See Framer Projects",
+        "href": "#framer-projects"
+      }
+    ],
+    "figure": {
+      "src": "/wp-content/uploads/2026/12/lovable-to-framer-migration.webp",
+      "srcset": "/wp-content/uploads/2026/12/lovable-to-framer-migration-800w.webp 800w, /wp-content/uploads/2026/12/lovable-to-framer-migration-1200w.webp 1200w, /wp-content/uploads/2026/12/lovable-to-framer-migration.webp 1672w",
+      "alt": "The same architecture website shown as React code on one monitor and in a visual website editor on another",
+      "width": 1672,
+      "height": 941,
+      "caption": "Illustration: the same page in a code project and in a visual editor. It is not a screenshot of Lovable or Framer, or a client project.",
+      "natural": true
+    }
+  },
+  "sections": [
+    {
+      "id": "when-to-move",
+      "title": "When moving to Framer makes sense",
+      "intro": "<p>A move is worth the cost when it changes how your team works, not only how the site looks.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "You have reached the limit of prompted design",
+              "html": "<p>Small visual corrections take many prompts, and the result still feels approximate. In Framer, a designer sets spacing, type and layout directly on the canvas.</p>"
+            },
+            {
+              "title": "Your brand needs to stay consistent",
+              "html": "<p>Shared components, text styles and color styles keep new pages in line with the rest of the site, whoever builds them.</p>"
+            },
+            {
+              "title": "Marketing wants to work without a developer",
+              "html": "<p>Your team can edit copy, swap images and launch a campaign page in a visual editor, then publish when it is ready.</p>"
+            },
+            {
+              "title": "Content needs a proper CMS",
+              "html": "<p>Articles, case studies, team profiles and services become structured collections with one template and many entries.</p>"
+            },
+            {
+              "title": "Motion is part of the brand",
+              "html": "<p>Framer supports scroll effects, transitions and custom React components. Our <a href=\"/how-scroll-scrubbed-video-works-in-framer/\">breakdown of a scroll-controlled video component</a> shows how we build them with a reduced-motion fallback.</p>"
+            },
+            {
+              "title": "You are planning for the next few years",
+              "html": "<p>A documented component library and clear editing rules make routine updates more predictable than repeated regeneration.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Lovable vs Framer: an honest comparison",
+      "intro": "<p>The two tools solve different problems. Many companies have a good reason to use both.</p>",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Lovable and Framer compared for business websites",
+          "head": [
+            "Area",
+            "Lovable",
+            "Framer"
+          ],
+          "rows": [
+            [
+              "Design workflow",
+              "You describe changes in chat and review generated code. Fast for a first version.",
+              "You design on a visual canvas with components and breakpoints. Better for precise control."
+            ],
+            [
+              "Content management",
+              "Content can live in the code, a database or a connected external CMS.",
+              "A built-in CMS with collections and templates. Limits depend on the plan."
+            ],
+            [
+              "Custom functionality",
+              "Strong for app features: accounts, databases and server logic.",
+              "Strong for site features: React components, forms and embeds. Not a replacement for an application backend."
+            ],
+            [
+              "Maintenance",
+              "Someone reviews code changes and tests what each prompt affected.",
+              "Editors update pages visually. Custom components still need a developer."
+            ],
+            [
+              "Ownership and hosting",
+              "Code syncs to GitHub, and the front end can be hosted elsewhere.",
+              "The site stays on Framer's platform. Plan for its subscription and rules."
+            ],
+            [
+              "Best suited to",
+              "Prototypes, internal tools and web applications.",
+              "Marketing sites, portfolios, launches and content-led brand sites."
+            ]
+          ],
+          "stack": true
+        },
+        {
+          "type": "prose",
+          "html": "<p>If you mainly need better design and do not need a new editor, a <a href=\"/services/lovable-website-redesign/\">redesign inside Lovable</a> may cost less. If you are comparing visual builders, read <a href=\"/framer-vs-webflow-2026/\">Framer vs Webflow</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "what-we-migrate",
+      "title": "What we migrate",
+      "intro": "<p>There is no direct conversion of Lovable code into Framer layers. We rebuild the pages and transfer everything that still has value.</p>",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "title": "Marketing pages",
+              "html": "<p>Home, service, pricing, about, contact and landing pages, rebuilt as responsive Framer layouts with shared components.</p>"
+            },
+            {
+              "title": "Content and assets",
+              "html": "<p>Copy, images, video, icons and downloads, checked for quality and prepared at suitable sizes.</p>"
+            },
+            {
+              "title": "Metadata",
+              "html": "<p>Titles, descriptions, social images, canonical settings and relevant structured data for every page that moves.</p>"
+            },
+            {
+              "title": "CMS content",
+              "html": "<p>Articles, case studies or profiles mapped to collections, fields and page templates.</p>"
+            },
+            {
+              "title": "Supported forms and integrations",
+              "html": "<p>Contact forms, analytics, booking and newsletter tools, reconnected and tested with real submissions.</p>"
+            },
+            {
+              "title": "Domain configuration",
+              "html": "<p>DNS records, the primary domain and HTTPS, scheduled so email and other services keep working.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-stays",
+      "title": "What may need to stay separate",
+      "blocks": [
+        {
+          "type": "prose",
+          "html": "<p>Some Lovable projects are a website and an application in one. User accounts, databases, payments, custom server logic and private dashboards do not move to Framer with the pages.</p><p>The usual answer is to split them. The public site runs in Framer on your main domain, and the application stays on Lovable or moves to its own codebase, often on a subdomain such as app.yourcompany.com. We map the links, shared branding, sign-in route and analytics between the two before design begins.</p><p>If the application itself needs work, that is a separate scope under <a href=\"/services/website-development/\">website development</a>.</p>"
+        }
+      ]
+    },
+    {
+      "id": "seo-checklist",
+      "title": "SEO migration checklist",
+      "intro": "<p>Search traffic is usually lost through missed details. Every migration follows this list.</p>",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            "<strong>URL inventory:</strong> pages from the sitemap, Search Console and analytics",
+            "<strong>URL mapping:</strong> one destination for every page that matters",
+            "<strong>Redirects:</strong> set up wherever an address changes, on a Framer plan that supports them",
+            "<strong>Metadata:</strong> useful titles, descriptions and headings carried over",
+            "<strong>Staging validation:</strong> links, forms, mobile layouts and index settings tested before launch",
+            "<strong>Sitemap and canonicals:</strong> final URLs only, with no staging addresses",
+            "<strong>Post-launch monitoring:</strong> indexing, 404 errors, queries and clicks compared with the baseline"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>If the current site already struggles in search, find the cause before you move it. Our <a href=\"/services/lovable-seo/\">Lovable SEO services</a> cover that diagnosis.</p>"
+        }
+      ]
+    },
+    {
+      "id": "framer-projects",
+      "title": "Selected Framer projects",
+      "intro": "<p>These are Framer websites we designed and built. They were not migrated from Lovable.</p>",
+      "blocks": [
+        {
+          "type": "projects",
+          "items": [
+            "/project/kos-architecture-framer-website-development/",
+            "/project/elanostudio/"
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>See more of our approach on the <a href=\"/services/framer-development/\">Framer design and development</a> page.</p>"
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "The migration process",
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Review",
+              "html": "<p>We list pages, content, integrations and search data, and decide what moves.</p>"
+            },
+            {
+              "title": "Design",
+              "html": "<p>We set the visual direction and design key pages for desktop and mobile.</p>"
+            },
+            {
+              "title": "Development",
+              "html": "<p>We build components, CMS collections, forms and interactions in Framer.</p>"
+            },
+            {
+              "title": "Testing",
+              "html": "<p>We check content, devices, forms, metadata and redirects on staging.</p>"
+            },
+            {
+              "title": "Launch",
+              "html": "<p>We connect the domain, submit the sitemap and watch for errors.</p>"
+            },
+            {
+              "title": "Handover",
+              "html": "<p>We train your team and document the components and editing rules.</p>"
+            }
+          ],
+          "columns": 3
+        }
+      ]
+    },
+    {
+      "id": "migration-estimate",
+      "title": "Get an estimate for your Framer migration",
+      "intro": "<p>Share your Lovable website and tell us roughly how many pages it has. Mention any logins, databases or integrations, because they affect the scope most.</p>",
+      "blocks": [
+        {
+          "type": "form",
+          "props": {
+            "subject": "Lovable to Framer migration estimate",
+            "submitLabel": "Get a Migration Estimate",
+            "websiteFirst": true,
+            "website": {
+              "label": "Website URL",
+              "placeholder": "https://yourwebsite.com",
+              "title": "Enter your website address, for example yoursite.lovable.app"
+            },
+            "emailPlaceholder": "Where should we send our response?",
+            "nameOptional": true,
+            "topic": {
+              "legend": "Does the site include an application?",
+              "options": [
+                "Marketing site only",
+                "Site with logins or data",
+                "Not sure"
+              ]
+            },
+            "messageLabel": "What should the new site do better?",
+            "messageOptional": true,
+            "messagePlaceholder": "For example: easier editing, stronger design, a blog or more advanced motion",
+            "successText": "Thank you. We have received your website URL and will reply by email."
+          }
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Lovable to Framer migration FAQ",
+    "items": [
+      {
+        "q": "Can I transfer my Lovable website to Framer?",
+        "a": "<p>Yes, but it is a rebuild, not a file transfer. Your content, structure, metadata and images can move. The layouts are created again in Framer, which is also the moment to improve them.</p>"
+      },
+      {
+        "q": "Is there an automatic Lovable to Framer converter?",
+        "a": "<p>We found no official one-click importer from Lovable in Framer's documentation. AI tools can help move text and metadata, but layouts, responsive behavior, CMS structure and forms still need design decisions and testing.</p>"
+      },
+      {
+        "q": "Can you preserve my existing design?",
+        "a": "<p>Yes. We can recreate the current look closely or use it as a starting point. Some generated effects may be simplified when they hurt speed or usability. We agree on that before the build.</p>"
+      },
+      {
+        "q": "Will my SEO rankings be affected?",
+        "a": "<p>They may change for a time, as with any migration. Keeping useful URLs and content, redirecting changed pages and monitoring the launch reduces the risk. We do not guarantee that every position will stay the same.</p>"
+      },
+      {
+        "q": "Can my existing backend remain connected?",
+        "a": "<p>Often, yes. The application can stay on its own subdomain, and Framer pages can link to it or call a suitable API through a custom component. Sign-in and private data should remain in the application.</p>"
+      },
+      {
+        "q": "How long does migration take?",
+        "a": "<p>Most of our Framer projects take 2 to 4 weeks from approved scope. Larger CMS transfers, many redirects or a separate application add time. The estimate includes a schedule for your site.</p>"
+      },
+      {
+        "q": "How much does migration cost?",
+        "a": "<p>Our business website projects typically start from $3,000. Page count, design depth, CMS content and integrations set the final price, which you approve before work starts. If you are unsure about moving, begin with a <a href=\"/services/lovable-website-audit/\">website audit</a>.</p>"
+      }
+    ]
+  },
+  "cta": null
+}

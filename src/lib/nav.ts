@@ -21,6 +21,15 @@ export const MAIN_NAV: NavItem[] = [
           { label: 'Framer Speed Optimization', href: '/services/framer-speed-optimization/' },
         ],
       },
+      {
+        label: 'Lovable Website Redesign',
+        href: '/services/lovable-website-redesign/',
+        children: [
+          { label: 'Lovable Website Audit', href: '/services/lovable-website-audit/' },
+          { label: 'Lovable SEO', href: '/services/lovable-seo/' },
+          { label: 'Lovable to Framer Migration', href: '/services/lovable-to-framer/' },
+        ],
+      },
       { label: 'E-Commerce Website Design', href: '/services/e-commerce/' },
       { label: 'AI Video Production', href: '/services/ai-video-production/' },
       { label: 'SEO Services', href: '/services/seo-services/' },

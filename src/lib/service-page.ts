@@ -27,6 +27,13 @@ export interface Card {
   img?: Img;
 }
 
+export interface Row {
+  title: string; // inline HTML
+  html: string; // block HTML
+  list?: string[]; // deliverables, inline HTML each
+  link?: Action;
+}
+
 export interface CaseStudy {
   label: string; // small uppercase label
   title: string;
@@ -47,15 +54,16 @@ export type Block =
   | { type: 'cards'; items: Card[]; columns?: 2 | 3 | 4 }
   | { type: 'cases'; items: CaseStudy[] }
   | { type: 'leadMagnet'; offer?: string; props?: Record<string, unknown> } // inline LeadMagnet: a shared offer (lib/lead-magnets.ts) or its own props
-  | { type: 'steps'; items: Card[] }
+  | { type: 'rows'; items: Row[] } // editorial list with hairlines, no boxes
+  | { type: 'steps'; items: Card[]; columns?: 3 | 4 | 5 } // columns: desktop only, default up to 4
   | { type: 'stats'; items: { value: string; label: string }[] }
   | { type: 'pricing'; plans: Plan[] }
-  | { type: 'table'; caption?: string; head: string[]; rows: string[][]; highlight?: number }
+  | { type: 'table'; caption?: string; head: string[]; rows: string[][]; highlight?: number; stack?: boolean } // stack: rows become labelled blocks on phones
   | { type: 'checklist'; items: string[] }
   | { type: 'projects'; items: string[] } // /project/<slug>/ URLs
   | { type: 'actions'; items: Action[] }
   | { type: 'tags'; items: string[] }
-  | { type: 'image'; src: string; alt: string; width?: number; height?: number }
+  | { type: 'image'; src: string; srcset?: string; alt: string; width?: number; height?: number; caption?: string }
   | { type: 'callout'; eyebrow?: string; title: string; text?: string; action?: Action }
   | { type: 'form'; title?: string; props?: Record<string, unknown> }; // props: extra ContactForm props
 
@@ -94,6 +102,7 @@ export interface ServicePageData {
     eyebrow?: string; title: string; crumb?: string; chips?: string[]; byline?: string; badge?: string; lead?: string; actions?: Action[];
     // Compact social-proof row under the hero buttons: small thumbnail + name + label + result, linking to the live site
     proof?: { label: string; items: { name: string; label: string; highlight: string; href: string; img: Img }[] };
+    figure?: Img & { srcset?: string; caption: string; natural?: boolean }; // wide portfolio image under the hero text (caption: inline HTML; natural: keep the image ratio, no crop)
     leadAfterProof?: string; // block HTML shown right under the proof row (before the buttons)
   };
   sections: Section[];

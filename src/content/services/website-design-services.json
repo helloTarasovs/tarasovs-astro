@@ -203,6 +203,21 @@
           }
         }
       ]
+    },
+    {
+      "title": "Built your website with Lovable?",
+      "blocks": [
+        {
+          "type": "callout",
+          "eyebrow": "Lovable website redesign",
+          "title": "Turn your Lovable site into a professional business website",
+          "text": "Keep what works and replace the generic look. We redesign AI-built websites around your brand, on Lovable or on another platform.",
+          "action": {
+            "label": "Explore Lovable website redesign",
+            "href": "/services/lovable-website-redesign/"
+          }
+        }
+      ]
     }
   ],
   "faq": {

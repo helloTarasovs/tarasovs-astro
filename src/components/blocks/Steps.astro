@@ -1,10 +1,10 @@
 ---
 // Numbered process steps. Numbers are visual only (the <ol> carries the order).
 import type { Card } from '../../lib/service-page';
-interface Props { items: Card[]; reveal?: boolean }
-const { items, reveal = false } = Astro.props;
+interface Props { items: Card[]; columns?: 3 | 4 | 5; reveal?: boolean }
+const { items, columns, reveal = false } = Astro.props;
 ---
-<ol class="steps" style={`--n:${items.length}`}>
+<ol class="steps" style={`--n:${columns ?? Math.min(items.length, 4)}`}>
   {items.map((s, i) => (
     <li class:list={['step', { reveal }]}>
       <p class="step-top" aria-hidden="true">
@@ -50,6 +50,6 @@ const { items, reveal = false } = Astro.props;
   .step-body :global(* + *) { margin-top: 0.75em; }
   @media (min-width: 40em) { .steps { grid-template-columns: repeat(2, 1fr); } }
   @media (min-width: 64em) {
-    .steps { grid-template-columns: repeat(min(var(--n), 4), 1fr); gap: var(--space-5); }
+    .steps { grid-template-columns: repeat(var(--n), 1fr); gap: var(--space-5); }
   }
 </style>

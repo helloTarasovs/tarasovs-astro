@@ -210,6 +210,10 @@
             "XML sitemap and robots.txt configuration",
             "HTTPS, security signals, and structured data"
           ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>Is your website built with an AI builder? See our <a href=\"/services/lovable-seo/\">SEO services for Lovable websites</a>.</p>"
         }
       ]
     },
