@@ -514,6 +514,17 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 .ta-post .ta-sources p { margin: 0 0 12px; }
 .ta-cover { display: block; margin: 0 0 var(--space-xl); }
 .ta-post .ta-cover img { display: block; width: 100%; height: auto; margin: 0; border-radius: var(--radius-md); }
+/* Closing call to action: centred text, AA contrast for the button in both themes */
+.ta-post .ta-cta .ta-cta-text { margin-left: auto; margin-right: auto; text-align: center; }
+.ta-post a.ta-cta-btn { background: #7C3AED !important; }
+.ta-post a.ta-cta-btn:hover { background: #6D28D9 !important; }
+.ta-post .ta-cta .ta-cta-links { position: relative; margin: 24px 0 0; font-size: 14px; color: var(--text-2); }
+/* Screenshots from our own projects */
+.ta-post .ta-shot { margin: var(--space-lg) 0; }
+.ta-post .ta-shot img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--border); border-radius: var(--radius-md); }
+.ta-post .ta-shot-crop img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.ta-post .ta-shot figcaption a { display: inline-block; min-height: 24px; }
+.ta-post .ta-shot figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-height: 1.6; }
 </style>
 <div class="ta-post">
 <div class="ta-qa">
@@ -638,6 +649,23 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <p>У ChatGPT Sites усе навпаки: конструктором є сам ваш тариф ChatGPT. OpenAI пише, що <a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">створення й редагування сайту враховуються в ліміті Codex</a>, а хостинг рахується окремо.</p>
 <p>Це важливо для команд, які вже платять за Claude або ChatGPT. Інакше ви платите за ті самі моделі двічі: у своєму AI-тарифі та в кредитах конструктора.</p>
 <p>Натомість доведеться уважніше перевіряти якість. Один користувач Framer пише, що Claude <a href="https://www.framer.com/@rodrigo-zambrano/" target="_blank" rel="noopener">інколи не бачить тексту всередині компонентів</a> або не може зробити деякі вбудовані анімації. У нашому <a href="/connect-claude-to-framer/" hreflang="en">тесті Claude і Framer (англійською)</a> агент правильно задав метадані сторінок, але alt-текст зображень, прив'язаний до змінної, опублікував як технічний рядок. Перевіряйте кожну сторінку перед публікацією.</p>
+<figure class="ta-shot ta-shot-crop">
+<img src="/wp-content/uploads/2026/07/framer-agent-responsive-breakpoints.webp" alt="Полотно Framer із головною сторінкою квіткового магазину, яку зібрав Claude: версії для комп'ютера, планшета й телефона" width="1600" height="1509" loading="lazy" decoding="async">
+<figcaption>Наш тестовий сайт на полотні Framer. Claude зібрав три сторінки й робочу колекцію CMS за 18 хвилин.</figcaption>
+</figure>
+<figure class="ta-shot">
+<img src="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" alt="Код опублікованої сторінки до і після одного SEO-запиту: спочатку стандартний заголовок My Framer Site, потім написані заголовок і опис" width="1600" height="1246" loading="lazy" decoding="async">
+<figcaption>Що агент зробив добре. Без прохання він опублікував стандартний заголовок "My Framer Site". Після одного SEO-запиту написав заголовок і опис сторінки. <a href="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" target="_blank" rel="noopener">Відкрити скриншот у повному розмірі</a></figcaption>
+</figure>
+<figure class="ta-shot">
+<img src="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" alt="Код опублікованої сторінки: спочатку в alt-тексті зображення стоїть технічна назва змінної, після ручного виправлення нормальний опис" width="1600" height="889" loading="lazy" decoding="async">
+<figcaption>Що пішло не так. Замість alt-тексту опублікувалася технічна назва змінної, хоча агент повідомив, що все готово. Унизу сторінка після виправлення. <a href="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" target="_blank" rel="noopener">Відкрити скриншот у повному розмірі</a></figcaption>
+</figure>
+<p>Так само з Framer можуть працювати ChatGPT і Codex. Ми використали їх для <a href="/framer-chatgpt-codex-workflow/" hreflang="en">портфоліо на Framer (англійською)</a>: ChatGPT допоміг із дизайном, Codex працював усередині проєкту, а остаточну перевірку робила людина.</p>
+<figure class="ta-shot">
+<img src="/wp-content/uploads/2026/08/3-beyond-canvas.webp" alt="Темна секція портфоліо із заголовком Framer isn't a limitation, it's the starting point та інтерактивною шкалою" width="1600" height="910" loading="lazy" decoding="async">
+<figcaption>Секція цього портфоліо у Framer після ручного доопрацювання.</figcaption>
+</figure>
 <h2 id="ta-hidden-costs">Приховані витрати: бекенд, CRM і докупівля кредитів</h2>
 <p>Посадкова сторінка збирає заявки. Міні-CRM їх зберігає, і саме тут починаються додаткові витрати.</p>
 <div class="ta-table-wrap">
@@ -731,6 +759,14 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 </div>
 </div>
 </section>
+<div class="ta-cta" id="ta-next-step">
+<div class="ta-cta-label">Tarasovs Digital Agency</div>
+<div class="ta-cta-title">Який конструктор підійде під ваш бюджет?</div>
+<p class="ta-cta-text"><strong>Коротко:</strong> для сайту, який ви наповнюєте самі, обирайте Framer. Якщо потрібні вхід в акаунт і картки клієнтів, обирайте Lovable або Base44.</p>
+<p class="ta-cta-text">Вагаєтеся або вже переросли свою платформу? Напишіть, який у вас бюджет і що має робити сайт. Ми подивимося на поточний сайт, порадимо платформу й погодимо обсяг і ціну аудиту чи міграції до початку роботи.</p>
+<a href="/ua/kontakty/" class="ta-cta-btn">Обговорити сайт і бюджет →</a>
+<p class="ta-cta-links">Наші послуги: <a href="/ua/audyt-lovable/">аудит сайту на Lovable</a>, <a href="/ua/lovable-na-framer/">перенесення з Lovable на Framer</a>, <a href="/ua/webflow-na-astro/">перенесення з Webflow на Astro</a></p>
+</div>
 <h2 id="ta-method">Методологія та джерела</h2>
 <p>Сторінки цін і довідку кожного сервісу ми прочитали 25 грудня 2026 року. Ціни вказано в доларах США, без податків і комісій за платежі. Вартість завдань порахована за прикладами самих сервісів і ціною одиниці в початковому платному тарифі. Figma Sites ми не включили, бо сервіс <a href="https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close" target="_blank" rel="noopener">закривається 1 лютого 2027 року</a>. Це аналіз відкритих даних, а не тест якості результатів.</p>
 <div class="ta-sources">

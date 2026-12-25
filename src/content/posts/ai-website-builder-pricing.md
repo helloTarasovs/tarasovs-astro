@@ -513,6 +513,17 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 .ta-post .ta-sources p { margin: 0 0 12px; }
 .ta-cover { display: block; margin: 0 0 var(--space-xl); }
 .ta-post .ta-cover img { display: block; width: 100%; height: auto; margin: 0; border-radius: var(--radius-md); }
+/* Closing call to action: centred text, AA contrast for the button in both themes */
+.ta-post .ta-cta .ta-cta-text { margin-left: auto; margin-right: auto; text-align: center; }
+.ta-post a.ta-cta-btn { background: #7C3AED !important; }
+.ta-post a.ta-cta-btn:hover { background: #6D28D9 !important; }
+.ta-post .ta-cta .ta-cta-links { position: relative; margin: 24px 0 0; font-size: 14px; color: var(--text-2); }
+/* Screenshots from our own projects */
+.ta-post .ta-shot { margin: var(--space-lg) 0; }
+.ta-post .ta-shot img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--border); border-radius: var(--radius-md); }
+.ta-post .ta-shot-crop img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.ta-post .ta-shot figcaption a { display: inline-block; min-height: 24px; }
+.ta-post .ta-shot figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-height: 1.6; }
 </style>
 <div class="ta-post">
 <div class="ta-qa">
@@ -637,6 +648,23 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <p>ChatGPT Sites works the other way round: the builder is your ChatGPT plan. OpenAI says <a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">building or editing a Site counts toward Codex usage</a>, and it tracks hosting separately.</p>
 <p>This matters for teams that already pay for Claude or ChatGPT. Otherwise you pay twice for the same models: once in your AI plan and once in builder credits.</p>
 <p>The trade-off is quality control. One Framer user reports that Claude <a href="https://www.framer.com/@rodrigo-zambrano/" target="_blank" rel="noopener">sometimes can't see text inside components</a> or build some native animations. In our own <a href="/connect-claude-to-framer/">Claude and Framer test</a>, the agent set page metadata correctly but published image alt text bound to a variable as a literal string. Check every page before you publish.</p>
+<figure class="ta-shot ta-shot-crop">
+<img src="/wp-content/uploads/2026/07/framer-agent-responsive-breakpoints.webp" alt="Framer canvas with a flower shop home page built by Claude, shown on desktop, tablet and phone breakpoints" width="1600" height="1509" loading="lazy" decoding="async">
+<figcaption>Our test site on the Framer canvas. Claude built three pages and a working CMS collection in 18 minutes.</figcaption>
+</figure>
+<figure class="ta-shot">
+<img src="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" alt="Published page code before and after one SEO prompt: first the placeholder title My Framer Site, then a written title and description" width="1600" height="1246" loading="lazy" decoding="async">
+<figcaption>What the agent did well. Without a request it published the placeholder title "My Framer Site". After one SEO prompt it wrote the page title and description. <a href="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" target="_blank" rel="noopener">Open full-size screenshot</a></figcaption>
+</figure>
+<figure class="ta-shot">
+<img src="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" alt="Published page code: the image alt text first shows a raw variable name, then a proper description after a manual fix" width="1600" height="889" loading="lazy" decoding="async">
+<figcaption>What went wrong. The alt text was published as a raw variable name, although the agent reported it as done. The lower part shows the page after the fix. <a href="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" target="_blank" rel="noopener">Open full-size screenshot</a></figcaption>
+</figure>
+<p>ChatGPT and Codex can work with Framer in the same way. We used them for a <a href="/framer-chatgpt-codex-workflow/">Framer portfolio built with ChatGPT and Codex</a>: ChatGPT for the design direction, Codex for work inside the project, and a person for the final check.</p>
+<figure class="ta-shot">
+<img src="/wp-content/uploads/2026/08/3-beyond-canvas.webp" alt="Dark portfolio section with the headline Framer isn't a limitation, it's the starting point, and an interactive timeline" width="1600" height="910" loading="lazy" decoding="async">
+<figcaption>A section of that portfolio in Framer, after manual refinement.</figcaption>
+</figure>
 <h2 id="ta-hidden-costs">Hidden costs: backend, CRM and top-ups</h2>
 <p>A landing page collects leads. A mini CRM stores them, and that is where extra costs start.</p>
 <div class="ta-table-wrap">
@@ -730,6 +758,14 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 </div>
 </div>
 </section>
+<div class="ta-cta" id="ta-next-step">
+<div class="ta-cta-label">Tarasovs Digital Agency</div>
+<div class="ta-cta-title">Which builder fits your budget?</div>
+<p class="ta-cta-text"><strong>In short:</strong> choose Framer for a site you update yourself, and Lovable or Base44 if you need logins and client records.</p>
+<p class="ta-cta-text">Not sure, or already outgrowing your platform? Tell us your budget and what the site has to do. We will look at your current site, suggest a platform, and confirm the scope and price of an audit or migration before any work starts.</p>
+<a href="/contact-us/" class="ta-cta-btn">Discuss your site and budget →</a>
+<p class="ta-cta-links">Our services: <a href="/services/lovable-website-audit/">Lovable website audit</a>, <a href="/services/lovable-to-framer/">Lovable to Framer</a>, <a href="/services/webflow-to-astro-migration/">Webflow to Astro</a></p>
+</div>
 <h2 id="ta-method">Method and sources</h2>
 <p>We read each vendor's pricing page and help docs on December 25, 2026. Prices are in USD, before tax and payment fees. Cost-per-task figures use the vendors' own examples and the entry paid plan's price per unit. We left out Figma Sites because it <a href="https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close" target="_blank" rel="noopener">closes on February 1, 2027</a>. This is desk research, not a benchmark of output quality.</p>
 <div class="ta-sources">
