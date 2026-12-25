@@ -533,7 +533,7 @@ text-shadow: none !important;
 <li>In the publish dialog, confirm that the site is visible to anyone with the link, not only to invited people.</li>
 <li>Click every menu item, button and footer link. Look for placeholder text, sample reviews and social icons that lead nowhere.</li>
 <li>Look at the icon in the browser tab. It starts as Lovable's own icon, so replace it with yours.</li>
-<li>Connect your own domain and set it as primary. Lovable then sends visitors from the <code>lovable.app</code> address to it with a permanent redirect. Custom domains need a paid plan.</li>
+<li>Connect your own domain and set it as primary. Lovable then sends visitors from the <code>lovable.app</code> address to it with a permanent redirect. Custom domains need a paid plan. See <a href="/ai-website-builder-pricing/">what Lovable and other AI builders cost</a>.</li>
 </ul>
 <h2 id="ta-message">2. Read the First Screen as a Stranger</h2>
 <p>Generated copy is often smooth and vague. Show the first screen to someone outside your company for a few seconds, then ask what you sell, who it is for and what to do next. If they hesitate, rewrite the headline before you change any colors.</p>

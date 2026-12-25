@@ -527,7 +527,7 @@ display: block;
 </table>
 </div>
 <div class="ta-body">
-<p>For a standard marketing site with a blog, Framer Plus (~$30) and Webflow CMS (~$29) are broadly comparable. Where Webflow becomes more expensive is at the enterprise and e-commerce level.</p>
+<p>For a standard marketing site with a blog, Framer Plus (~$30) and Webflow CMS (~$29) are broadly comparable. Where Webflow becomes more expensive is at the enterprise and e-commerce level. For current plans and AI credits, see our <a href="/ai-website-builder-pricing/">AI website builder pricing comparison</a>.</p>
 <div class="ta-verdict"><strong>Verdict:</strong> Roughly comparable for standard projects. Framer can be more cost-effective for design-heavy sites with moderate CMS needs.</div>
 <h2 id="learning">Learning Curve and Team Fit</h2>
 <p><strong>Framer</strong> is significantly easier to learn for designers coming from Figma. The mental model is similar: frames, components, auto-layout. A designer with strong Figma experience can build a production-quality Framer site within a few weeks of practice.</p>
