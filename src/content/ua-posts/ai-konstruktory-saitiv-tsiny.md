@@ -8,10 +8,10 @@ excerpt: "Порівняли 7 AI-конструкторів сайтів: ці�
 categories: ["insights"]
 tags: ["ai-tools","website-builders"]
 cover:
-  src: "/wp-content/uploads/2026/12/ai-website-builder-pricing.webp"
-  alt: "Ціни семи AI-конструкторів сайтів за місяць, від Framer за $10 до Lovable за $21, на тлі макетів сайту для комп'ютера й телефона"
-  width: 1672
-  height: 941
+  src: "/wp-content/uploads/2026/12/ai-website-builder-pricing-square.webp"
+  alt: "Ціни семи AI-конструкторів сайтів за місяць: Framer $10, Webflow $15, Base44 $16, Wix $17, Bolt $18, ChatGPT Sites $20 і Lovable $21"
+  width: 1200
+  height: 1200
 seo:
   title: "Найкращі AI-конструктори сайтів 2027: порівняння цін і AI-кредитів"
   description: "Порівняли 7 AI-конструкторів сайтів: ціни тарифів, вартість AI-кредитів у доларах, перенесення кредитів, MCP і скільки коштує сайт із CMS."
@@ -512,12 +512,18 @@ text-shadow: none !important;
 .ta-post .ta-toc-label { color: var(--text-2); }
 body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 .ta-post .ta-sources p { margin: 0 0 12px; }
+.ta-cover { display: block; margin: 0 0 var(--space-xl); }
+.ta-post .ta-cover img { display: block; width: 100%; height: auto; margin: 0; border-radius: var(--radius-md); }
 </style>
 <div class="ta-post">
 <div class="ta-qa">
 <div class="ta-qa-label">Коротка відповідь</div>
 <p>Який AI-конструктор сайтів обрати, залежить від того, що має статися після кліку. Для маркетингового сайту найдешевший сильний варіант це Framer за $10 на місяць. Lovable і Base44 підходять для сторінок із входом в акаунт, записами клієнтів або міні-CRM. Тут ми порівнюємо 7 конструкторів: скільки коштує тариф, скільки AI-кредити коштують у доларах і що буде, коли вони закінчаться.</p>
 </div>
+<picture class="ta-cover">
+<source media="(max-width: 640px)" srcset="/wp-content/uploads/2026/12/ai-website-builder-pricing-square.webp" width="1200" height="1200">
+<img src="/wp-content/uploads/2026/12/ai-website-builder-pricing.webp" alt="Ціни семи AI-конструкторів сайтів за місяць: Framer $10, Webflow $15, Base44 $16, Wix $17, Bolt $18, ChatGPT Sites $20 і Lovable $21" width="1672" height="941" loading="lazy" decoding="async">
+</picture>
 <nav class="ta-toc" aria-label="Зміст">
 <div class="ta-toc-label">У цій статті</div>
 <ol class="ta-toc-list">
@@ -563,7 +569,6 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа і тариф"><a href="https://bolt.new/pricing" target="_blank" rel="noopener">Bolt Pro</a></td><td role="cell" data-label="Річна оплата, за місяць">$18</td><td role="cell" data-label="Помісячна оплата">$25</td><td role="cell" data-label="Ліміт AI на місяць">10 млн токенів</td><td role="cell" data-label="Для чого підходить">Вебзастосунки й прототипи</td></tr>
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа і тариф"><a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">ChatGPT Plus із Sites</a></td><td role="cell" data-label="Річна оплата, за місяць">Лише помісячно</td><td role="cell" data-label="Помісячна оплата">$20</td><td role="cell" data-label="Ліміт AI на місяць">Ваш ліміт ChatGPT і Codex</td><td role="cell" data-label="Для чого підходить">Швидкі сайти, створені в чаті</td></tr>
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа і тариф"><a href="https://docs.lovable.dev/introduction/plans-and-credits" target="_blank" rel="noopener">Lovable Pro</a></td><td role="cell" data-label="Річна оплата, за місяць">$21</td><td role="cell" data-label="Помісячна оплата">$25</td><td role="cell" data-label="Ліміт AI на місяць">100 кредитів і ще 5 на день</td><td role="cell" data-label="Для чого підходить">Застосунки з вбудованим бекендом</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа і тариф"><a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow Premium</a></td><td role="cell" data-label="Річна оплата, за місяць">$25</td><td role="cell" data-label="Помісячна оплата">$39</td><td role="cell" data-label="Ліміт AI на місяць">200 кредитів; створення сайту з AI їх не витрачає</td><td role="cell" data-label="Для чого підходить">Контентні сайти з CMS</td></tr>
 </tbody>
 </table>
 </div>

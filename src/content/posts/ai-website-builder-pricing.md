@@ -7,10 +7,10 @@ excerpt: "7 AI website builders compared: AI credits in dollars, rollover rules,
 categories: ["insights"]
 tags: ["ai-tools","website-builders"]
 cover:
-  src: "/wp-content/uploads/2026/12/ai-website-builder-pricing.webp"
-  alt: "Monthly prices of seven AI website builders, from Framer at $10 to Lovable at $21, shown over desktop and phone page mockups"
-  width: 1672
-  height: 941
+  src: "/wp-content/uploads/2026/12/ai-website-builder-pricing-square.webp"
+  alt: "Monthly prices of seven AI website builders: Framer $10, Webflow $15, Base44 $16, Wix $17, Bolt $18, ChatGPT Sites $20 and Lovable $21"
+  width: 1200
+  height: 1200
 seo:
   title: "Best AI Website Builders 2027: Pricing and AI Credits Compared"
   description: "7 AI website builders compared: AI credits in dollars, rollover rules, MCP and the real cost of a landing page with a CRM."
@@ -511,12 +511,18 @@ text-shadow: none !important;
 .ta-post .ta-toc-label { color: var(--text-2); }
 body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 .ta-post .ta-sources p { margin: 0 0 12px; }
+.ta-cover { display: block; margin: 0 0 var(--space-xl); }
+.ta-post .ta-cover img { display: block; width: 100%; height: auto; margin: 0; border-radius: var(--radius-md); }
 </style>
 <div class="ta-post">
 <div class="ta-qa">
 <div class="ta-qa-label">Quick Answer</div>
 <p>The best AI website builder depends on what the page has to do after the click. Framer is the cheapest strong choice for a marketing site at $10 a month. Lovable and Base44 fit pages that need logins, client records or a mini CRM. This guide compares 7 builders by plan price, what their AI credits cost in dollars, and what happens when the credits run out.</p>
 </div>
+<picture class="ta-cover">
+<source media="(max-width: 640px)" srcset="/wp-content/uploads/2026/12/ai-website-builder-pricing-square.webp" width="1200" height="1200">
+<img src="/wp-content/uploads/2026/12/ai-website-builder-pricing.webp" alt="Monthly prices of seven AI website builders: Framer $10, Webflow $15, Base44 $16, Wix $17, Bolt $18, ChatGPT Sites $20 and Lovable $21" width="1672" height="941" loading="lazy" decoding="async">
+</picture>
 <nav class="ta-toc" aria-label="Table of contents">
 <div class="ta-toc-label">In this article</div>
 <ol class="ta-toc-list">
@@ -562,7 +568,6 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Platform and plan"><a href="https://bolt.new/pricing" target="_blank" rel="noopener">Bolt Pro</a></td><td role="cell" data-label="Billed yearly, per month">$18</td><td role="cell" data-label="Billed monthly">$25</td><td role="cell" data-label="AI allowance per month">10M tokens</td><td role="cell" data-label="Best for">Web apps and prototypes</td></tr>
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Platform and plan"><a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">ChatGPT Plus with Sites</a></td><td role="cell" data-label="Billed yearly, per month">Monthly only</td><td role="cell" data-label="Billed monthly">$20</td><td role="cell" data-label="AI allowance per month">Your ChatGPT and Codex usage</td><td role="cell" data-label="Best for">Quick sites built in a chat</td></tr>
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Platform and plan"><a href="https://docs.lovable.dev/introduction/plans-and-credits" target="_blank" rel="noopener">Lovable Pro</a></td><td role="cell" data-label="Billed yearly, per month">$21</td><td role="cell" data-label="Billed monthly">$25</td><td role="cell" data-label="AI allowance per month">100 credits plus 5 a day</td><td role="cell" data-label="Best for">Apps with a built-in backend</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform and plan"><a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow Premium</a></td><td role="cell" data-label="Billed yearly, per month">$25</td><td role="cell" data-label="Billed monthly">$39</td><td role="cell" data-label="AI allowance per month">200 credits; AI site building uses none</td><td role="cell" data-label="Best for">Content sites with a CMS</td></tr>
 </tbody>
 </table>
 </div>
