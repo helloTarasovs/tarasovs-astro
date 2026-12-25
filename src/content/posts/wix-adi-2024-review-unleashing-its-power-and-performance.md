@@ -2,7 +2,7 @@
 title: "Wix ADI 2024 Review: Unleashing Its Power and Performance"
 slug: "wix-adi-2024-review-unleashing-its-power-and-performance"
 pubDate: "2024-04-03T20:45:13Z"
-updatedDate: "2026-06-06T13:42:50Z"
+updatedDate: "2026-12-25T12:00:00Z"
 excerpt: "Wix has been a dominant force in the website building industry, offering…"
 categories: ["insights"]
 tags: ["website-builders","wix"]
@@ -75,7 +75,7 @@ legacyUrl: "/wix-adi-2024-review-unleashing-its-power-and-performance/"
 <div id="Pricing"></div>
 <h2>Wix ADI Pricing</h2>
 <img loading="lazy" width="1800" height="886" src="/wp-content/uploads/2024/04/wix-pricing.jpg" alt="Wix ADI Review">
-<p>Wix offers several pricing plans tailored to different user needs and budgets. Starting at $16 per month for the Light plan, users receive essential features for creating basic websites. Higher-tier plans offer enhanced functionality and storage options, with prices ranging up to $159 per month for the Business Elite plan. For newer prices, see <a href="/ai-website-builder-pricing/">Wix and six other AI website builders compared</a>.</p>
+<p>Wix offers several pricing plans tailored to different user needs and budgets. Starting at $17 per month for the Light plan on yearly billing ($24 billed monthly), users receive essential features for creating basic websites. Higher-tier plans offer enhanced functionality and storage options, with prices ranging up to $159 per month for the Business Elite plan. These prices were checked in December 2026. The screenshot above shows the 2024 plans: Core now costs $29 and Business $39 per month on yearly billing. To compare them with other platforms, see <a href="/ai-website-builder-pricing/">Wix and six other AI website builders compared</a>.</p>
 <div id="use"></div>
 <h2>How to Use Wix ADI</h2>
 <img loading="lazy" width="923" height="635" src="/wp-content/uploads/2024/04/a77aa0_baf7783de96e4cda86bce04205405292mv2.webp" alt="">
