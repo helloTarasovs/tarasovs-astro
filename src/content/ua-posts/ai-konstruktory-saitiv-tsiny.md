@@ -522,9 +522,9 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 /* Screenshots from our own projects */
 .ta-post .ta-shot { margin: var(--space-lg) 0; }
 .ta-post .ta-shot img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--border); border-radius: var(--radius-md); }
+.ta-post .ta-price { white-space: nowrap; }
 .ta-post .ta-shot-narrow { max-width: 680px; }
 .ta-post .ta-shot-crop img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
-.ta-post .ta-shot figcaption a { display: inline-block; min-height: 24px; }
 .ta-post .ta-shot figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-height: 1.6; }
 </style>
 <div class="ta-post">
@@ -586,19 +586,19 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 </div>
 <p>Ціни взято з офіційних сторінок сервісів. Lovable при річній оплаті коштує <a href="https://docs.lovable.dev/introduction/subscription-plans" target="_blank" rel="noopener">$250 на рік</a>, тобто близько $21 на місяць.</p>
 <h2 id="ta-cms">Скільки коштує сайт із CMS?</h2>
-<p>CMS (система керування вмістом) дозволяє самостійно додавати пости, проєкти та інші сторінки, не переробляючи сайт. Перша ціна вказана за місяць при річній оплаті, ціна в дужках при помісячній.</p>
+<p>CMS (система керування вмістом) дозволяє самостійно додавати пости, проєкти та інші сторінки, не переробляючи сайт. Усі ціни вказані за місяць: нижча, якщо платити одразу за рік, вища, якщо платити щомісяця.</p>
 <div class="ta-table-wrap">
 <table class="ta-table" role="table">
 <thead role="rowgroup">
 <tr role="row"><th role="columnheader" scope="col">Платформа</th><th role="columnheader" scope="col">Без CMS</th><th role="columnheader" scope="col">З CMS</th><th role="columnheader" scope="col">Як додавати пости й проєкти</th></tr>
 </thead>
 <tbody role="rowgroup">
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://www.framer.com/pricing" target="_blank" rel="noopener">Framer</a></td><td role="cell" data-label="Без CMS">Basic: $10 ($15)</td><td role="cell" data-label="З CMS">Basic: $10 ($15)</td><td role="cell" data-label="Як додавати пости й проєкти">Вбудована CMS: 2 колекції та 1 000 записів. Цього вистачить на блог і розділ проєктів</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow</a></td><td role="cell" data-label="Без CMS">Basic: $15 ($25)</td><td role="cell" data-label="З CMS">Premium: $25 ($39)</td><td role="cell" data-label="Як додавати пости й проєкти">Вбудована CMS: 40 колекцій і 20 000 записів</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://support.wix.com/en/article/cms-understanding-collection-storage-limits-and-quotas" target="_blank" rel="noopener">Wix</a></td><td role="cell" data-label="Без CMS">Light: $17 ($24)</td><td role="cell" data-label="З CMS">Light: $17 ($24)</td><td role="cell" data-label="Як додавати пости й проєкти">Вбудована CMS: до 1 500 записів. Пости Wix Blog у цей ліміт не входять</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://docs.base44.com/Building-your-app/Managing-your-app-data" target="_blank" rel="noopener">Base44</a></td><td role="cell" data-label="Без CMS">Starter: $16 ($20)</td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Записи додаються на сторінці Data в панелі керування</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://support.bolt.new/bolt-cloud/database/tables" target="_blank" rel="noopener">Bolt</a></td><td role="cell" data-label="Без CMS">Pro: $18 ($25)</td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Рядки додаються в таблицю бази даних</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://docs.lovable.dev/features/database" target="_blank" rel="noopener">Lovable</a></td><td role="cell" data-label="Без CMS">Pro: $21 ($25)</td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Рядки додаються в розділі Database. Або можна підключити <a href="https://docs.lovable.dev/integrations/contentful" target="_blank" rel="noopener">Contentful</a>, який оплачується окремо</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://www.framer.com/pricing" target="_blank" rel="noopener">Framer</a></td><td role="cell" data-label="Без CMS"><strong>Basic</strong><br><span class="ta-price">$10 при оплаті за рік</span><br><span class="ta-price">$15 при оплаті щомісяця</span></td><td role="cell" data-label="З CMS"><strong>Basic</strong><br><span class="ta-price">$10 при оплаті за рік</span><br><span class="ta-price">$15 при оплаті щомісяця</span></td><td role="cell" data-label="Як додавати пости й проєкти">Вбудована CMS: 2 колекції та 1 000 записів. Цього вистачить на блог і розділ проєктів</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow</a></td><td role="cell" data-label="Без CMS"><strong>Basic</strong><br><span class="ta-price">$15 при оплаті за рік</span><br><span class="ta-price">$25 при оплаті щомісяця</span></td><td role="cell" data-label="З CMS"><strong>Premium</strong><br><span class="ta-price">$25 при оплаті за рік</span><br><span class="ta-price">$39 при оплаті щомісяця</span></td><td role="cell" data-label="Як додавати пости й проєкти">Вбудована CMS: 40 колекцій і 20 000 записів</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://support.wix.com/en/article/cms-understanding-collection-storage-limits-and-quotas" target="_blank" rel="noopener">Wix</a></td><td role="cell" data-label="Без CMS"><strong>Light</strong><br><span class="ta-price">$17 при оплаті за рік</span><br><span class="ta-price">$24 при оплаті щомісяця</span></td><td role="cell" data-label="З CMS"><strong>Light</strong><br><span class="ta-price">$17 при оплаті за рік</span><br><span class="ta-price">$24 при оплаті щомісяця</span></td><td role="cell" data-label="Як додавати пости й проєкти">Вбудована CMS: до 1 500 записів. Пости Wix Blog у цей ліміт не входять</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://docs.base44.com/Building-your-app/Managing-your-app-data" target="_blank" rel="noopener">Base44</a></td><td role="cell" data-label="Без CMS"><strong>Starter</strong><br><span class="ta-price">$16 при оплаті за рік</span><br><span class="ta-price">$20 при оплаті щомісяця</span></td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Записи додаються на сторінці Data в панелі керування</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://support.bolt.new/bolt-cloud/database/tables" target="_blank" rel="noopener">Bolt</a></td><td role="cell" data-label="Без CMS"><strong>Pro</strong><br><span class="ta-price">$18 при оплаті за рік</span><br><span class="ta-price">$25 при оплаті щомісяця</span></td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Рядки додаються в таблицю бази даних</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://docs.lovable.dev/features/database" target="_blank" rel="noopener">Lovable</a></td><td role="cell" data-label="Без CMS"><strong>Pro</strong><br><span class="ta-price">$21 при оплаті за рік</span><br><span class="ta-price">$25 при оплаті щомісяця</span></td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Рядки додаються в розділі Database. Або можна підключити <a href="https://docs.lovable.dev/integrations/contentful" target="_blank" rel="noopener">Contentful</a>, який оплачується окремо</td></tr>
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Платформа"><a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">ChatGPT Sites</a></td><td role="cell" data-label="Без CMS">Plus: $20, лише помісячно</td><td role="cell" data-label="З CMS">Готової CMS немає</td><td role="cell" data-label="Як додавати пости й проєкти">Кожну зміну треба просити в чаті</td></tr>
 </tbody>
 </table>
@@ -665,19 +665,7 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <img src="/wp-content/uploads/2026/07/framer-agent-responsive-breakpoints.webp" alt="Полотно Framer із головною сторінкою квіткового магазину, яку зібрав Claude: версії для комп'ютера, планшета й телефона" width="1600" height="1509" loading="lazy" decoding="async">
 <figcaption>Наш тестовий сайт на полотні Framer. Claude зібрав три сторінки й робочу колекцію CMS за 18 хвилин.</figcaption>
 </figure>
-<figure class="ta-shot">
-<img src="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" alt="Код опублікованої сторінки до і після одного SEO-запиту: спочатку стандартний заголовок My Framer Site, потім написані заголовок і опис" width="1600" height="1246" loading="lazy" decoding="async">
-<figcaption>Що агент зробив добре. Без прохання він опублікував стандартний заголовок "My Framer Site". Після одного SEO-запиту написав заголовок і опис сторінки. <a href="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" target="_blank" rel="noopener">Відкрити скриншот у повному розмірі</a></figcaption>
-</figure>
-<figure class="ta-shot">
-<img src="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" alt="Код опублікованої сторінки: спочатку в alt-тексті зображення стоїть технічна назва змінної, після ручного виправлення нормальний опис" width="1600" height="889" loading="lazy" decoding="async">
-<figcaption>Що пішло не так. Замість alt-тексту опублікувалася технічна назва змінної, хоча агент повідомив, що все готово. Унизу сторінка після виправлення. <a href="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" target="_blank" rel="noopener">Відкрити скриншот у повному розмірі</a></figcaption>
-</figure>
 <p>Так само з Framer можуть працювати ChatGPT і Codex. Ми використали їх для <a href="/framer-chatgpt-codex-workflow/" hreflang="en">портфоліо на Framer (англійською)</a>: ChatGPT допоміг із дизайном, Codex працював усередині проєкту, а остаточну перевірку робила людина.</p>
-<figure class="ta-shot">
-<img src="/wp-content/uploads/2026/08/3-beyond-canvas.webp" alt="Темна секція портфоліо із заголовком Framer isn't a limitation, it's the starting point та інтерактивною шкалою" width="1600" height="910" loading="lazy" decoding="async">
-<figcaption>Секція цього портфоліо у Framer після ручного доопрацювання.</figcaption>
-</figure>
 <h2 id="ta-hidden-costs">Приховані витрати: бекенд, CRM і докупівля кредитів</h2>
 <p>Посадкова сторінка збирає заявки. Міні-CRM їх зберігає, і саме тут починаються додаткові витрати.</p>
 <div class="ta-table-wrap">

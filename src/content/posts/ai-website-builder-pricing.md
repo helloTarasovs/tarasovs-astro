@@ -521,9 +521,9 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 /* Screenshots from our own projects */
 .ta-post .ta-shot { margin: var(--space-lg) 0; }
 .ta-post .ta-shot img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid var(--border); border-radius: var(--radius-md); }
+.ta-post .ta-price { white-space: nowrap; }
 .ta-post .ta-shot-narrow { max-width: 680px; }
 .ta-post .ta-shot-crop img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
-.ta-post .ta-shot figcaption a { display: inline-block; min-height: 24px; }
 .ta-post .ta-shot figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-height: 1.6; }
 </style>
 <div class="ta-post">
@@ -585,19 +585,19 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 </div>
 <p>Prices come from each vendor's own pages. Lovable's yearly price is <a href="https://docs.lovable.dev/introduction/subscription-plans" target="_blank" rel="noopener">$250 a year</a>, or about $21 a month.</p>
 <h2 id="ta-cms">How much does a site with a CMS cost?</h2>
-<p>A CMS (content management system) lets you add blog posts, projects and other pages yourself, without rebuilding the site. The first price is per month with yearly billing. The price in brackets is for monthly billing.</p>
+<p>A CMS (content management system) lets you add blog posts, projects and other pages yourself, without rebuilding the site. All prices are per month: the lower one if you pay for a year upfront, the higher one if you pay month by month.</p>
 <div class="ta-table-wrap">
 <table class="ta-table" role="table">
 <thead role="rowgroup">
 <tr role="row"><th role="columnheader" scope="col">Platform</th><th role="columnheader" scope="col">Without a CMS</th><th role="columnheader" scope="col">With a CMS</th><th role="columnheader" scope="col">How you add posts and projects</th></tr>
 </thead>
 <tbody role="rowgroup">
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://www.framer.com/pricing" target="_blank" rel="noopener">Framer</a></td><td role="cell" data-label="Without a CMS">Basic: $10 ($15)</td><td role="cell" data-label="With a CMS">Basic: $10 ($15)</td><td role="cell" data-label="How you add posts and projects">Built-in CMS with 2 collections and 1,000 items, enough for a blog and a projects section</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow</a></td><td role="cell" data-label="Without a CMS">Basic: $15 ($25)</td><td role="cell" data-label="With a CMS">Premium: $25 ($39)</td><td role="cell" data-label="How you add posts and projects">Built-in CMS with 40 collections and 20,000 items</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://support.wix.com/en/article/cms-understanding-collection-storage-limits-and-quotas" target="_blank" rel="noopener">Wix</a></td><td role="cell" data-label="Without a CMS">Light: $17 ($24)</td><td role="cell" data-label="With a CMS">Light: $17 ($24)</td><td role="cell" data-label="How you add posts and projects">Built-in CMS with up to 1,500 items. Wix Blog posts do not count toward the limit</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://docs.base44.com/Building-your-app/Managing-your-app-data" target="_blank" rel="noopener">Base44</a></td><td role="cell" data-label="Without a CMS">Starter: $16 ($20)</td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You add records on the Data page of the dashboard</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://support.bolt.new/bolt-cloud/database/tables" target="_blank" rel="noopener">Bolt</a></td><td role="cell" data-label="Without a CMS">Pro: $18 ($25)</td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You add rows in the database table</td></tr>
-<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://docs.lovable.dev/features/database" target="_blank" rel="noopener">Lovable</a></td><td role="cell" data-label="Without a CMS">Pro: $21 ($25)</td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You add rows in the Database view, or connect <a href="https://docs.lovable.dev/integrations/contentful" target="_blank" rel="noopener">Contentful</a>, which is billed separately</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://www.framer.com/pricing" target="_blank" rel="noopener">Framer</a></td><td role="cell" data-label="Without a CMS"><strong>Basic</strong><br><span class="ta-price">$10 billed yearly</span><br><span class="ta-price">$15 billed monthly</span></td><td role="cell" data-label="With a CMS"><strong>Basic</strong><br><span class="ta-price">$10 billed yearly</span><br><span class="ta-price">$15 billed monthly</span></td><td role="cell" data-label="How you add posts and projects">Built-in CMS with 2 collections and 1,000 items, enough for a blog and a projects section</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://webflow.com/pricing" target="_blank" rel="noopener">Webflow</a></td><td role="cell" data-label="Without a CMS"><strong>Basic</strong><br><span class="ta-price">$15 billed yearly</span><br><span class="ta-price">$25 billed monthly</span></td><td role="cell" data-label="With a CMS"><strong>Premium</strong><br><span class="ta-price">$25 billed yearly</span><br><span class="ta-price">$39 billed monthly</span></td><td role="cell" data-label="How you add posts and projects">Built-in CMS with 40 collections and 20,000 items</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://support.wix.com/en/article/cms-understanding-collection-storage-limits-and-quotas" target="_blank" rel="noopener">Wix</a></td><td role="cell" data-label="Without a CMS"><strong>Light</strong><br><span class="ta-price">$17 billed yearly</span><br><span class="ta-price">$24 billed monthly</span></td><td role="cell" data-label="With a CMS"><strong>Light</strong><br><span class="ta-price">$17 billed yearly</span><br><span class="ta-price">$24 billed monthly</span></td><td role="cell" data-label="How you add posts and projects">Built-in CMS with up to 1,500 items. Wix Blog posts do not count toward the limit</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://docs.base44.com/Building-your-app/Managing-your-app-data" target="_blank" rel="noopener">Base44</a></td><td role="cell" data-label="Without a CMS"><strong>Starter</strong><br><span class="ta-price">$16 billed yearly</span><br><span class="ta-price">$20 billed monthly</span></td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You add records on the Data page of the dashboard</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://support.bolt.new/bolt-cloud/database/tables" target="_blank" rel="noopener">Bolt</a></td><td role="cell" data-label="Without a CMS"><strong>Pro</strong><br><span class="ta-price">$18 billed yearly</span><br><span class="ta-price">$25 billed monthly</span></td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You add rows in the database table</td></tr>
+<tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://docs.lovable.dev/features/database" target="_blank" rel="noopener">Lovable</a></td><td role="cell" data-label="Without a CMS"><strong>Pro</strong><br><span class="ta-price">$21 billed yearly</span><br><span class="ta-price">$25 billed monthly</span></td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You add rows in the Database view, or connect <a href="https://docs.lovable.dev/integrations/contentful" target="_blank" rel="noopener">Contentful</a>, which is billed separately</td></tr>
 <tr role="row"><td role="cell" class="ta-row-label" data-label="Platform"><a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites" target="_blank" rel="noopener">ChatGPT Sites</a></td><td role="cell" data-label="Without a CMS">Plus: $20, monthly only</td><td role="cell" data-label="With a CMS">No ready-made CMS</td><td role="cell" data-label="How you add posts and projects">You ask for each change in the chat</td></tr>
 </tbody>
 </table>
@@ -664,19 +664,7 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <img src="/wp-content/uploads/2026/07/framer-agent-responsive-breakpoints.webp" alt="Framer canvas with a flower shop home page built by Claude, shown on desktop, tablet and phone breakpoints" width="1600" height="1509" loading="lazy" decoding="async">
 <figcaption>Our test site on the Framer canvas. Claude built three pages and a working CMS collection in 18 minutes.</figcaption>
 </figure>
-<figure class="ta-shot">
-<img src="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" alt="Published page code before and after one SEO prompt: first the placeholder title My Framer Site, then a written title and description" width="1600" height="1246" loading="lazy" decoding="async">
-<figcaption>What the agent did well. Without a request it published the placeholder title "My Framer Site". After one SEO prompt it wrote the page title and description. <a href="/wp-content/uploads/2026/07/framer-agent-default-vs-written-metadata.webp" target="_blank" rel="noopener">Open full-size screenshot</a></figcaption>
-</figure>
-<figure class="ta-shot">
-<img src="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" alt="Published page code: the image alt text first shows a raw variable name, then a proper description after a manual fix" width="1600" height="889" loading="lazy" decoding="async">
-<figcaption>What went wrong. The alt text was published as a raw variable name, although the agent reported it as done. The lower part shows the page after the fix. <a href="/wp-content/uploads/2026/07/framer-agent-alt-text-variable-binding-failure.webp" target="_blank" rel="noopener">Open full-size screenshot</a></figcaption>
-</figure>
 <p>ChatGPT and Codex can work with Framer in the same way. We used them for a <a href="/framer-chatgpt-codex-workflow/">Framer portfolio built with ChatGPT and Codex</a>: ChatGPT for the design direction, Codex for work inside the project, and a person for the final check.</p>
-<figure class="ta-shot">
-<img src="/wp-content/uploads/2026/08/3-beyond-canvas.webp" alt="Dark portfolio section with the headline Framer isn't a limitation, it's the starting point, and an interactive timeline" width="1600" height="910" loading="lazy" decoding="async">
-<figcaption>A section of that portfolio in Framer, after manual refinement.</figcaption>
-</figure>
 <h2 id="ta-hidden-costs">Hidden costs: backend, CRM and top-ups</h2>
 <p>A landing page collects leads. A mini CRM stores them, and that is where extra costs start.</p>
 <div class="ta-table-wrap">
