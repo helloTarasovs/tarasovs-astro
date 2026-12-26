@@ -3,8 +3,8 @@
 import { getCollection } from 'astro:content';
 import ProjectCard from '../ProjectCard.astro';
 import type { Lang } from '../../lib/i18n';
-interface Props { items: string[]; lang?: Lang; reveal?: boolean }
-const { items, lang, reveal = false } = Astro.props;
+interface Props { items: string[]; labels?: Record<string, string>; lang?: Lang; reveal?: boolean }
+const { items, labels, lang, reveal = false } = Astro.props;
 const all = await getCollection('projects');
 const projects = items.map((href) => {
   const slug = href.replace(/^\/project\//, '').replace(/\/$/, '');
@@ -14,7 +14,7 @@ const projects = items.map((href) => {
 });
 ---
 <ul class="projects">
-  {projects.map((p) => <li class:list={{ reveal }}><ProjectCard project={p} lang={lang} translatedExcerptOnly /></li>)}
+  {projects.map((p) => <li class:list={{ reveal }}><ProjectCard project={p} label={labels?.[`/project/${p.data.slug}/`]} lang={lang} translatedExcerptOnly /></li>)}
 </ul>
 
 <style>

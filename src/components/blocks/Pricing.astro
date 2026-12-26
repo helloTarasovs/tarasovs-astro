@@ -1,8 +1,8 @@
 ---
 import type { Plan } from '../../lib/service-page';
-interface Props { plans: Plan[]; reveal?: boolean }
-const { plans, reveal = false } = Astro.props;
-const featured = plans.length === 3 ? 1 : -1;
+interface Props { plans: Plan[]; featured?: boolean; reveal?: boolean }
+const { plans, featured: highlight = true, reveal = false } = Astro.props;
+const featured = highlight && plans.length === 3 ? 1 : -1;
 ---
 <ul class="plans">
   {plans.map((p, i) => (

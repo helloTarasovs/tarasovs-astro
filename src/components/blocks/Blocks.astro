@@ -23,14 +23,20 @@ const { blocks, lang, formSubject, reveal = false } = Astro.props;
     {b.type === 'prose' && <div class="prose" set:html={b.html} />}
     {b.type === 'cards' && <Cards items={b.items} columns={b.columns} reveal={reveal} />}
     {b.type === 'cases' && <CaseStudies items={b.items} reveal={reveal} />}
-    {b.type === 'leadMagnet' && <LeadMagnet variant="inline" {...((b.offer ? LEAD_INLINE[b.offer as LeadOfferName] : b.props) as any)} />}
+    {b.type === 'leadMagnet' && <LeadMagnet variant="inline" {...({ ...(b.offer ? LEAD_INLINE[b.offer as LeadOfferName] : {}), ...b.props } as any)} />}
     {b.type === 'rows' && <Rows items={b.items} reveal={reveal} />}
     {b.type === 'steps' && <Steps items={b.items} columns={b.columns} reveal={reveal} />}
     {b.type === 'stats' && <Stats items={b.items} reveal={reveal} />}
-    {b.type === 'pricing' && <Pricing plans={b.plans} reveal={reveal} />}
+    {b.type === 'pricing' && <Pricing plans={b.plans} featured={b.featured} reveal={reveal} />}
     {b.type === 'table' && <Table caption={b.caption} head={b.head} rows={b.rows} highlight={b.highlight} stack={b.stack} reveal={reveal} />}
     {b.type === 'checklist' && <Checklist items={b.items} reveal={reveal} />}
-    {b.type === 'projects' && <Projects items={b.items} lang={lang} reveal={reveal} />}
+    {b.type === 'projects' && <Projects items={b.items} labels={b.labels} lang={lang} reveal={reveal} />}
+    {b.type === 'person' && (
+      <div class:list={['person', { reveal }]}>
+        {b.img && <img src={b.img.src} alt={b.img.alt} width={b.img.width} height={b.img.height} loading="lazy" decoding="async" />}
+        <div class="person-text" set:html={b.html} />
+      </div>
+    )}
     {b.type === 'tags' && <ul class="tags">{b.items.map((t) => <li>{t}</li>)}</ul>}
     {b.type === 'image' && (
       <img class:list={['image', { reveal }]} src={b.src} srcset={b.srcset} sizes={b.srcset ? '(min-width: 1270px) 1206px, 92vw' : undefined} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
@@ -63,6 +69,10 @@ const { blocks, lang, formSubject, reveal = false } = Astro.props;
   .prose { max-width: var(--container-prose); }
   .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); padding: 0; list-style: none; }
   .tags li { padding: 0.25rem 0.75rem; border-radius: var(--radius-pill); background: var(--color-surface-2); font-size: var(--text-xs); }
+  .person { display: grid; gap: var(--space-5); justify-items: center; max-width: 52rem; margin-inline: auto; }
+  .person img { width: 200px; height: auto; border-radius: var(--radius-lg); }
+  .person-text { font-size: var(--text-lg); }
+  @media (min-width: 48em) { .person:has(img) { grid-template-columns: auto 1fr; align-items: center; gap: var(--space-7); } .person img { width: 240px; } }
   .image { width: 100%; border-radius: var(--radius-lg); }
   .image-caption { margin-top: var(--space-3); color: var(--color-text-muted); font-size: var(--text-xs); }
   .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }

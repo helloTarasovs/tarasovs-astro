@@ -120,7 +120,7 @@ export const FOOTER_UI: Record<Lang, {
   legal: Record<string, { label: string; href?: string; hreflang?: string }>; cookieSettings: string;
 }> = {
   en: {
-    tagline: 'Disrupting the ordinary in brand &amp; digital design.',
+    tagline: 'Websites, SEO, and AI search visibility for growing businesses.',
     office: 'Office',
     city: 'Timisoara, Romania',
     directions: 'Get directions',
@@ -136,7 +136,7 @@ export const FOOTER_UI: Record<Lang, {
     cookieSettings: 'Cookie settings',
   },
   uk: {
-    tagline: 'Виходимо за межі звичного в бренд- і digital-дизайні.',
+    tagline: 'Сайти, SEO та видимість в <span style="white-space: nowrap">AI-пошуку</span> для бізнесу, що зростає.',
     office: 'Офіс',
     city: 'Тімішоара, Румунія',
     directions: 'Прокласти маршрут',

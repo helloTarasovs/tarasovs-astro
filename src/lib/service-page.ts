@@ -53,14 +53,15 @@ export type Block =
   | { type: 'prose'; html: string }
   | { type: 'cards'; items: Card[]; columns?: 2 | 3 | 4 }
   | { type: 'cases'; items: CaseStudy[] }
-  | { type: 'leadMagnet'; offer?: string; props?: Record<string, unknown> } // inline LeadMagnet: a shared offer (lib/lead-magnets.ts) or its own props
+  | { type: 'leadMagnet'; offer?: string; props?: Record<string, unknown> } // inline LeadMagnet: a shared offer (lib/lead-magnets.ts), its own props, or an offer with props on top
   | { type: 'rows'; items: Row[] } // editorial list with hairlines, no boxes
   | { type: 'steps'; items: Card[]; columns?: 3 | 4 | 5 } // columns: desktop only, default up to 4
   | { type: 'stats'; items: { value: string; label: string }[] }
-  | { type: 'pricing'; plans: Plan[] }
+  | { type: 'pricing'; plans: Plan[]; featured?: boolean } // featured: false = no highlighted middle plan
   | { type: 'table'; caption?: string; head: string[]; rows: string[][]; highlight?: number; stack?: boolean } // stack: rows become labelled blocks on phones
   | { type: 'checklist'; items: string[] }
-  | { type: 'projects'; items: string[] } // /project/<slug>/ URLs
+  | { type: 'projects'; items: string[]; labels?: Record<string, string> } // /project/<slug>/ URLs; labels: URL -> small tag on that card
+  | { type: 'person'; html: string; img?: Img } // portrait + short text
   | { type: 'actions'; items: Action[] }
   | { type: 'tags'; items: string[] }
   | { type: 'image'; src: string; srcset?: string; alt: string; width?: number; height?: number; caption?: string }

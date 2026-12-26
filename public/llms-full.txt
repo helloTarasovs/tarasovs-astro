@@ -322,7 +322,7 @@ For licensed dispensaries in NYC, customers usually discover stores through Goog
 
 **Dutchie Pro Migration** (https://tarasovs.me/dutchie-pro-migration-seo/): SEO-safe migration from Dutchie Plus, Dutchie iFrame, or a legacy Dutchie setup to Dutchie Pro. Includes URL planning, indexation checks, Google Search Console setup, GA4 tracking, redirect planning, technical SEO review, and post-launch monitoring.
 
-**AI Search (GEO) for dispensaries:** When customers ask ChatGPT, Perplexity, or Google's AI for the best dispensary nearby, we make sure your name is the one it recommends.
+**AI Search (GEO) for dispensaries:** We improve your chances of being recommended when customers ask ChatGPT, Perplexity, or Google's AI for a dispensary nearby.
 
 **Compliant Cannabis Content:** SEO content for licensed dispensaries that avoids risky claims, unsafe language, and low-quality generic cannabis copy.
 

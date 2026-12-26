@@ -6,8 +6,8 @@
     "lead": "<p>We help licensed cannabis dispensaries in Manhattan and Brooklyn get found in Google Maps, organic search, Dutchie menu results, and AI assistants like ChatGPT.</p><p>From Google Business Profile optimization to Dutchie Pro migration and compliant SEO content, we build search systems that drive foot traffic, online orders, and local visibility.</p>",
     "actions": [
       {
-        "label": "Get a Dutchie SEO Audit",
-        "href": "#CForm"
+        "label": "Get a Free Visibility Audit",
+        "href": "#free-audit"
       },
       {
         "label": "View Verdi Case Study",
@@ -26,8 +26,22 @@
       "Dutchie & Dutchie SEO"
     ]
   },
-  "leadSlide": "dispensary-audit",
   "sections": [
+    {
+      "id": "results",
+      "title": "",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Verdi Cannabis: +64% organic clicks, 4x impressions, about 900 product pages indexed.",
+          "text": "Third month after the February 2026 Dutchie Pro migration vs. the 90 days before. Source: Google Search Console.",
+          "action": {
+            "label": "Read the case study",
+            "href": "/verdi-cannabis-dutchie-pro-case-study/"
+          }
+        }
+      ]
+    },
     {
       "eyebrow": "",
       "title": "When cannabis ads are limited, search becomes your storefront.",
@@ -82,8 +96,8 @@
               }
             },
             {
-              "title": "Be the AI recommendation",
-              "html": "<p>When customers ask ChatGPT, Perplexity, or Google’s AI for the best dispensary nearby, we make sure your name is the one it recommends – not your competitor’s.</p>",
+              "title": "AI search visibility",
+              "html": "<p>We improve your chances of being recommended when customers ask ChatGPT, Perplexity, or Google's AI for a dispensary nearby.</p>",
               "meta": "AI Search (GEO)",
               "link": {
                 "label": "AI search optimization (GEO)",
@@ -112,7 +126,7 @@
           "items": [
             {
               "title": "Dutchie Pro migration support",
-              "html": "<p>If your dispensary is moving from Dutchie Plus, Dutchie iFrame, or another legacy Dutchie setup to Dutchie Pro, we help with SEO planning before, during, and after migration.</p>",
+              "html": "<p>Still on Dutchie Plus or an iFrame menu? We help you plan the move to Dutchie Pro and protect your rankings, URLs, and search data.</p>",
               "link": {
                 "label": "Learn about Dutchie Pro Migration SEO",
                 "href": "/dutchie-pro-migration-seo/"
@@ -128,14 +142,17 @@
       "blocks": [
         {
           "type": "prose",
-          "html": "<p>We work with cannabis brands and licensed dispensaries on real search visibility, local SEO, technical SEO, content, and e-commerce migration challenges.</p>"
+          "html": "<p>Our cannabis work covers search visibility, local SEO, technical SEO, content, and e-commerce migrations.</p>"
         },
         {
           "type": "projects",
           "items": [
             "/project/verdi-cannabis/",
             "/project/leaf-haus/"
-          ]
+          ],
+          "labels": {
+            "/project/leaf-haus/": "Past project"
+          }
         }
       ]
     },
@@ -145,7 +162,10 @@
       "blocks": [
         {
           "type": "leadMagnet",
-          "offer": "dispensary-audit"
+          "offer": "dispensary-audit",
+          "props": {
+            "extra": "On Dutchie, Treez, Jane, or another platform? We'll check whether Google can see your menu."
+          }
         }
       ]
     },
@@ -180,8 +200,8 @@
           "type": "actions",
           "items": [
             {
-              "label": "Get a Dutchie SEO Audit",
-              "href": "#CForm"
+              "label": "Get a Free Visibility Audit",
+              "href": "#free-audit"
             }
           ]
         },
@@ -219,29 +239,75 @@
       ]
     },
     {
-      "eyebrow": "",
-      "title": "Proof, not promises.",
+      "id": "pricing",
+      "title": "Dispensary SEO pricing",
+      "intro": "<p>Monthly programs for a single location. Cancel with 30 days' notice.</p>",
       "blocks": [
         {
-          "type": "prose",
-          "html": "<p>From Dutchie menu migration to local SEO and AI visibility, our work is built around the real search problems dispensaries face: embedded menus, weak Google Maps signals, missing local pages, under-optimized content, and limited visibility in AI-powered discovery.</p>"
+          "type": "pricing",
+          "featured": false,
+          "plans": [
+            {
+              "name": "Local Visibility",
+              "price": "$1,440/month",
+              "features": [
+                "Google Business Profile optimization",
+                "Basic local schema",
+                "One local landing page per month",
+                "Monthly report"
+              ],
+              "action": {
+                "label": "Get a Free Visibility Audit",
+                "href": "#free-audit"
+              }
+            },
+            {
+              "name": "Dispensary SEO Program",
+              "price": "$2,800/month",
+              "features": [
+                "Everything in Local Visibility",
+                "Dutchie menu SEO",
+                "Neighborhood pages",
+                "Compliant cannabis content",
+                "AI search visibility"
+              ],
+              "action": {
+                "label": "Get a Free Visibility Audit",
+                "href": "#free-audit"
+              }
+            },
+            {
+              "name": "Custom",
+              "price": "Custom quote",
+              "features": [
+                "Highly competitive markets",
+                "Multiple locations",
+                "Dutchie Pro migration"
+              ],
+              "action": {
+                "label": "Get a Free Visibility Audit",
+                "href": "#free-audit"
+              }
+            }
+          ]
         }
       ]
     },
     {
-      "eyebrow": "",
-      "title": "Get a Dutchie SEO Audit",
+      "id": "team",
+      "title": "Who you'll work with",
       "blocks": [
         {
-          "type": "prose",
-          "html": "<p>We’ll review your Dutchie menu setup, Google Business Profile, local rankings, Search Console visibility, and AI search presence – then send a practical list of next steps.</p><p>Tarasovs Agency – SEO, GEO &amp; Dutchie migration support for licensed cannabis dispensaries.</p>"
-        },
-        {
-          "type": "form"
+          "type": "person",
+          "html": "<p>Yurii Tarasov, Founder &amp; GEO Strategist, leads every project. We're a remote-first agency based in Timișoara, Romania, working with dispensaries in New York and across the US.</p>",
+          "img": {
+            "src": "/wp-content/uploads/2026/10/yurii-tarasov.webp",
+            "alt": "Yurii Tarasov, Founder & GEO Strategist",
+            "width": 1200,
+            "height": 1500
+          }
         }
-      ],
-      "id": "form",
-      "tone": "mint"
+      ]
     }
   ],
   "faq": {
@@ -286,12 +352,18 @@
       },
       {
         "q": "What does dispensary SEO cost?",
-        "a": "<p>The scope depends on your market, website, Dutchie setup, number of locations and growth goals. We begin with a visibility review and then recommend a focused project or monthly program based on the work actually required.</p>"
+        "a": "<p>Monthly programs for a single location start at $1,440. Most of the difference in price comes from menu SEO, content volume, and local competition. Dutchie Pro migrations and multi-location programs are quoted separately. You can cancel with 30 days' notice. We start with a free visibility audit, so you know what needs fixing before you commit.</p>"
       }
     ],
     "note": "Still have questions? <a href=\"/contact-us/#CForm\">Get in touch</a> and we’ll walk you through it."
   },
-  "cta": null,
+  "cta": {
+    "title": "See how customers find your dispensary online",
+    "action": {
+      "label": "Get a Free Visibility Audit",
+      "href": "#free-audit"
+    }
+  },
   "breadcrumb": [
     {
       "name": "Home",
@@ -306,5 +378,5 @@
       "path": "/dispensary-seo-new-york/"
     }
   ],
-  "formSubject": "New audit request: Cannabis Dispensary SEO Services in NYC"
+  "headerCta": "#free-audit"
 }

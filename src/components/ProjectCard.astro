@@ -10,9 +10,10 @@ interface Props {
   headingLevel?: 'h2' | 'h3';
   variant?: 'default' | 'overlay'; // overlay: title + categories over the image (home grid)
   lang?: Lang;
+  label?: string; // small tag above the title, e.g. "Past project" (default variant only)
   translatedExcerptOnly?: boolean; // /ua/ service pages: no English summary under an untranslated project
 }
-const { project, priority = false, headingLevel = 'h3', variant = 'default', lang = 'en', translatedExcerptOnly = false } = Astro.props;
+const { project, priority = false, headingLevel = 'h3', variant = 'default', lang = 'en', translatedExcerptOnly = false, label: tag } = Astro.props;
 const label = (slug: string) => categoryLabel(slug, lang);
 const translated = lang === 'uk' && PAIRS.some((pair) => pair.en === `/project/${project.data.slug}/`)
   ? await getEntry('uaProjects', project.id) : undefined;
@@ -52,6 +53,7 @@ const excerpt = words.length > 24 ? `${words.slice(0, 24).join(' ')}…` : words
     </div>
   ) : (
     <>
+      {tag && <p class="tag">{tag}</p>}
       <Heading class="title"><a href={href} hreflang={hreflang}>{d.title}</a></Heading>
       {d.categories.length > 0 && <p class="cats">{d.categories.map(label).join(' · ')}</p>}
       {showExcerpt && excerpt && <p class="excerpt">{excerpt}</p>}
@@ -70,6 +72,8 @@ const excerpt = words.length > 24 ? `${words.slice(0, 24).join(' ')}…` : words
   .title a:hover { color: var(--color-link); }
   .title a:focus-visible { outline: none; }
   .project-card:has(.title a:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 6px; border-radius: var(--radius-md); }
+  .tag { width: fit-content; margin-top: var(--space-4); padding: 0.2rem 0.65rem; border-radius: var(--radius-pill); background: var(--color-surface-2); color: var(--color-text); font-size: var(--text-xs); }
+  .tag + .title { margin-top: var(--space-2); }
   .excerpt { margin-top: var(--space-2); color: var(--color-text-muted); font-size: var(--text-sm); line-height: 1.5; }
   .cats { margin-top: var(--space-1); color: var(--color-text-muted); font-size: var(--text-xs); }
 
