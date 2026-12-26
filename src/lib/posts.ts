@@ -40,11 +40,13 @@ export const tagLabel = (slug: string) =>
 
 // Topic tag that has no WordPress category: posts whose slug is about dispensaries or cannabis.
 const DISPENSARY_SLUG = /dispensar|cannabis|dutchie/;
+// These posts are left out of the blog index for visitors from Europe (worker/index.js).
+export const isDispensaryPost = (data: { slug?: string }) => DISPENSARY_SLUG.test(data.slug ?? '');
 
 export function postTags(data: { tags?: string[]; categories?: string[]; slug?: string }, max = 3) {
   const list = data.tags?.length ? data.tags : (data.categories ?? []).filter((c) => c !== 'insights');
   const labels = list.map(tagLabel);
-  if (data.slug && DISPENSARY_SLUG.test(data.slug)) {
+  if (isDispensaryPost(data)) {
     // 'Dispensary Marketing' would repeat the new tag, so it is folded into it
     return [...new Set(['Dispensary', ...labels.filter((l) => l !== 'Dispensary Marketing')])].slice(0, max);
   }

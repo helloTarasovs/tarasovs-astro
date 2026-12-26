@@ -22,14 +22,19 @@ const textFilterOn = textFilter || variant === 'overlay';
 const cats = Object.keys(CATEGORY_LABELS)
   .map((slug) => ({ slug, count: projects.filter((p) => p.data.categories.includes(slug)).length }))
   .filter((c) => c.count > 0);
+// Visitors from Europe get the grid without cannabis projects: the Worker (worker/index.js) removes [data-hide-eu]
+// and puts the data-eu-count value into the counters.
+const hideEu = (p: CollectionEntry<'projects'>) => p.data.categories.includes('cannabis');
+const euProjects = projects.filter((p) => !hideEu(p));
+const euCount = (slug: string) => euProjects.filter((p) => p.data.categories.includes(slug)).length;
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <div class:list={['portfolio', `portfolio--${variant}`]} data-portfolio>
   <div class:list={['filter', { 'filter--text': textFilterOn }]} role="group" aria-label={label}>
     <span class="filter-label" aria-hidden="true">{ui.filterBy}</span>
-    <button type="button" aria-pressed="true" data-filter="all">{ui.all} <span class="count">{pad(projects.length)}</span></button>
+    <button type="button" aria-pressed="true" data-filter="all">{ui.all} <span class="count" data-eu-count={pad(euProjects.length)}>{pad(projects.length)}</span></button>
     {cats.map((c) => (
-      <button type="button" aria-pressed="false" data-filter={c.slug}>{categoryLabel(c.slug, lang)} <span class="count">{pad(c.count)}</span></button>
+      <button type="button" aria-pressed="false" data-filter={c.slug} data-hide-eu={euCount(c.slug) === 0 ? '' : undefined}>{categoryLabel(c.slug, lang)} <span class="count" data-eu-count={pad(euCount(c.slug))}>{pad(c.count)}</span></button>
     ))}
   </div>
   <p class="visually-hidden" aria-live="polite" data-status data-template={ui.status}></p>
@@ -37,6 +42,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     {projects.map((p, i) => (
       <li
         data-cats={p.data.categories.join(' ')}
+        data-hide-eu={hideEu(p) ? '' : undefined}
         data-ar={p.data.cover?.width && p.data.cover?.height ? p.data.cover.height / p.data.cover.width : 0.75}
         class:list={{ reveal: revealFrom != null && i >= revealFrom }}
       >

@@ -3,6 +3,9 @@
 //    needs prior consent (EEA, UK, Switzerland, Ukraine, unknown countries), data-consent="optout" elsewhere.
 //    components/Analytics.astro reads it; a page without the attribute (local dev, cached copy) is treated as opt-in.
 // 2. Visitors from the US get the pages without the EN / UA switcher in the header.
+// 3. Visitors from Europe do not see the dispensary / cannabis topic in the menu, project grids and blog index:
+//    elements marked data-hide-eu are removed, counters take their data-eu-count value. The pages themselves stay
+//    open to everyone by direct link and from search.
 // hreflang links in <head> and the sitemap alternates stay for all visitors and crawlers.
 const HIDE_SWITCHER_IN = new Set(['US']);
 
@@ -26,6 +29,13 @@ export default {
 
     let rewriter = new HTMLRewriter().on('html', { element: (el) => el.setAttribute('data-consent', consent) });
     if (HIDE_SWITCHER_IN.has(country)) rewriter = rewriter.on('nav.lang-switch', { element: (el) => el.remove() });
+
+    if (request.cf?.continent === 'EU' || OPT_IN.has(country)) {
+      rewriter = rewriter
+        .on('html', { element: (el) => el.setAttribute('data-region', 'eu') })
+        .on('[data-hide-eu]', { element: (el) => el.remove() })
+        .on('[data-eu-count]', { element: (el) => el.setInnerContent(el.getAttribute('data-eu-count')) });
+    }
 
     const html = rewriter.transform(response);
     // The body differs from the file now: drop the file's ETag so a browser never revalidates one

@@ -3,6 +3,7 @@ export interface NavItem {
   label: string;
   href: string;
   children?: NavItem[];
+  hideInEurope?: boolean; // the item and its submenu are removed for visitors from Europe (worker/index.js)
 }
 
 export const MAIN_NAV: NavItem[] = [
@@ -40,6 +41,7 @@ export const MAIN_NAV: NavItem[] = [
       {
         label: 'Dispensary SEO',
         href: '/dispensary-seo-new-york/',
+        hideInEurope: true,
         children: [
           { label: 'Google Business Profile Optimization', href: '/google-business-profile-optimization/' },
           { label: 'Dutchie Pro Migration SEO', href: '/dutchie-pro-migration-seo/' },

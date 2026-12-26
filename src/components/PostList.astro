@@ -2,7 +2,7 @@
 // Blog index list + pagination, shared by /category/insights/ (+ /page/N/) and /ua/blog/.
 // Tag filter: `allPosts` (EN, paginated) lets the filter search every post and show matches from a JSON
 // copy; without it (UA, one page) the cards on the page are hidden/shown.
-import { postTags } from '../lib/posts';
+import { isDispensaryPost, postTags } from '../lib/posts';
 interface Props {
   posts: any[];
   currentPage: number;
@@ -17,6 +17,8 @@ const source = allPosts ?? posts;
 const counts = new Map<string, number>();
 source.forEach((p) => postTags(p.data, 99).forEach((t) => counts.set(t, (counts.get(t) ?? 0) + 1)));
 const allTags = [...counts.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).map(([t]) => t);
+// Tags used only by dispensary posts disappear together with them for visitors from Europe (worker/index.js)
+const euTags = new Set(source.filter((p) => !isDispensaryPost(p.data)).flatMap((p) => postTags(p.data, 99)));
 const ui = lang === 'uk' ? { all: 'Усі', label: 'Фільтр за темою', status: 'Показано постів: {n}', tags: 'Теги' } : { all: 'All', label: 'Filter by topic', status: 'Showing {n} posts', tags: 'Tags' };
 const base = lang === 'uk' ? '/ua/blog/' : '/';
 const locale = lang === 'uk' ? 'uk-UA' : 'en-US';
@@ -32,19 +34,20 @@ const json = allPosts
       excerpt: p.data.excerpt ?? '',
       tags: postTags(p.data, 99),
       chips: postTags(p.data, 3),
+      hideEu: isDispensaryPost(p.data) || undefined,
     }))).replace(/</g, '\\u003c')
   : '';
 ---
 {filterable && allTags.length > 1 && (
   <div class="tag-filter" data-tag-filter hidden role="group" aria-label={ui.label}>
     <button type="button" class="tag-btn" data-tag="" aria-pressed="true">{ui.all}</button>
-    {allTags.map((t) => <button type="button" class="tag-btn" data-tag={t} aria-pressed="false">{t}</button>)}
+    {allTags.map((t) => <button type="button" class="tag-btn" data-tag={t} aria-pressed="false" data-hide-eu={euTags.has(t) ? undefined : ''}>{t}</button>)}
   </div>
 )}
 {filterable && <p class="visually-hidden" role="status" aria-live="polite" data-tag-status></p>}
 <ul class="post-list" data-post-list>
   {posts.map((p, i) => (
-    <li class:list={['post-card', { reveal: i >= 6 && !filterable }]} data-tags={postTags(p.data, 99).join('|')}>
+    <li class:list={['post-card', { reveal: i >= 6 && !filterable }]} data-tags={postTags(p.data, 99).join('|')} data-hide-eu={isDispensaryPost(p.data) ? '' : undefined}>
       <a href={`${base}${p.data.slug}/`}>
         <div class="post-card-media">
         {p.data.cover
@@ -92,7 +95,8 @@ const json = allPosts
     const pag = document.querySelector('[data-pagination]');
     const btns = [...bar.querySelectorAll('[data-tag]')];
     const dataEl = document.querySelector('[data-all-posts]');
-    const all = dataEl ? JSON.parse(dataEl.textContent) : null;
+    const inEurope = document.documentElement.dataset.region === 'eu'; // set by worker/index.js
+    const all = dataEl ? JSON.parse(dataEl.textContent).filter((p) => !(inEurope && p.hideEu)) : null;
     const tpl = document.querySelector('[data-card-tpl]');
     const original = list.innerHTML;
     let current = '';

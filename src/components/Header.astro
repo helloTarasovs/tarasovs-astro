@@ -39,7 +39,7 @@ const inSection = (item: NavItem): boolean =>
             </div>
             <ul id="sub-services" class="sub-menu">
               {item.children.map((child, i) => (
-                <li class="sub-item">
+                <li class="sub-item" data-hide-eu={child.hideInEurope ? '' : undefined}>
                   <div class="sub-row">
                     <a class="sub-link" href={child.href} aria-current={isCurrent(child.href) ? 'page' : undefined}>{child.label}</a>
                     {child.children && (
