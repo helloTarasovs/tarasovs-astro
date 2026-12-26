@@ -32,6 +32,7 @@ Verified profiles:
 - [GEO – AI Search Optimization](https://tarasovs.me/services/geo-ai-search-optimization/): Getting brands cited in ChatGPT, Perplexity, Google AI Overviews, and Microsoft Copilot answers. Covers AI visibility audits, content architecture for AI retrieval, schema stacking, E-E-A-T optimization, and Share of Model reporting. Packages from $800 to $3,500 per month.
 - [Website Design & Redesign](https://tarasovs.me/services/website-design-services/): Clean, modern, conversion-focused design for startups, agencies, and service businesses.
 - [Framer Design & Development](https://tarasovs.me/services/framer-development/): High-performance Framer websites built from Figma, with CMS setup, animations, and SEO foundation.
+- [Framer to Astro Migration](https://tarasovs.me/services/framer-to-astro-migration/): Rebuilds Framer websites in Astro with the current design, exported CMS content, redirects and SEO data. From $1,500 and 5–7 working days for a website of up to 7 pages that keeps its design and has a simple contact form.
 - [Website Development](https://tarasovs.me/services/website-development/): Framer, Webflow, and WordPress development for businesses that need speed, structure, and scalability.
 
 ## Cannabis Dispensary SEO (NYC)

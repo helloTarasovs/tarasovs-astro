@@ -332,7 +332,7 @@
         },
         {
           "type": "prose",
-          "html": "<p>Pricing depends on the issues, custom code, integrations and number of page types involved. Share your URL and priorities so we can propose a defined scope and quote.</p><p>Planning a larger rebuild? Explore our <a href=\"/services/framer-development/\">Framer design and development service</a>.</p>"
+          "html": "<p>Pricing depends on the issues, custom code, integrations and number of page types involved. Share your URL and priorities so we can propose a defined scope and quote.</p><p>Planning a larger rebuild? Explore our <a href=\"/services/framer-development/\">Framer design and development service</a>. If the platform itself limits you, look at <a href=\"/services/framer-to-astro-migration/\">moving from Framer to Astro</a>.</p>"
         }
       ]
     },

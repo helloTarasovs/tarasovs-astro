@@ -176,7 +176,7 @@
         },
         {
           "type": "prose",
-          "html": "<p><strong>Typical timeline:</strong> Most Framer projects take 2–4 weeks. Larger content systems, migrations or highly interactive builds are scoped separately.</p>"
+          "html": "<p><strong>Typical timeline:</strong> Most Framer projects take 2–4 weeks. Larger content systems, migrations or highly interactive builds are scoped separately.</p><p>Already on Framer and need your own code and hosting? See <a href=\"/services/framer-to-astro-migration/\">Framer to Astro migration</a>.</p>"
         }
       ]
     },

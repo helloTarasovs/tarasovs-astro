@@ -765,7 +765,7 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <p class="ta-cta-text"><strong>Коротко:</strong> для сайту, який ви наповнюєте самі, обирайте Framer. Якщо потрібні вхід в акаунт і картки клієнтів, обирайте Lovable або Base44.</p>
 <p class="ta-cta-text">Вагаєтеся або вже переросли свою платформу? Напишіть, який у вас бюджет і що має робити сайт. Ми подивимося на поточний сайт, порадимо платформу й погодимо обсяг і ціну аудиту чи міграції до початку роботи.</p>
 <a href="/ua/kontakty/" class="ta-cta-btn">Обговорити сайт і бюджет →</a>
-<p class="ta-cta-links">Наші послуги: <a href="/ua/audyt-lovable/">аудит сайту на Lovable</a>, <a href="/ua/lovable-na-framer/">перенесення з Lovable на Framer</a>, <a href="/ua/webflow-na-astro/">перенесення з Webflow на Astro</a></p>
+<p class="ta-cta-links">Наші послуги: <a href="/ua/audyt-lovable/">аудит сайту на Lovable</a>, <a href="/ua/lovable-na-framer/">перенесення з Lovable на Framer</a>, <a href="/ua/framer-na-astro/">перенесення з Framer на Astro</a>, <a href="/ua/webflow-na-astro/">перенесення з Webflow на Astro</a></p>
 </div>
 <h2 id="ta-method">Методологія та джерела</h2>
 <p>Сторінки цін і довідку кожного сервісу ми прочитали 25 грудня 2026 року. Ціни вказано в доларах США, без податків і комісій за платежі. Вартість завдань порахована за прикладами самих сервісів і ціною одиниці в початковому платному тарифі. Figma Sites ми не включили, бо сервіс <a href="https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close" target="_blank" rel="noopener">закривається 1 лютого 2027 року</a>. Це аналіз відкритих даних, а не тест якості результатів.</p>

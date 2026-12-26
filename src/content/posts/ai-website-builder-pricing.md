@@ -764,7 +764,7 @@ body.dark-scheme .ta-post { --accent: #A855F7; --accent-bright: #C084FC; }
 <p class="ta-cta-text"><strong>In short:</strong> choose Framer for a site you update yourself, and Lovable or Base44 if you need logins and client records.</p>
 <p class="ta-cta-text">Not sure, or already outgrowing your platform? Tell us your budget and what the site has to do. We will look at your current site, suggest a platform, and confirm the scope and price of an audit or migration before any work starts.</p>
 <a href="/contact-us/" class="ta-cta-btn">Discuss your site and budget →</a>
-<p class="ta-cta-links">Our services: <a href="/services/lovable-website-audit/">Lovable website audit</a>, <a href="/services/lovable-to-framer/">Lovable to Framer</a>, <a href="/services/webflow-to-astro-migration/">Webflow to Astro</a></p>
+<p class="ta-cta-links">Our services: <a href="/services/lovable-website-audit/">Lovable website audit</a>, <a href="/services/lovable-to-framer/">Lovable to Framer</a>, <a href="/services/framer-to-astro-migration/">Framer to Astro</a>, <a href="/services/webflow-to-astro-migration/">Webflow to Astro</a></p>
 </div>
 <h2 id="ta-method">Method and sources</h2>
 <p>We read each vendor's pricing page and help docs on December 25, 2026. Prices are in USD, before tax and payment fees. Cost-per-task figures use the vendors' own examples and the entry paid plan's price per unit. We left out Figma Sites because it <a href="https://help.figma.com/hc/en-us/articles/45691199003799-Figma-Sites-beta-coming-to-a-close" target="_blank" rel="noopener">closes on February 1, 2027</a>. This is desk research, not a benchmark of output quality.</p>

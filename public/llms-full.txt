@@ -531,6 +531,7 @@ Work: UI/UX Design, Art Direction.
 - **Website Design & Redesign** (https://tarasovs.me/services/website-design-services/): Modern, conversion-focused website design and redesign for startups, agencies, and service businesses.
 - **Website Development** (https://tarasovs.me/services/website-development/): Framer, Webflow, and WordPress development.
 - **Framer Design & Development** (https://tarasovs.me/services/framer-development/): High-performance Framer websites built from Figma, with CMS setup, animations, and SEO foundation.
+- **Framer to Astro Migration** (https://tarasovs.me/services/framer-to-astro-migration/): Rebuilds Framer websites in Astro with the current design, exported CMS content, redirects and SEO data. From $1,500 and 5–7 working days for a website of up to 7 pages that keeps its design and has a simple contact form.
 - **Digital Marketing** (https://tarasovs.me/services/digital-marketing/): SEO, PPC, social media, content marketing, email marketing, CRO, and analytics.
 - **E-Commerce** (https://tarasovs.me/services/e-commerce/): E-commerce website design and development.
 - **UI/UX Design** (https://tarasovs.me/services/ui-ux-design/): Interface and experience design for web products and marketing sites.

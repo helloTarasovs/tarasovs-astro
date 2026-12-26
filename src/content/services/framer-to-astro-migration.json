@@ -1,7 +1,7 @@
 {
   "url": "/services/framer-to-astro-migration/",
   "formLast": true,
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-26",
   "breadcrumb": [
     {
       "name": "Home",
@@ -32,7 +32,7 @@
       "alt": "A page section selected on a design canvas next to the same section as an Astro component",
       "width": 1672,
       "height": 941,
-      "caption": "Illustration: a section from the canvas becomes an Astro component. It is not a Framer screenshot or a client project.",
+      "caption": "Illustration: a canvas section becomes an Astro component.",
       "natural": true
     }
   },
@@ -77,6 +77,15 @@
         {
           "type": "prose",
           "html": "<p>If speed is the only complaint, start with <a href=\"/services/framer-speed-optimization/\">Framer speed optimization</a>. It usually involves less work than a rebuild.</p>"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Get a Migration Estimate",
+              "href": "#migration-estimate"
+            }
+          ]
         }
       ]
     },
@@ -190,18 +199,52 @@
             "<strong>Domain switch:</strong> DNS records planned, with email records left untouched",
             "<strong>After launch:</strong> indexing, 404 errors and queries monitored in Search Console"
           ]
-        },
-        {
-          "type": "prose",
-          "html": "<p>Rankings can move after any migration, and nobody can guarantee positions.</p>"
         }
       ]
     },
     {
       "id": "experience",
       "title": "Our experience with both platforms",
-      "intro": "<p>The numbers below come from moving our own site from WordPress to Astro. We have not published a Framer to Astro case yet, so please do not read them as a forecast for a Framer site.</p>",
+      "intro": "<p>These two client websites run on Astro. Both moved from WordPress, and we have not published a Framer to Astro case yet.</p>",
       "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "TDM Invest",
+              "html": "<p>A searchable catalog of stainless steel fasteners in three languages, rebuilt from WooCommerce.</p>",
+              "img": {
+                "src": "/wp-content/uploads/2026/12/tdm-invest-astro-website-800w.webp",
+                "alt": "TDM Invest home page in Ukrainian with catalog search and a photo of bolts and nuts",
+                "width": 800,
+                "height": 500
+              },
+              "link": {
+                "label": "Read about the migration",
+                "href": "/services/wordpress-to-astro-migration/#client-projects"
+              }
+            },
+            {
+              "title": "Cascade Textile",
+              "html": "<p>A compact company website in Ukrainian and English for a yarn and wool tops producer.</p>",
+              "img": {
+                "src": "/wp-content/uploads/2026/12/cascade-textile-astro-website-800w.webp",
+                "alt": "Cascade Textile home page in Ukrainian over a photo of blue and lilac yarn cones",
+                "width": 800,
+                "height": 500
+              },
+              "link": {
+                "label": "Read about the migration",
+                "href": "/services/wordpress-to-astro-migration/#client-projects"
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "html": "<p>We also moved our own site from WordPress to Astro and measured the difference:</p>"
+        },
         {
           "type": "stats",
           "items": [
@@ -221,7 +264,7 @@
         },
         {
           "type": "prose",
-          "html": "<p>These are lab results for four of our pages, one test each. The method and limits are in the <a href=\"/wordpress-to-astro-migration-pagespeed/\">Astro migration case study</a>. The projects below show our Framer work. They are Framer websites, not migrations to Astro.</p>"
+          "html": "<p>These are lab results for four of our pages, one test each, not a forecast for your site. The method and limits are in the <a href=\"/wordpress-to-astro-migration-pagespeed/\">Astro migration case study</a>.</p><p>We know Framer from the inside too. These two websites are built in it:</p>"
         },
         {
           "type": "projects",
@@ -269,6 +312,43 @@
               "num": "06",
               "title": "Handover",
               "html": "<p>You receive the repository, access to hosting and a walkthrough of editing.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price-timeline",
+      "title": "Price and timeline",
+      "intro": "<p>For a website of up to 7 pages that keeps its current design and has a simple contact form.</p>",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "meta": "Price",
+              "title": "From $1,500",
+              "html": "<p>You approve the price before work starts.</p>"
+            },
+            {
+              "meta": "Timeline",
+              "title": "5–7 working days",
+              "html": "<p>The clock starts when you approve the plan and we have access to your Framer project.</p>"
+            },
+            {
+              "meta": "What adds to both",
+              "title": "A larger scope",
+              "html": "<p>CMS collections, complex effects, extra languages or a redesign. You get the schedule with the estimate.</p>"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Get a Migration Estimate",
+              "href": "#migration-estimate"
             }
           ]
         }
@@ -336,6 +416,10 @@
       {
         "q": "How much does it cost?",
         "a": "<p>Migration starts from $1,500 for a website of up to 7 pages that keeps its current design and has a simple contact form. CMS collections, complex effects, extra languages or a redesign increase the estimate. You approve the price before work starts.</p>"
+      },
+      {
+        "q": "How long does the migration take?",
+        "a": "<p>A website of up to 7 pages that keeps its current design takes 5–7 working days. The clock starts when you approve the plan and we have access to your Framer project. CMS collections, complex effects, extra languages or a redesign take longer, and you get the schedule before work starts.</p>"
       },
       {
         "q": "What if I use WordPress or Webflow?",
